@@ -26,107 +26,107 @@
   [
    "magnus",
    "Magnus the Red",
-   "rt5-tso"
+   "un5-tso"
   ],
   [
    "lord",
    "Scarab Occult Lord",
-   "rt5-tso"
+   "un5-tso"
   ],
   [
    "sorcerer",
    "Exalted Sorcerer",
-   "rt5-tso"
+   "un5-tso"
   ],
   [
    "changer",
    "Lord of Change",
-   "rt5-tso"
+   "un5-tso"
   ],
   [
    "exalted",
    "Tzeentch Sorcerer",
-   "rt5-tso"
+   "un5-tso"
   ],
   [
    "cultist",
    "Cultists",
-   "rt5-tso"
+   "un5-tso"
   ],
   [
    "rubric",
    "Rubric Marines",
-   "rt5-tso"
+   "un5-tso"
   ],
   [
    "rubric_blade",
    "Khopesh Rubricae",
-   "rt5-tso"
+   "un5-tso"
   ],
   [
    "terminator",
    "Scarab Occult Terminators",
-   "sf5-tso"
+   "rt6-tso"
   ],
   [
    "horror",
    "Pink Horrors",
-   "sf5-tso"
+   "rt6-tso"
   ],
   [
    "screamer",
    "Screamers of Tzeentch",
-   "rt5-tso"
+   "un5-tso"
   ],
   [
    "possessed",
    "Possessed",
-   "sf5-tso"
+   "un5-tso"
   ],
   [
    "cabalist",
    "Cabal Sorcerers",
-   "rt5-tso"
+   "un5-tso"
   ],
   [
    "aspiring_sorcerer",
    "Aspiring Sorcerer",
-   "rt5-tso"
+   "un5-tso"
   ],
   [
    "havoc",
    "Havocs",
-   "rt5-tso"
+   "un5-tso"
   ],
   [
    "disc_herald",
    "Heralds of Tzeentch",
-   "rt5-tso"
+   "un5-tso"
   ],
   [
    "deceiver",
    "Deceiver",
-   "rt5-tso"
+   "un5-tso"
   ],
   [
    "dreadnought",
    "Sorcerous Dreadnought",
-   "rt5-tso"
+   "un5-tso"
   ],
   [
    "predator",
    "Chaos Predator",
-   "rt5-tso"
+   "un5-tso"
   ],
   [
    "vindicator",
    "Chaos Vindicator",
-   "sf5-tso"
+   "un5-tso"
   ],
   [
    "land_raider",
    "Chaos Land Raider",
-   "rt5-tso"
+   "un5-tso"
   ]
  ],
  "buildings": [
