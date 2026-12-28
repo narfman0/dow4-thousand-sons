@@ -25,149 +25,185 @@
  "units": [
   [
    "magnus",
-   "Magnus the Red"
+   "Magnus the Red",
+   "rt5-tso"
   ],
   [
    "lord",
-   "Scarab Occult Lord"
+   "Scarab Occult Lord",
+   "rt5-tso"
   ],
   [
    "sorcerer",
-   "Exalted Sorcerer"
+   "Exalted Sorcerer",
+   "rt5-tso"
   ],
   [
    "changer",
-   "Lord of Change"
+   "Lord of Change",
+   "rt5-tso"
   ],
   [
    "exalted",
-   "Tzeentch Sorcerer"
+   "Tzeentch Sorcerer",
+   "rt5-tso"
   ],
   [
    "cultist",
-   "Cultists"
+   "Cultists",
+   "rt5-tso"
   ],
   [
    "rubric",
-   "Rubric Marines"
+   "Rubric Marines",
+   "rt5-tso"
   ],
   [
    "rubric_blade",
-   "Khopesh Rubricae"
+   "Khopesh Rubricae",
+   "rt5-tso"
   ],
   [
    "terminator",
-   "Scarab Occult Terminators"
+   "Scarab Occult Terminators",
+   "sf5-tso"
   ],
   [
    "horror",
-   "Rubric Marines"
+   "Pink Horrors",
+   "sf5-tso"
   ],
   [
    "screamer",
-   "Screamers of Tzeentch"
+   "Screamers of Tzeentch",
+   "rt5-tso"
   ],
   [
    "possessed",
-   "Possessed"
+   "Possessed",
+   "sf5-tso"
   ],
   [
    "cabalist",
-   "Cabal Sorcerers"
+   "Cabal Sorcerers",
+   "rt5-tso"
   ],
   [
    "aspiring_sorcerer",
-   "Aspiring Sorcerer"
+   "Aspiring Sorcerer",
+   "rt5-tso"
   ],
   [
    "havoc",
-   "Havocs"
+   "Havocs",
+   "rt5-tso"
   ],
   [
    "disc_herald",
-   "Heralds of Tzeentch"
+   "Heralds of Tzeentch",
+   "rt5-tso"
   ],
   [
    "deceiver",
-   "Deceiver"
+   "Deceiver",
+   "rt5-tso"
   ],
   [
    "dreadnought",
-   "Sorcerous Dreadnought"
+   "Sorcerous Dreadnought",
+   "rt5-tso"
   ],
   [
    "predator",
-   "Chaos Predator"
+   "Chaos Predator",
+   "rt5-tso"
   ],
   [
    "vindicator",
-   "Chaos Vindicator"
+   "Chaos Vindicator",
+   "sf5-tso"
   ],
   [
    "land_raider",
-   "Chaos Land Raider"
+   "Chaos Land Raider",
+   "rt5-tso"
   ]
  ],
  "buildings": [
   [
    "bld_hq",
-   "Desecrated Stronghold"
+   "Desecrated Stronghold",
+   "bl5-tso"
   ],
   [
    "bld_temple",
-   "Chaos Temple"
+   "Chaos Temple",
+   "bl5-tso"
   ],
   [
    "bld_machine_pit",
-   "Machine Pit"
+   "Machine Pit",
+   "bl5-tso"
   ],
   [
    "bld_daemon_pit",
-   "Daemon Pit"
+   "Daemon Pit",
+   "bl5-tso"
   ],
   [
    "bld_circle",
-   "Sacrificial Circle"
+   "Sacrificial Circle",
+   "bl5-tso"
   ],
   [
    "bld_warpgate",
-   "Warp Gate"
+   "Warp Gate",
+   "bl5-tso"
   ],
   [
    "bld_listening_post",
-   "Listening Post"
+   "Listening Post",
+   "bl5-tso"
   ],
   [
    "bld_listening_post_2",
-   "Listening Post"
+   "Listening Post (upgraded)",
+   "bl5-tso"
   ],
   [
    "bld_listening_post_3",
-   "Listening Post"
+   "Listening Post (fully upgraded)",
+   "bl5-tso"
   ],
   [
    "bld_generator",
-   "Plasma Generator"
+   "Plasma Generator",
+   "bl5-tso"
   ],
   [
    "bld_power_node",
-   "Power Node"
+   "Power Node",
+   "bl5-tso"
   ],
   [
    "bld_turret",
-   "Heavy Bolter Turret"
+   "Heavy Bolter Turret",
+   "bl5-tso"
   ],
   [
    "bld_turret_missile",
-   "Heavy Bolter Turret"
+   "Missile Turret",
+   "bl5-tso"
   ],
   [
    "bld_tower",
-   "Hellfire Tower"
+   "Hellfire Tower",
+   "bl5-tso"
   ],
   [
    "bld_dreadclaw",
-   "Dreadclaw"
+   "Dreadclaw",
+   "bl5-tso"
   ]
  ]
 }
