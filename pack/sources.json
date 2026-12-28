@@ -1,0 +1,1115 @@
+{
+ "race": "chaos",
+ "speech": "chaos_marines",
+ "teamcolour": "chaos_marine_race/thousand_sons.teamcolour",
+ "models": {
+  "cultist": {
+   "source": "cultist",
+   "donor": [
+    "infiltrat"
+   ],
+   "args": "--show chaos_cultist_unit_torso,space_marine_shoulder_pad_l,space_marine_shoulder_pad_r,cultist_sword,chaos_bolt_pistol --clips idle_1,idle_2,idle_3,run_1,melee_1,fire,die_1,die_2",
+   "mapping": {
+    "height": 2.3,
+    "idle": [
+     "idle_1",
+     "idle_2",
+     "idle_3"
+    ],
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1"
+    ],
+    "fire": [
+     "fire"
+    ],
+    "die": [
+     "die_1",
+     "die_2"
+    ],
+    "_note": "pistol and sword (vis_laspistol_sword); built box 2.40 with the trophy rack, head top about 1.7 m"
+   }
+  },
+  "rubric": {
+   "source": "rubric_marine",
+   "donor": [
+    "intercessor"
+   ],
+   "hide": [
+    "marine_sergeant_banner_rod",
+    "chaos_banner",
+    "kopesh",
+    "helmet_2",
+    "helmet_3",
+    "helmet_4",
+    "shoulder_pad_r_2",
+    "shoulder_pad_r_3",
+    "backpack_2",
+    "bolter_ammo_belt",
+    "front_cloth_2",
+    "space_marine_shoulder_pad_r"
+   ],
+   "mapping": {
+    "height": 2.8,
+    "idle": [
+     "idle_1",
+     "idle_2",
+     "idle_3"
+    ],
+    "move": [
+     "move_run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2"
+    ],
+    "fire": [
+     "idle_firing_1",
+     "idle_firing_2"
+    ],
+    "die": [
+     "die_1",
+     "die_2"
+    ]
+   }
+  },
+  "rubric_blade": {
+   "source": "rubric_marine",
+   "donor": [
+    "asintercessor"
+   ],
+   "hide": [
+    "marine_sergeant_banner_rod",
+    "chaos_banner",
+    "bolter",
+    "bolter_ammo_mag",
+    "helmet_1",
+    "helmet_3",
+    "helmet_4",
+    "shoulder_pad_r_1",
+    "shoulder_pad_r_3",
+    "backpack_1",
+    "bolter_ammo_belt",
+    "front_cloth_1",
+    "space_marine_shoulder_pad_r"
+   ],
+   "mapping": {
+    "height": 2.8,
+    "idle": [
+     "melee_idle_1",
+     "idle_1"
+    ],
+    "move": [
+     "melee_run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2"
+    ],
+    "fire": [],
+    "die": [
+     "die_1",
+     "die_2"
+    ]
+   }
+  },
+  "terminator": {
+   "source": "chaos_lord_terminator",
+   "donor": [
+    "terminator"
+   ],
+   "show": [
+    "terminator_body_d2",
+    "foreleg_d2",
+    "standard_chest_armor",
+    "terminator_head_d201_rubrik",
+    "shoulder_undivided_01_d2",
+    "shoulder_undivided_parts_d2",
+    "shoulder_undivided_r_01_d2",
+    "stormbolter_d201",
+    "power_sword_d2"
+   ],
+   "mapping": {
+    "height": 3.2,
+    "idle": [
+     "idle_1",
+     "idle_2"
+    ],
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2"
+    ],
+    "fire": [
+     "fire_1"
+    ],
+    "die": [
+     "die_1"
+    ]
+   }
+  },
+  "horror": {
+   "source": "daemon_horror_pink",
+   "donor": [
+    "intercessor_pyreblaster"
+   ],
+   "args": "--vis vis_body,vis_a --clips idle_1,idle_2,run_1,melee_1,melee_2,melee_3,idle_firing,die",
+   "mapping": {
+    "height": 1.96,
+    "idle": [
+     "idle_1",
+     "idle_2"
+    ],
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2",
+     "melee_3"
+    ],
+    "fire": [
+     "idle_firing"
+    ],
+    "die": [
+     "die"
+    ]
+   },
+   "teamcolour": "deamons_race/daemons_of_tzeentch.teamcolour",
+   "race": "daemons",
+   "surface": {
+    "organic": true
+   }
+  },
+  "screamer": {
+   "source": "daemon_screamer",
+   "donor": [
+    "asintjumppack"
+   ],
+   "args": "--clips idle_1,idle_2,move_glide,melee_attack_1,melee_attack_2,melee_attack_3,die_1",
+   "mapping": {
+    "height": 0.9,
+    "idle": [
+     "idle_1",
+     "idle_2"
+    ],
+    "move": [
+     "move_glide"
+    ],
+    "melee": [
+     "melee_attack_1",
+     "melee_attack_2",
+     "melee_attack_3"
+    ],
+    "fire": [],
+    "die": [
+     "die_1"
+    ],
+    "lift": 1.0
+   },
+   "teamcolour": "deamons_race/daemons_of_tzeentch.teamcolour",
+   "race": "daemons",
+   "surface": {
+    "organic": true
+   }
+  },
+  "possessed": {
+   "source": "possessed_chaos_marine",
+   "donor": [
+    "bladeguard"
+   ],
+   "args": "--show possessed_marine_torso,chaos_possessed_head,mutant_tongue,chaos_possessed_claw_r,chaos_possessed_tentacle_l,space_marine_shoulder_pad_l,space_marine_shoulder_pad_r --clips idle_1,run_1,melee_1,melee_2,die_1",
+   "mapping": {
+    "height": 2.6,
+    "idle": [
+     "idle_1"
+    ],
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2"
+    ],
+    "fire": [],
+    "die": [
+     "die_1"
+    ],
+    "_note": "one mutation set (claw right, tentacle left); no gun, so shooting plays the melee clips; built box 2.14"
+   }
+  },
+  "cabalist": {
+   "source": "aspiring_sorcerer",
+   "donor": [
+    "eliminator",
+    "eliminatorsgt"
+   ],
+   "hide": [
+    "chaos_plasma_pistol",
+    "holster"
+   ],
+   "mapping": {
+    "height": 2.8,
+    "idle": [
+     "idle_1",
+     "idle_2",
+     "idle_3"
+    ],
+    "move": [
+     "librarian_force_weapon_run_1"
+    ],
+    "melee": [
+     "librarian_force_weapon_melee_1"
+    ],
+    "fire": [
+     "doombolt"
+    ],
+    "die": []
+   }
+  },
+  "aspiring_sorcerer": {
+   "source": "aspiring_sorcerer",
+   "donor": [
+    "intercessorsgt",
+    "eradicsgt",
+    "infiltratsgt",
+    "asintercessorsgt",
+    "asintjumppacksgt"
+   ],
+   "hide": [
+    "chaos_plasma_pistol",
+    "holster"
+   ],
+   "mapping": {
+    "height": 2.8,
+    "idle": [
+     "idle_1",
+     "idle_2",
+     "idle_3"
+    ],
+    "move": [
+     "librarian_force_weapon_run_1"
+    ],
+    "melee": [
+     "librarian_force_weapon_melee_1"
+    ],
+    "fire": [
+     "idle_firing"
+    ],
+    "die": []
+   }
+  },
+  "havoc": {
+   "source": "chaos_space_marine_melooo",
+   "donor": [
+    "eradic"
+   ],
+   "show": [
+    "chaos_marine_body_1",
+    "chaos_marine_torso",
+    "feet",
+    "chaos_marine_arms_1",
+    "chaos_marine_neck",
+    "backpack_1",
+    "torso_2",
+    "helmet_4",
+    "horns_1",
+    "legs_undivided_2",
+    "pauldron_left_undivided_04",
+    "shoulder_pad_r_2",
+    "chaos_marine_left_hand",
+    "chaos_marine_right_hand",
+    "weapon_lascannon"
+   ],
+   "mapping": {
+    "height": 3.0,
+    "idle": [
+     "marine_lascannon_idle_1"
+    ],
+    "move": [
+     "marine_heavy_bolter_run_1"
+    ],
+    "melee": [
+     "marine_heavy_bolter_melee_1"
+    ],
+    "fire": [
+     "marine_lascannon_fire"
+    ],
+    "die": [
+     "marine_heavy_bolter_die_1"
+    ],
+    "_note": "same source as chaos_marine, lascannon loadout; backpack_1 because backpack_2 has a part that bakes black; built box 2.46 (horns)"
+   }
+  },
+  "disc_herald": {
+   "source": "daemon_tzeentch_herald",
+   "donor": [
+    "outrider"
+   ],
+   "args": "--clips idle_1,idle_2,melee_1,melee_2,idle_firing,die",
+   "mapping": {
+    "height": 2.73,
+    "idle": [
+     "idle_1",
+     "idle_2"
+    ],
+    "move": [],
+    "melee": [
+     "melee_1",
+     "melee_2"
+    ],
+    "fire": [
+     "idle_firing"
+    ],
+    "die": [
+     "die"
+    ]
+   },
+   "teamcolour": "deamons_race/daemons_of_tzeentch.teamcolour",
+   "race": "daemons",
+   "surface": {
+    "organic": true
+   }
+  },
+  "deceiver": {
+   "source": "daemon_deceiver",
+   "donor": [
+    "invictor"
+   ],
+   "hide": [
+    "autocannon",
+    "rotation",
+    "rotation1"
+   ],
+   "mapping": {
+    "height": 5.2,
+    "idle": [
+     "idle_1",
+     "idle_2"
+    ],
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2",
+     "melee_3"
+    ],
+    "fire": [
+     "fire_overlay_right"
+    ],
+    "die": [
+     "die"
+    ]
+   },
+   "race": "daemons",
+   "teamcolour": "deamons_race/daemons_of_tzeentch.teamcolour",
+   "surface": {
+    "organic": true
+   }
+  },
+  "magnus": {
+   "source": "daemon_prince_tzeentch",
+   "donor": [
+    "primarch"
+   ],
+   "hide": [
+    "chaos_lord_cloak"
+   ],
+   "mapping": {
+    "height": 8.8,
+    "idle": [
+     "idle_1",
+     "idle_2",
+     "idle_3"
+    ],
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2",
+     "melee_3"
+    ],
+    "fire": [
+     "special_attack_energy_blast"
+    ],
+    "die": [
+     "fly_die"
+    ]
+   },
+   "race": "daemons",
+   "teamcolour": "deamons_race/daemons_of_tzeentch.teamcolour",
+   "surface": {
+    "organic": true
+   }
+  },
+  "lord": {
+   "source": "chaos_lord_terminator",
+   "donor": [
+    "termcptuniq"
+   ],
+   "args": "--show terminator_body_d2,foreleg_d2,standard_chest_armor,terminator_head_d201,horns_d2_02,shoulder_undivided_01_d2,shoulder_undivided_parts_d2,shoulder_undivided_r_01_d2,cape_d2_01,power_sword_d2,stormbolter_d201 --clips idle_1,idle_2,run_1,melee_1,melee_2,fire_1,die_1",
+   "mapping": {
+    "height": 3.6,
+    "idle": [
+     "idle_1",
+     "idle_2"
+    ],
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2"
+    ],
+    "fire": [
+     "fire_1"
+    ],
+    "die": [
+     "die_1"
+    ],
+    "_note": "undivided set, power sword, combi-bolter out of a 127-mesh kit; built box 2.47, drawn a fifth larger than the marines"
+   }
+  },
+  "sorcerer": {
+   "source": "chaos_sorcerer",
+   "donor": [
+    "chflibruniq"
+   ],
+   "args": "--show chaos_sorcerer_legs,chaos_sorcerer_shoulderpad_l,chaos_sorcerer_shoulderpad_r,chaos_sorcerer_bedlam_staff,chaos_bolt_pistol --clips idle_2,idle_3,run_1,librarian_force_weapon_melee_1,fire,die_1",
+   "mapping": {
+    "height": 3.5,
+    "idle": [
+     "idle_2",
+     "idle_3"
+    ],
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "librarian_force_weapon_melee_1"
+    ],
+    "fire": [
+     "fire"
+    ],
+    "die": [
+     "die_1"
+    ],
+    "_note": "staff and bolt pistol (vis_bolter_staff); built box 2.92 with the staff, whose tip reaches 0.22 below the feet; the staff bakes black"
+   }
+  },
+  "changer": {
+   "source": "daemon_lord_of_change",
+   "donor": [
+    "chaplainuniq"
+   ],
+   "args": "--vis vis_body,vis_sword --clips idle_1,idle_2,move_1,melee_1,melee_2,melee_3,die_1",
+   "mapping": {
+    "height": 5.6,
+    "idle": [
+     "idle_1",
+     "idle_2"
+    ],
+    "move": [
+     "move_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2",
+     "melee_3"
+    ],
+    "fire": [],
+    "die": [
+     "die_1"
+    ],
+    "lift": -1.0
+   },
+   "teamcolour": "deamons_race/daemons_of_tzeentch.teamcolour",
+   "race": "daemons",
+   "surface": {
+    "organic": true
+   }
+  },
+  "exalted": {
+   "source": "chaos_sorcerer",
+   "donor": [
+    "phoboscptuniq"
+   ],
+   "show": [
+    "chaos_sorcerer_legs",
+    "chaos_sorcerer_shoulderpad_l",
+    "chaos_sorcerer_shoulderpad_r",
+    "marine_power_sword",
+    "chaos_bolt_pistol",
+    "the_key"
+   ],
+   "mapping": {
+    "height": 3.2,
+    "idle": [
+     "idle_2",
+     "idle_3"
+    ],
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "librarian_force_weapon_melee_1"
+    ],
+    "fire": [
+     "fire"
+    ],
+    "die": [
+     "die_1"
+    ]
+   }
+  },
+  "dreadnought": {
+   "source": "chaos_dreadnought",
+   "donor": [
+    "dreadnoughtrdm"
+   ],
+   "args": "--show corpus,cloth_undivided,foot_r,foot_l,object01,object02,object03,object04,chaos_dreadnought_leg_left_shin,chaos_dreadnought_leg_left,chaos_dreadnought_leg_right_shin,chaos_dreadnought_leg_right,chaos_dreadnought_pelvis,dreadnaught_melee_shoulder_l,dreadnaught_melee_bicep_l,dreadnaught_melee_forearm_l,dreadnaught_melee_wrist_l,dreadnaught_melee_l_panel,dreadnaught_melee_shoulder_r,weapon_autocannon --clips idle_1,run_1,melee_1,melee_2,melee_3,weapon_r_fire_autocannon,die_1",
+   "mapping": {
+    "height": 5.8,
+    "idle": [
+     "idle_1"
+    ],
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2",
+     "melee_3"
+    ],
+    "fire": [
+     "weapon_r_fire_autocannon"
+    ],
+    "die": [
+     "die_1"
+    ],
+    "_note": "plain hull (vis_master), left claw, right autocannon; built box 3.71 with the icon on the hull"
+   }
+  },
+  "predator": {
+   "source": "chaos_predator_codex",
+   "donor": [
+    "gladiator_reaper"
+   ],
+   "args": "--show predator_chassis,predator_track_l,predator_track_r,predator_l_wheels,predator_r_wheels,exaust_chassis,predator_turretbase,predator_autocannon,autocannon_barel_1,predator_autocannon_shield_1,autocannon_ammo_box,predator_lsidegunmount,predator_heavybolter_lside,hb_barrel_l_1,predator_rsidegunmount,predator_heavybolter_rside,hb_barrel_r_1,hatch,hatch_closed --clips idle_1,fire_main_autocannon,die_1,death_2",
+   "mapping": {
+    "height": 4.0,
+    "idle": [
+     "idle_1"
+    ],
+    "move": [],
+    "melee": [],
+    "fire": [
+     "fire_main_autocannon"
+    ],
+    "die": [
+     "die_1",
+     "death_2"
+    ],
+    "_note": "autocannon turret, heavy bolter sponsons, hatch closed, no decorations; tank: no move clip; built box 2.89",
+    "aim": [
+     {
+      "yaw": "aim_horizontal_left",
+      "arc": 50,
+      "pitch": [
+       "aim_vertical_left"
+      ]
+     },
+     {
+      "yaw": "aim_horizontal_main",
+      "pitch": [
+       "aim_vertical_main"
+      ]
+     },
+     {
+      "yaw": "aim_horizontal_right",
+      "arc": 50,
+      "pitch": [
+       "aim_vertical_right"
+      ]
+     }
+    ]
+   }
+  },
+  "vindicator": {
+   "source": "chaos_vindicator",
+   "donor": [
+    "gladiator_valiant"
+   ],
+   "args": "--show vindicator_hull,predator_chassis,vindicator_gun,predator_track_l,predator_track_r,predator_l_wheels,predator_r_wheels,exaust_chassis,hatch,hatch_closed --clips idle_1,vindicator_fire,death_1,death_2",
+   "mapping": {
+    "height": 3.3,
+    "idle": [
+     "idle_1"
+    ],
+    "move": [],
+    "melee": [],
+    "fire": [
+     "vindicator_fire"
+    ],
+    "die": [
+     "death_1",
+     "death_2"
+    ],
+    "_note": "bare hull, hatch closed; tank: no move clip; built box 2.39, same hull scale as the predator",
+    "aim": [
+     {
+      "yaw": "aim_horizontal_main",
+      "arc": 15,
+      "pitch": [
+       "aim_vertical_main"
+      ]
+     },
+     {
+      "yaw": "aim_horizontal_hull",
+      "arc": 50
+     }
+    ]
+   }
+  },
+  "land_raider": {
+   "source": "chaos_land_raider_codex",
+   "donor": [
+    "repulsorexec"
+   ],
+   "args": "--show predator_chassis,predator_track_l,predator_track_r,land_raider_heavybolters,hb_barrels_1,land_raider_lascannons_l,land_raider_lascannons_r,land_raider_periscope_l,land_raider_periscope_r,exaust,hatch,hatch_closed --clips idle_1,fire_left,fire_right,death_1,death_2",
+   "mapping": {
+    "height": 4.65,
+    "idle": [
+     "idle_1"
+    ],
+    "move": [],
+    "melee": [],
+    "fire": [
+     "fire_left",
+     "fire_right"
+    ],
+    "die": [
+     "death_1",
+     "death_2"
+    ],
+    "_note": "bare hull, lascannon sponsons, hatch closed; tank: no move clip; built box 3.38, same hull scale as the predator",
+    "aim": [
+     {
+      "yaw": "aim_horizontal_left",
+      "arc": 50,
+      "pitch": [
+       "aim_vertical_left"
+      ]
+     },
+     {
+      "yaw": "aim_horizontal_main",
+      "arc": 60,
+      "pitch": [
+       "aim_vertical_main"
+      ]
+     },
+     {
+      "yaw": "aim_horizontal_right",
+      "arc": 50,
+      "pitch": [
+       "aim_vertical_right"
+      ]
+     },
+     {
+      "yaw": "aim_horizontal_hull",
+      "arc": 50
+     }
+    ]
+   }
+  },
+  "bld_hq": {
+   "source": "desecrated_stronghold",
+   "donor": [
+    "hq"
+   ],
+   "building": true,
+   "show": [
+    "Chaos_Tower",
+    "Chaos_HQ",
+    "Satellite_1",
+    "Temple_Door_1",
+    "Temple_Door_2"
+   ],
+   "args": "--allparts 0",
+   "mapping": {
+    "height": 16.5,
+    "idle": [
+     "IDLE_1"
+    ],
+    "_note": "tier-1 look, the model's own VIS_DEFAULT without Object01 (a small plate that bakes black); Chaos_Tower01 and Chaos_Pool are hidden in that look; built box 7.88 high, 10.5 x 16.1 on the ground; the donor HQ measures 27 x 16 x 34 m"
+   }
+  },
+  "bld_temple": {
+   "source": "chaos_temple",
+   "donor": [
+    "production1"
+   ],
+   "building": true,
+   "args": "--show tentacle_bases,chaos_temple,chaos_temple_swirl_pit,chaos_temple_pad_ring,chaos_temple_pad_door02,chaos_temple_pad_door01,tent_b,tent_a,tent_c,tower,skinned_roof --clips TENTACLE_IDLE_1 --allparts 0",
+   "mapping": {
+    "height": 15,
+    "idle": [
+     "TENTACLE_IDLE_1"
+    ],
+    "_note": "shadow volumes left out; built box 8.0 high with the spire, 7.8 x 12.3 on the ground; the donor measures 18 x 11 x 24 m"
+   }
+  },
+  "bld_machine_pit": {
+   "source": "machine_pit",
+   "donor": [
+    "production2"
+   ],
+   "building": true,
+   "args": "--show vortex_o_doom,chaos_machine_cult,chaos_machine_cult_door07,door06,door05,door04,door03,door02,door01,chaos_machine_cult_door06,chaos_machine_cult_fin,extras,tent_a,tent_b --clips IDLE_1 --allparts 0",
+   "mapping": {
+    "height": 14.5,
+    "idle": [
+     "IDLE_1"
+    ],
+    "_note": "shadow volumes left out; height estimated"
+   }
+  },
+  "bld_daemon_pit": {
+   "source": "greater_sacrificial_circle",
+   "donor": [
+    "production3"
+   ],
+   "building": true,
+   "args": "--show chaos_greater_sacrificial_circle,4_head,1_body,1_head,2_head,3_head,3_guts,3_arm,chaos_greater_sacrificial_circle_blade_ring01,chaos_greater_sacrificial_circle_blade_ring02,chaos_greater_sacrificial_circle_blade_ring03,chaos_greater_sacrificial_circle_door01,chaos_greater_sacrificial_circle_door04,chaos_greater_sacrificial_circle_door03,chaos_greater_sacrificial_circle_door02 --clips IDLE_1 --allparts 0",
+   "mapping": {
+    "height": 12,
+    "idle": [
+     "IDLE_1"
+    ],
+    "_note": "shadow volumes left out; height estimated"
+   }
+  },
+  "bld_circle": {
+   "source": "sacrificial_circle",
+   "donor": [
+    "researchcenter"
+   ],
+   "building": true,
+   "args": "--show chaos_sacrificial_circle,1_body,1_head,3_body,3_head,chaos_sacrificial_circle_door01,chaos_sacrificial_circle_door02,chaos_sacrificial_circle_door03,chaos_sacrificial_circle_door04,chaos_sacrificial_circle_blade_ring01,chaos_sacrificial_circle_blade_ring02 --clips IDLE_1 --allparts 0",
+   "mapping": {
+    "height": 8,
+    "idle": [
+     "IDLE_1"
+    ],
+    "_note": "shadow volumes left out; height estimated"
+   }
+  },
+  "bld_warpgate": {
+   "source": "warpgate",
+   "donor": [
+    "redeployment"
+   ],
+   "building": true,
+   "args": "--show gate_broken_04,gate_broken_01,gate_broken_02,gate_broken_03,gate_broken_041,gate_broken_011,gate_broken_031,gate_broken_021 --clips idle",
+   "mapping": {
+    "height": 16,
+    "idle": [
+     "idle"
+    ],
+    "_note": "every mesh shown; height estimated"
+   }
+  },
+  "bld_listening_post": {
+   "source": "listening_post",
+   "donor": [
+    "listeningpost"
+   ],
+   "building": true,
+   "show": [
+    "Listening_Post",
+    "Listening_Post_Arm_L",
+    "Listening_Post_Forarm_L",
+    "Listening_Post_Balljoint_L",
+    "Listening_Post_Nub_L",
+    "Listening_Post_Fan_1_L",
+    "Listening_Post_Fan_2_L",
+    "Listening_Post_Fan_3_L",
+    "Listening_Post_Fan_4_L",
+    "Listening_Post_Arm_R",
+    "Listening_Post_Forarm_R",
+    "Listening_Post_Balljoint_R",
+    "Listening_Post_Nub_R",
+    "Listening_Post_Fan_4_R",
+    "Listening_Post_Fan_3_R",
+    "Listening_Post_Fan_2_R",
+    "Listening_Post_Fan_1_R"
+   ],
+   "clips": [],
+   "args": "--allparts 0",
+   "mapping": {
+    "height": 3.9,
+    "idle": [],
+    "_note": "level 1, the model's own VIS_LEVEL_1: the box alone, which the source game stands on a strategic point (its underside is 1.45 above the model's origin); lowered to the ground with lift; built box 1.94; static",
+    "lift": -2.9
+   }
+  },
+  "bld_listening_post_2": {
+   "source": "listening_post",
+   "donor": [
+    "listeningpost_s2"
+   ],
+   "building": true,
+   "show": [
+    "Listening_Post",
+    "Listening_Post_Arm_L",
+    "Listening_Post_Forarm_L",
+    "Listening_Post_Balljoint_L",
+    "Listening_Post_Nub_L",
+    "Listening_Post_Fan_1_L",
+    "Listening_Post_Fan_2_L",
+    "Listening_Post_Fan_3_L",
+    "Listening_Post_Fan_4_L",
+    "Listening_Post_Arm_R",
+    "Listening_Post_Forarm_R",
+    "Listening_Post_Balljoint_R",
+    "Listening_Post_Nub_R",
+    "Listening_Post_Fan_4_R",
+    "Listening_Post_Fan_3_R",
+    "Listening_Post_Fan_2_R",
+    "Listening_Post_Fan_1_R",
+    "Level_2_Post",
+    "Level_2_Ring",
+    "Level_2_Gun",
+    "Level_2_Ammo",
+    "Level_2_Belt"
+   ],
+   "clips": [
+    "FIRE_LEVEL_2"
+   ],
+   "args": "--allparts 0",
+   "mapping": {
+    "height": 8.6,
+    "idle": [],
+    "_note": "level 2, the model's own VIS_LEVEL_2; its post ends 0.45 above the model's origin, lowered to the ground with lift; built box 4.31; static",
+    "lift": -0.9,
+    "aim": [
+     {
+      "yaw": "bone_turret_horiz",
+      "pitch": [
+       "bone_turret_vert"
+      ]
+     }
+    ],
+    "fire": [
+     "FIRE_LEVEL_2"
+    ]
+   }
+  },
+  "bld_listening_post_3": {
+   "source": "listening_post",
+   "donor": [
+    "listeningpost_s3"
+   ],
+   "building": true,
+   "show": [
+    "Listening_Post",
+    "Listening_Post_Arm_L",
+    "Listening_Post_Forarm_L",
+    "Listening_Post_Balljoint_L",
+    "Listening_Post_Nub_L",
+    "Listening_Post_Fan_1_L",
+    "Listening_Post_Fan_2_L",
+    "Listening_Post_Fan_3_L",
+    "Listening_Post_Fan_4_L",
+    "Listening_Post_Arm_R",
+    "Listening_Post_Forarm_R",
+    "Listening_Post_Balljoint_R",
+    "Listening_Post_Nub_R",
+    "Listening_Post_Fan_4_R",
+    "Listening_Post_Fan_3_R",
+    "Listening_Post_Fan_2_R",
+    "Listening_Post_Fan_1_R",
+    "Level_2_Post",
+    "Level_3_Post",
+    "Level_2_Ring",
+    "Level_3_Cannon",
+    "Level_2_Ammo",
+    "Level_3_Ammo",
+    "Level_3_Belt"
+   ],
+   "clips": [
+    "FIRE_LEVEL_3"
+   ],
+   "args": "--allparts 0",
+   "mapping": {
+    "height": 9.1,
+    "idle": [],
+    "_note": "level 3, the model's own VIS_LEVEL_3 (the level 2 gun and belt give way to the cannon); stands on its own skirt; static",
+    "aim": [
+     {
+      "yaw": "bone_turret_horiz",
+      "pitch": [
+       "bone_turret_vert"
+      ]
+     }
+    ],
+    "fire": [
+     "FIRE_LEVEL_3"
+    ]
+   }
+  },
+  "bld_generator": {
+   "source": "plasma_generator",
+   "donor": [
+    "powergenerator"
+   ],
+   "building": true,
+   "show": [
+    "chaos_plasma_generator",
+    "pipes"
+   ],
+   "args": "--allparts 0",
+   "mapping": {
+    "height": 10,
+    "idle": [
+     "idle_1"
+    ],
+    "_note": "without plasma_soul (the glow inside, which bakes black); shadow volumes left out; built box 7.24"
+   }
+  },
+  "bld_power_node": {
+   "source": "thermo_plasma_generator",
+   "donor": [
+    "powernode"
+   ],
+   "building": true,
+   "show": [
+    "ThermoPlasma",
+    "Pipes"
+   ],
+   "args": "--allparts 0",
+   "mapping": {
+    "height": 11,
+    "idle": [
+     "IDLE_1"
+    ],
+    "_note": "stand-in: the large generator drawn over the captured power node; without Plasma_Big_Soul (the glow inside, which bakes black); built box 7.6"
+   }
+  },
+  "bld_turret": {
+   "source": "chaos_icon",
+   "donor": [
+    "turretsmall"
+   ],
+   "building": true,
+   "show": [
+    "Emplacement_Base",
+    "Emplacement_Turret",
+    "Emplacement_Gun_Housing"
+   ],
+   "clips": [
+    "fire"
+   ],
+   "args": "--allparts 0",
+   "mapping": {
+    "height": 2.6,
+    "idle": [],
+    "_note": "the model's own VIS_NORMAL_STATE: base, turret and gun housing; static; built box 2.0 high, 4.0 x 4.6 on the ground; the donor turret measures 3.8 x 2.0 x 3.8 m",
+    "aim": [
+     {
+      "yaw": "emplacement_turret",
+      "pitch": [
+       "aim_vert_main"
+      ]
+     }
+    ],
+    "fire": [
+     "fire"
+    ]
+   }
+  },
+  "bld_turret_missile": {
+   "source": "chaos_icon",
+   "donor": [
+    "turretsmall_twinlastalon"
+   ],
+   "building": true,
+   "show": [
+    "Emplacement_Base",
+    "Emplacement_Turret",
+    "Emplacement_Gun_Housing",
+    "MissleTubes",
+    "Rad"
+   ],
+   "clips": [
+    "FIRE_MISSLES"
+   ],
+   "args": "--allparts 0",
+   "mapping": {
+    "height": 2.6,
+    "idle": [],
+    "_note": "upgraded turret: the gun housing kept and the missile tubes added (the model's own VIS_MISSLES swaps one for the other); static; same size as bld_turret",
+    "aim": [
+     {
+      "yaw": "emplacement_turret",
+      "pitch": [
+       "aim_vert_main",
+       "aim_vert_missle"
+      ]
+     }
+    ],
+    "fire": [
+     "FIRE_MISSLES"
+    ]
+   }
+  },
+  "bld_tower": {
+   "source": "tower_of_destruction",
+   "donor": [
+    "turretlarge"
+   ],
+   "building": true,
+   "show": [
+    "object01",
+    "object1",
+    "statues",
+    "statues2",
+    "spire"
+   ],
+   "mapping": {
+    "height": 12,
+    "idle": [
+     "idle_01"
+    ],
+    "_note": "stand-in: a fortress tower as the bunker; finished look without flamepads (four bowls that hang in the air 8 units out); built box 15.9; three parts with a tiled brick texture bake black"
+   }
+  },
+  "bld_dreadclaw": {
+   "source": "assault_pod",
+   "donor": [
+    "droppod"
+   ],
+   "building": true,
+   "show": [
+    "drop_pod",
+    "drop_pod_door",
+    "drop_pod_door01",
+    "drop_pod_door02",
+    "drop_pod_door03",
+    "drop_pod_door04"
+   ],
+   "clips": [],
+   "mapping": {
+    "height": 8,
+    "idle": [],
+    "_note": "exhaust meshes left out; static: the model's idle clips move no bone and the built file came out without one; built box 7.14"
+   }
+  }
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "pack": "tso",
+ "run": "sf5-tso",
+ "base": {
+  "run": "bs4-tso",
+  "shot": "base_02",
+  "crop": [
+   330,
+   60,
+   1365,
+   780
+  ]
+ },
+ "match": {
+  "run": "bs4-tso",
+  "shot": "base_19",
+  "crop": [
+   330,
+   60,
+   1365,
+   780
+  ],
+  "staged": true
+ },
+ "units": [
+  [
+   "magnus",
+   "Magnus the Red"
+  ],
+  [
+   "lord",
+   "Scarab Occult Lord"
+  ],
+  [
+   "sorcerer",
+   "Exalted Sorcerer"
+  ],
+  [
+   "changer",
+   "Lord of Change"
+  ],
+  [
+   "exalted",
+   "Tzeentch Sorcerer"
+  ],
+  [
+   "cultist",
+   "Cultists"
+  ],
+  [
+   "rubric",
+   "Rubric Marines"
+  ],
+  [
+   "rubric_blade",
+   "Khopesh Rubricae"
+  ],
+  [
+   "terminator",
+   "Scarab Occult Terminators"
+  ],
+  [
+   "horror",
+   "Rubric Marines"
+  ],
+  [
+   "screamer",
+   "Screamers of Tzeentch"
+  ],
+  [
+   "possessed",
+   "Possessed"
+  ],
+  [
+   "cabalist",
+   "Cabal Sorcerers"
+  ],
+  [
+   "aspiring_sorcerer",
+   "Aspiring Sorcerer"
+  ],
+  [
+   "havoc",
+   "Havocs"
+  ],
+  [
+   "disc_herald",
+   "Heralds of Tzeentch"
+  ],
+  [
+   "deceiver",
+   "Deceiver"
+  ],
+  [
+   "dreadnought",
+   "Sorcerous Dreadnought"
+  ],
+  [
+   "predator",
+   "Chaos Predator"
+  ],
+  [
+   "vindicator",
+   "Chaos Vindicator"
+  ],
+  [
+   "land_raider",
+   "Chaos Land Raider"
+  ]
+ ],
+ "buildings": [
+  [
+   "bld_hq",
+   "Desecrated Stronghold"
+  ],
+  [
+   "bld_temple",
+   "Chaos Temple"
+  ],
+  [
+   "bld_machine_pit",
+   "Machine Pit"
+  ],
+  [
+   "bld_daemon_pit",
+   "Daemon Pit"
+  ],
+  [
+   "bld_circle",
+   "Sacrificial Circle"
+  ],
+  [
+   "bld_warpgate",
+   "Warp Gate"
+  ],
+  [
+   "bld_listening_post",
+   "Listening Post"
+  ],
+  [
+   "bld_listening_post_2",
+   "Listening Post"
+  ],
+  [
+   "bld_listening_post_3",
+   "Listening Post"
+  ],
+  [
+   "bld_generator",
+   "Plasma Generator"
+  ],
+  [
+   "bld_power_node",
+   "Power Node"
+  ],
+  [
+   "bld_turret",
+   "Heavy Bolter Turret"
+  ],
+  [
+   "bld_turret_missile",
+   "Heavy Bolter Turret"
+  ],
+  [
+   "bld_tower",
+   "Hellfire Tower"
+  ],
+  [
+   "bld_dreadclaw",
+   "Dreadclaw"
+  ]
+ ]
+}

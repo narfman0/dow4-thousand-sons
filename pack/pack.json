@@ -1,0 +1,83 @@
+{
+ "id": "tso",
+ "name": "Thousand Sons",
+ "value": 18,
+ "donor": "SpaceMarine",
+ "hud": {
+  "sprites": [
+   "SM_HUD_",
+   "SPM_",
+   "SM_UnitBar",
+   "SPM_UnitBar"
+  ],
+  "from": [
+   25,
+   65
+  ],
+  "to": 200,
+  "sat": 1.4,
+  "val": 0.9,
+  "minSat": 0.12,
+  "wash": {
+   "to": 200,
+   "sat": 0.5,
+   "val": 0.72
+  }
+ },
+ "heroes": [
+  {
+   "id": "unit_tso_magnus",
+   "donor": "unit_spm_primarch_lion",
+   "name": "Magnus the Red",
+   "card": "magnus",
+   "blurb": "The Crimson King, Daemon Primarch of Tzeentch (Primarch rules)."
+  },
+  {
+   "id": "unit_tso_lord",
+   "donor": "unit_spm_termcptuniq_default",
+   "name": "Scarab Occult Lord",
+   "card": "lord",
+   "blurb": "Sorcerer in Terminator armour (Terminator Captain rules)."
+  },
+  {
+   "id": "unit_tso_sorcerer",
+   "donor": "unit_spm_chflibruniq_default",
+   "name": "Exalted Sorcerer",
+   "card": "sorcerer",
+   "blurb": "Master of the cabal (Chief Librarian rules)."
+  },
+  {
+   "id": "unit_tso_changer",
+   "donor": "unit_spm_chaplainuniq_default",
+   "name": "Lord of Change",
+   "card": "changer",
+   "blurb": "Greater daemon of Tzeentch (Chaplain rules)."
+  },
+  {
+   "id": "unit_tso_exalted",
+   "donor": "unit_spm_phoboscptuniq_default",
+   "name": "Tzeentch Sorcerer",
+   "card": "exalted",
+   "blurb": "Sees the thread before it is cut (Phobos Captain rules)."
+  }
+ ],
+ "resource": {
+  "name": "Cabal Power",
+  "blurb": "Gathered by study: it grows with time and with the places of research.",
+  "donorIncome": false,
+  "income": {
+   "time": {
+    "perMinute": 0.3,
+    "perStructure": {
+     "researchcenter": 0.2,
+     "redeployment": 0.1,
+     "hq": 0.05
+    }
+   },
+   "kill": {
+    "model": 0.005,
+    "hero": 0.3
+   }
+  }
+ }
+}

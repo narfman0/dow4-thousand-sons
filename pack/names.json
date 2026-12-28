@@ -1,0 +1,327 @@
+{
+ "names": {
+  "unit_tso_magnus_name": "Magnus the Red",
+  "unit_tso_lord_name": "Scarab Occult Lord",
+  "unit_tso_sorcerer_name": "Exalted Sorcerer",
+  "unit_tso_changer_name": "Lord of Change",
+  "unit_tso_exalted_name": "Tzeentch Sorcerer"
+ },
+ "prefixes": {
+  "unit_tso_infiltrat": "Cultists",
+  "unit_tso_intercessor": "Rubric Marines",
+  "unit_tso_infernus": "Pink Horrors",
+  "unit_tso_asintercessor": "Khopesh Rubricae",
+  "unit_tso_asintjumppack": "Screamers of Tzeentch",
+  "unit_tso_bladeguard": "Possessed",
+  "unit_tso_eliminator": "Cabal Sorcerers",
+  "unit_tso_eradic": "Havocs",
+  "unit_tso_terminator": "Scarab Occult Terminators",
+  "unit_tso_outrider": "Heralds of Tzeentch",
+  "unit_tso_dreadnoughtrdm": "Sorcerous Dreadnought",
+  "unit_tso_invictor": "Deceiver",
+  "unit_tso_gladiator_reaper": "Chaos Predator",
+  "unit_tso_gladiator_valiant": "Chaos Vindicator",
+  "unit_tso_repulsorexec": "Chaos Land Raider",
+  "unit_tso_primarch": "Magnus the Red",
+  "unit_tso_termcptuniq": "Scarab Occult Lord",
+  "unit_tso_chflibruniq": "Exalted Sorcerer",
+  "unit_tso_chaplainuniq": "Lord of Change",
+  "unit_tso_phoboscptuniq": "Tzeentch Sorcerer",
+  "bdg_tso_hq": "Desecrated Stronghold",
+  "bdg_tso_production1": "Chaos Temple",
+  "bdg_tso_production2": "Machine Pit",
+  "bdg_tso_production3": "Daemon Pit",
+  "bdg_tso_researchcenter": "Sacrificial Circle",
+  "bdg_tso_redeployment": "Warp Gate",
+  "bdg_tso_droppod": "Dreadclaw",
+  "bdg_tso_listeningpost": "Listening Post",
+  "bdg_tso_powergenerator": "Plasma Generator",
+  "bdg_tso_powernode": "Power Node",
+  "bdg_tso_turretsmall": "Heavy Bolter Turret",
+  "bdg_tso_turretlarge": "Hellfire Tower",
+  "strat_tso_attack_bombingrun": "Heldrake Strike",
+  "strat_tso_attack_orbitalbeam": "Warp Storm",
+  "strat_tso_buff_veterancy": "Dark Favour",
+  "strat_tso_debuff_globalcombat": "Curse of Chaos",
+  "strat_tso_util_globalreveal": "Warp Sight",
+  "abi_tso_chflibruniq_smite": "Doombolt",
+  "abi_tso_chflibruniq_nullzone": "Warp Rift",
+  "abi_tso_chflibruniq_shield": "Warp Shield",
+  "abi_tso_chflibruniq_aoe_attack": "Chains of Torment",
+  "abi_tso_chflibruniq_rapid": "Warptime",
+  "abi_tso_chaplainuniq_charge": "Dark Zeal",
+  "abi_tso_chaplainuniq_boost_melee": "Litany of Slaughter",
+  "abi_tso_chaplainuniq_boost_defense": "Litany of Despair",
+  "abi_tso_chaplainuniq_boost_offence": "Dark Sermon",
+  "abi_tso_phoboscptuniq_snipershot": "Killing Shot",
+  "abi_tso_phoboscptuniq_bomb_plant": "Blight Charge",
+  "abi_tso_phoboscptuniq_vision": "Dark Omen",
+  "abi_tso_termcptuniq_battlecry": "Dark Glory",
+  "abi_tso_termcptuniq_active_defence": "Mark of Chaos",
+  "abi_tso_lion_battlecry": "Daemonic Roar",
+  "abi_tso_lion_charge": "Daemonic Charge",
+  "strat_tso_reinforce_eliminator": "Cabal Sorcerers Reinforcements",
+  "strat_tso_reinforce_outrider": "Heralds of Tzeentch Reinforcements",
+  "strat_tso_reinforce_terminator": "Scarab Occult Terminators Reinforcements",
+  "upg_tso_sergeants": "Aspiring Champions",
+  "upg_tso_intercessorsgt_hmrplasma": "Champion: Power Maul and Plasma Pistol",
+  "upg_tso_intercessorsgt_pwrflame": "Champion: Power Sword and Hand Flamer",
+  "upg_tso_intercessorsgt_plasma_supercharge": "Champion: Overcharged Plasma",
+  "upg_tso_asintercessorsgt_chainswdplasma": "Skull Champion: Chainsword and Plasma Pistol",
+  "upg_tso_asintercessorsgt_hmrbolt": "Skull Champion: Power Maul and Bolt Pistol",
+  "upg_tso_asintercessorsgt_hmrplasma": "Skull Champion: Power Maul and Plasma Pistol",
+  "upg_tso_asintercessorsgt_pwrbolt": "Skull Champion: Power Sword and Bolt Pistol",
+  "upg_tso_asintercessorsgt_pwrflame": "Skull Champion: Power Sword and Hand Flamer",
+  "upg_tso_asintercessorsgt_plasma_supercharge": "Skull Champion: Overcharged Plasma",
+  "upg_tso_asintjumppacksgt_chainswdplasma": "Raptor Champion: Chainsword and Plasma Pistol",
+  "upg_tso_asintjumppacksgt_hmrbolt": "Raptor Champion: Power Maul and Bolt Pistol",
+  "upg_tso_asintjumppacksgt_hmrplasma": "Raptor Champion: Power Maul and Plasma Pistol",
+  "upg_tso_asintjumppacksgt_pwrbolt": "Raptor Champion: Power Sword and Bolt Pistol",
+  "upg_tso_asintjumppacksgt_pwrflame": "Raptor Champion: Power Sword and Hand Flamer",
+  "upg_tso_asintjumppacksgt_pwrplasma": "Raptor Champion: Power Sword and Plasma Pistol",
+  "upg_tso_eliminatorsgt_instigatorcarbine": "Noise Champion: Sonic Carbine",
+  "upg_tso_intercessor_autoboltrifle": "Rapid-Fire Bolters",
+  "upg_tso_intercessor_stalkerboltrifle": "Marksman Bolters",
+  "upg_tso_intercessor_auxgrenade": "Grenade Launchers",
+  "upg_tso_intercessor_grenade_ability": "Frag Grenades",
+  "upg_tso_intercessor_pyreblaster": "Flamers",
+  "upg_tso_asintjumppack_chainswd": "Raptor Chainswords",
+  "upg_tso_jumppack_ability": "Jump Pack Assault",
+  "upg_tso_eliminator_lasfusil": "Blastmasters",
+  "upg_tso_eradic_heavymeltarifle": "Multi-meltas",
+  "upg_tso_infiltrat_heal": "Dark Chirurgery",
+  "upg_tso_terminator_assaultcannon": "Reaper Autocannon",
+  "upg_tso_terminator_hvyflamer": "Heavy Flamer",
+  "upg_tso_dreadnoughtrdm_onsgatling": "Reaper Autocannon",
+  "upg_tso_dreadnoughtrdm_plasmainci": "Plasma Cannon",
+  "upg_tso_dreadnoughtrdm_fragstormgrenadelauncher": "Frag Launcher",
+  "upg_tso_dreadnoughtrdm_icarusrocketpod": "Havoc Launcher",
+  "upg_tso_invictor_incendium": "Twin Heavy Flamer",
+  "upg_tso_invictor_twinautocannon": "Reaper Autocannon",
+  "upg_tso_invictor_fragstormgrenadelauncher": "Frag Launcher",
+  "upg_tso_gladiator_reaper": "Autocannon Turret",
+  "upg_tso_gladiator_valiant": "Demolisher Cannon",
+  "upg_tso_gladiator_icarus": "Havoc Launcher",
+  "upg_tso_repulsorexec_lasdestroyer": "Twin Lascannon",
+  "upg_tso_repulsorexec_plasmainci": "Plasma Destroyer",
+  "upg_tso_repulsorexec_plasmainci_overcharge": "Plasma Destroyer Overcharge",
+  "upg_tso_repulsorexec_fragstormgrenadelauncher": "Frag Launcher",
+  "upg_tso_repulsorexec_icarusrocketpod": "Havoc Launcher",
+  "upg_tso_production1_upgrade1": "Expand Chaos Temple",
+  "upg_tso_production2_upgrade1": "Expand Machine Pit",
+  "upg_tso_production3_upgrade1": "Expand Daemon Pit",
+  "upg_tso_powergenerator": "Plasma Generator",
+  "upg_tso_listeningpost_upgrade1": "Fortify Listening Post",
+  "upg_tso_listeningpost_upgrade2": "Fortify Listening Post II",
+  "upg_tso_turretlarge_heavyflamer": "Hellfire Flamers",
+  "upg_tso_turretsmall_twinlastalon": "Twin Lascannon",
+  "upg_tso_chflibruniq_smite_ability": "Doombolt",
+  "upg_tso_chflibruniq_smite_lightning": "Doombolt: Warp Lightning",
+  "upg_tso_chflibruniq_smite_stun": "Doombolt: Daze",
+  "upg_tso_chflibruniq_nullzone": "Warp Rift",
+  "upg_tso_chflibruniq_shield": "Warp Shield",
+  "upg_tso_chflibruniq_aoe_attack": "Chains of Torment",
+  "upg_tso_chflibruniq_rapid": "Warptime",
+  "upg_tso_chflibruniq_weapon_forcestaff": "Force Staff",
+  "upg_tso_chflibruniq_attach_buff": "Sorcerer's Coven",
+  "upg_tso_chflibruniq_attach_buff_boost": "Coven: Warp Fury",
+  "upg_tso_chflibruniq_attach_buff_defensive": "Coven: Warp Wards",
+  "upg_tso_chaplainuniq_charge": "Dark Zeal",
+  "upg_tso_chaplainuniq_boost_melee": "Litany of Slaughter",
+  "upg_tso_chaplainuniq_boost_defense": "Litany of Despair",
+  "upg_tso_chaplainuniq_boost_offence": "Dark Sermon",
+  "upg_tso_chaplainuniq_boost_charge": "Litany of Wrath",
+  "upg_tso_chaplainuniq_boost_delaydeath": "Litany of Defiance",
+  "upg_tso_chaplainuniq_lowhpbonus": "Bloodied Fervour",
+  "upg_tso_chaplainuniq_weapon_default": "Accursed Crozius",
+  "upg_tso_chaplainuniq_attach_buff": "Bearer's Congregation",
+  "upg_tso_chaplainuniq_attackers_debuff": "Aura of Dread",
+  "upg_tso_phoboscptuniq_snipershot_ability": "Killing Shot",
+  "upg_tso_phoboscptuniq_bettersniper": "Killing Shot: Honed",
+  "upg_tso_phoboscptuniq_bomb_plant_ability": "Blight Charge",
+  "upg_tso_phoboscptuniq_vision": "Dark Omen",
+  "upg_tso_phoboscptuniq_stealth": "Shroud of Shadow",
+  "upg_tso_phoboscptuniq_attach_buff": "Champion's Warband",
+  "upg_tso_phoboscptuniq_attach_buff_stealth": "Warband: Shrouded",
+  "upg_tso_phoboscptuniq_target_debuff": "Mark for Death",
+  "upg_tso_phoboscptuniq_weapon_plasma": "Combi-plasma",
+  "upg_tso_phoboscptuniq_weapon_default": "Champion's Bolter",
+  "upg_tso_termcptuniq_battlecry_buff": "Dark Glory",
+  "upg_tso_termcptuniq_active_defence": "Mark of Chaos",
+  "upg_tso_termcptuniq_weapon_assaultcannon": "Reaper Autocannon",
+  "upg_tso_termcptuniq_weapon_hammer": "Daemon Maul",
+  "upg_tso_termcptuniq_weapon_default": "Daemon Blade",
+  "upg_tso_termcptuniq_attach_buff": "Lord's Retinue",
+  "upg_tso_termcptuniq_attach_buff_toughness": "Retinue: Hardened",
+  "upg_tso_termcptuniq_passive_defence": "Warp-Forged Plate",
+  "upg_tso_termcptuniq_melee_passive": "Blade Mastery",
+  "upg_tso_lion_battlecry": "Daemonic Roar",
+  "upg_tso_lion_charge": "Daemonic Charge",
+  "res_tso_advancedprod_damage_1": "Daemonforged Weapons I",
+  "res_tso_advancedprod_damage_2": "Daemonforged Weapons II",
+  "res_tso_advancedprod_damage_3": "Daemonforged Weapons III",
+  "res_tso_basebuildings_health_1": "Hardened Structures",
+  "res_tso_basicinfantry_health_1": "Unholy Vigour I",
+  "res_tso_basicinfantry_health_2": "Unholy Vigour II",
+  "res_tso_basicinfantry_health_3": "Unholy Vigour III",
+  "res_tso_conquerspeed_1": "Swift Conquest I",
+  "res_tso_conquerspeed_2": "Swift Conquest II",
+  "res_tso_droppod_strength_1": "Dreadclaw Plating",
+  "res_tso_droppod_weapons_1": "Dreadclaw Weapons",
+  "res_tso_fortifications_health_1": "Reinforced Turrets I",
+  "res_tso_fortifications_health_2": "Reinforced Turrets II",
+  "res_tso_gladiator_armor_1": "Tank Armour I",
+  "res_tso_gladiator_armor_2": "Tank Armour II",
+  "res_tso_listeningposts_health_1": "Listening Post Plating I",
+  "res_tso_listeningposts_health_2": "Listening Post Plating II",
+  "res_tso_listeningposts_health_3": "Listening Post Plating III",
+  "res_tso_outrider_meleedamage_1": "Biker Chainblades",
+  "res_tso_power_income_1": "Plasma Siphon I",
+  "res_tso_power_income_2": "Plasma Siphon II",
+  "res_tso_power_income_3": "Plasma Siphon III",
+  "res_tso_production2_productionspeed_terminator": "Terminator Muster",
+  "res_tso_production3_xp_buff_1": "Long War Veterans",
+  "res_tso_productionspeed_prod1": "Temple Muster",
+  "res_tso_redeployment_slots_1": "Warp Gate Capacity",
+  "res_tso_repulsor": "Chaos Land Raider",
+  "res_tso_reserve_slots_1": "Reserve Capacity",
+  "res_tso_reservespeed_1": "Swift Reserves",
+  "res_tso_resistance_meleedamage_1": "Warp-Hardened Armour",
+  "res_tso_runandgun_buff_1": "Relentless Advance",
+  "res_tso_startingunits_armor_1": "Scavenged Armour",
+  "res_tso_stealth_strength_1": "Shrouding Rites",
+  "res_tso_tank_invulsave_1": "Daemonic Wards",
+  "res_tso_veterancy_common_1": "Blooded Warband",
+  "res_tso_veterancy_production2_1": "Blooded Engines",
+  "res_tso_walker_toughness_1": "Dreadnought Hide",
+  "res_tso_walkers_health_1": "Dreadnought Frame I",
+  "res_tso_walkers_health_2": "Dreadnought Frame II",
+  "res_tso_weaponbuff_flamethrowers_1": "Warpflame"
+ },
+ "words": [
+  [
+   "Invictor Tactical Warsuit Squad",
+   "Deceiver"
+  ],
+  [
+   "Redemptor Dreadnought Squad",
+   "Sorcerous Dreadnought"
+  ],
+  [
+   "Assault Intercessor Squad",
+   "Khopesh Rubricae"
+  ],
+  [
+   "Invictor Tactical Warsuit",
+   "Deceiver"
+  ],
+  [
+   "Bladeguard Veteran Squad",
+   "Possessed"
+  ],
+  [
+   "Redemptor Dreadnought",
+   "Sorcerous Dreadnought"
+  ],
+  [
+   "Assault Intercessor",
+   "Khopesh Rubricae"
+  ],
+  [
+   "Bladeguard Veteran",
+   "Possessed"
+  ],
+  [
+   "Infiltrator Squad",
+   "Cultists"
+  ],
+  [
+   "Intercessor Squad",
+   "Rubric Marines"
+  ],
+  [
+   "Thunderhawk Relay",
+   "Warp Gate"
+  ],
+  [
+   "Hammerfall Bunker",
+   "Hellfire Tower"
+  ],
+  [
+   "Eliminator Squad",
+   "Cabal Sorcerers"
+  ],
+  [
+   "Eradicator Squad",
+   "Havocs"
+  ],
+  [
+   "Terminator Squad",
+   "Scarab Occult Terminators"
+  ],
+  [
+   "Tarantula Turret",
+   "Heavy Bolter Turret"
+  ],
+  [
+   "Chapel Barracks",
+   "Chaos Temple"
+  ],
+  [
+   "Space Marines",
+   "Thousand Sons"
+  ],
+  [
+   "Auspex Shrine",
+   "Listening Post"
+  ],
+  [
+   "Space Marine",
+   "Thousand Son"
+  ],
+  [
+   "Chapter Keep",
+   "Desecrated Stronghold"
+  ],
+  [
+   "Infiltrator",
+   "Cultists"
+  ],
+  [
+   "Intercessor",
+   "Rubric Marines"
+  ],
+  [
+   "Eliminator",
+   "Cabal Sorcerers"
+  ],
+  [
+   "Eradicator",
+   "Havocs"
+  ],
+  [
+   "Terminator",
+   "Scarab Occult Terminators"
+  ],
+  [
+   "Strategium",
+   "Sacrificial Circle"
+  ],
+  [
+   "Drop Pod",
+   "Dreadclaw"
+  ],
+  [
+   "Chapter",
+   "Warband"
+  ],
+  [
+   "Armoury",
+   "Machine Pit"
+  ],
+  [
+   "Sanctum",
+   "Daemon Pit"
+  ]
+ ]
+}

@@ -1,0 +1,42 @@
+LocalInfo =
+{
+	associated_race = "chaos_marine_race",
+	badge_name = "chaos_marine_race/WorldEaters",
+	banner_name = "chaos_marine_race/WorldEaters",
+}
+
+UnitCustomization =
+{
+	force_name = "Thousand Sons",
+
+	Eyes =  
+	{
+		b = 255,
+		g = 220,
+		r = 90,
+	},
+	Weapons =  
+	{
+		b = 40,
+		g = 52,
+		r = 60,
+	},
+	Primary =  
+	{
+		b = 122,
+		g = 78,
+		r = 14,
+	},
+	Trim =  
+	{
+		b = 62,
+		g = 172,
+		r = 222,
+	},
+	Secondary =  
+	{
+		b = 140,
+		g = 104,
+		r = 20,
+	},
+}
