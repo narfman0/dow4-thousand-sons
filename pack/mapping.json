@@ -251,26 +251,24 @@
       "height": 5.2
     },
     "magnus": {
-      "source": "magnus",
+      "source": "stl_magnus",
+      "height": 8.0,
+      "moveSpeed": 2.0,
       "idle": [
-        "idle_1",
-        "idle_2",
-        "idle_3"
+        "idle_1"
       ],
       "move": [
         "run_1"
       ],
       "melee": [
         "melee_1",
-        "melee_2",
-        "melee_3"
+        "melee_2"
+      ],
+      "fire": [
+        "cast_1"
       ],
       "die": [
-        "fly_die"
-      ],
-      "height": 8.8,
-      "fire": [
-        "special_attack_energy_blast"
+        "die_1"
       ]
     },
     "lord": {

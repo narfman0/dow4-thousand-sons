@@ -86,7 +86,8 @@ They stay on your machine and are never part of a download.
 ## What is in this repository
 
 Data tables (identifiers, donor links, names and numbers, `pack/*.json`) and one script, MIT licence. Models, pictures and audio are in
-the release zips only and are not under that licence (the screenshots in `docs/` are captures of the running game).
+the release zips only and are not under that licence (the screenshots in `docs/` are captures of the running game). Magnus has a
+licence of his own, see "State" below.
 `mapping.json` and `voices.json` describe which model and voice set go with which unit; the DoW4 Factions tools build the files
 ([dow4-factions, Art](https://github.com/narfman0/dow4-factions#art)).
 
@@ -128,7 +129,11 @@ is by KING Art Games.
 - **Models:** 36 of 36 photographed in the last tour.
 - **Skirmish AI:** check match **won** (this faction on VeryHard with two stock allies against three VeryEasy opponents, one map).
 - **Resource:** **Cabal Power**: Gathered by study: it grows with time and with the places of research.
-- **Magnus** is a stand-in in this pack: the model is Ultimate Apocalypse's Daemon Prince of Tzeentch. A model of your own goes over it as `models/override/magnus.tyrm` (`tools/pack_override.py`).
+- **Magnus** is a 3D-print sculpt: "Offering to the Emperor for 1000th follower milestone (28mm)" by **SebTheis**
+  ([Thingiverse 3102374](https://www.thingiverse.com/thing:3102374)), licensed
+  [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/). Changed by this project: parts put together and the base left out,
+  reduced for the game, coloured, given a skeleton and animations. The changed model (`models/magnus.tyrm`), his cards and his picture here
+  are under the same licence: share them with credit, not for money, under the same terms. SebTheis does not endorse this mod.
 - **Buildings** are the Chaos Space Marines' in this legion's colours.
 
 Not tested: playing it by hand, the HUD colour, voices by ear, animations judged in motion, stratagem and ability names on screen, other maps, matches between two Chaos factions.
