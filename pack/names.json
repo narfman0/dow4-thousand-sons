@@ -4,7 +4,11 @@
   "unit_tso_lord_name": "Scarab Occult Lord",
   "unit_tso_sorcerer_name": "Exalted Sorcerer",
   "unit_tso_changer_name": "Lord of Change",
-  "unit_tso_exalted_name": "Tzeentch Sorcerer"
+  "unit_tso_exalted_name": "Tzeentch Sorcerer",
+  "upg_tso_intercessor_grenade_ability_title": "Frag Grenades",
+  "context_menu_tooltip_buff_tso_phoboscptuniq_ranged_damage_taken_title": "Mark for Death",
+  "context_menu_tooltip_buff_spm_phoboscptuniq_ranged_damage_taken_title": "Mark for Death",
+  "context_menu_tooltip_reservepreparationtimebuffcomponentdata_label": "Redeployment Time"
  },
  "prefixes": {
   "unit_tso_infiltrat": "Cultists",
@@ -196,132 +200,148 @@
   "res_tso_walker_toughness_1": "Dreadnought Hide",
   "res_tso_walkers_health_1": "Dreadnought Frame I",
   "res_tso_walkers_health_2": "Dreadnought Frame II",
-  "res_tso_weaponbuff_flamethrowers_1": "Warpflame"
+  "res_tso_weaponbuff_flamethrowers_1": "Warpflame",
+  "abi_tso_asintercessor_rocketjump": "Jump Pack Assault",
+  "res_tso_vanguard_armor_1": "Warded Flesh",
+  "abi_tso_general_grenade_throw": "Frag Grenades",
+  "upg_tso_phoboscptuniq_strategist": "Victory Foreseen",
+  "abi_tso_dreadnought_fragstorm_attack": "Frag Launcher",
+  "unit_tso_chflibribase_default": "Exalted Sorcerer",
+  "abi_tso_dreadnought_rocketlauncher_attack": "Havoc Launcher",
+  "abi_tso_phoboscptuniq_solo_sniper_buff": "Killing Shot: Honed",
+  "abi_tso_phoboscptuniq_global_offense_cp_buff": "Victory Foreseen",
+  "abi_tso_invictor_fragstorm_attack": "Frag Launcher",
+  "unit_tso_droppod_stormbolter": "Dreadclaw",
+  "abi_tso_repulsorexec_fragstorm_attack": "Frag Launcher",
+  "abi_tso_repulsorexec_rocketlauncher_attack": "Havoc Launcher",
+  "abi_tso_termcptuniq_attach_buff": "Lord's Retinue",
+  "abi_tso_termcptuniq_attach_character_buff": "Lord's Retinue",
+  "abi_tso_phoboscptuniq_attach_character_buff": "Champion's Warband",
+  "abi_tso_phoboscptuniq_attach_character": "Champion's Warband",
+  "abi_tso_termcptuniq_attach_character": "Lord's Retinue",
+  "abi_tso_chflibruniq_attach_buff": "Sorcerer's Coven",
+  "abi_tso_phoboscptuniq_attach_buff": "Champion's Warband",
+  "upg_tso_phoboscptuniq_weapon_debuff": "Inferno Bolt Pistol",
+  "abi_tso_chflibruniq_attach_character": "Sorcerer's Coven",
+  "abi_tso_phoboscptuniq_attach_buff_stealth": "Warband: Shrouded",
+  "abi_tso_phoboscptuniq_shot_plasma": "Combi-plasma: Overcharge",
+  "abi_tso_termcptuniq_offense_debuff": "Crushing Doom",
+  "abi_tso_termcptuniq_emergencyreserve": "Warp Withdrawal",
+  "abi_tso_dreadnoughtrdm_macroplasma_overcharge": "Plasma Destroyer Overcharge",
+  "abi_tso_repulsorexec_plasmainci_overcharge": "Plasma Destroyer Overcharge",
+  "abi_tso_phoboscptuniq_shot_plasma_test": "Combi-plasma: Overcharge",
+  "abi_tso_infiltrat_restore_model_buff": "Fleshchange",
+  "abi_tso_infiltrator_restore_model": "Fleshchange",
+  "abi_tso_chflibruniq_attach_buff_boost": "Coven: Warp Fury",
+  "abi_tso_chaplainuniq_attach_character": "Bearer's Congregation",
+  "upg_tso_termcptuniq_debuff_damage": "Crushing Doom",
+  "upg_tso_termcptuniq_emergencyreserve": "Warp Withdrawal",
+  "upg_tso_termcptuniq_aoc": "Warp-Fed Wards",
+  "abi_tso_termcptuniq_attach_buff_toughness": "Retinue: Hardened",
+  "upg_tso_termcptuniq_boost_defense": "Ensorcelled Plate",
+  "upg_tso_termcptuniq_boost_offense": "Warp-Charged Blade",
+  "res_tso_aoc_boost_1": "Burning Ambition",
+  "abi_tso_gladiator_rocketlauncher_attack": "Havoc Launcher",
+  "abi_tso_chaplainuniq_attach_buff": "Bearer's Congregation",
+  "abi_tso_chaplainuniq_attackers_debuff": "Aura of Dread",
+  "abi_tso_chaplainuniq_aura_aoc": "Threads of Fate",
+  "abi_tso_chaplainuniq_boost_charge": "Litany of Wrath",
+  "abi_tso_chaplainuniq_boost_delaydeath": "Litany of Defiance",
+  "abi_tso_chaplainuniq_lowhpbonus": "Bloodied Fervour",
+  "abi_tso_termcptuniq_aoc_onhit_new": "Warp-Fed Wards",
+  "upg_tso_chaplainuniq_aura_aoc": "Threads of Fate",
+  "upg_tso_infiltrat_restore_model": "Fleshchange",
+  "abi_tso_termcptuniq_boost_defense": "Ensorcelled Plate",
+  "abi_tso_termcptuniq_boost_offense": "Warp-Charged Blade",
+  "abi_tso_lion_passive": "Crimson King's Design",
+  "abi_tso_asintercessorsgt_plasma_supercharge": "Champion: Overcharged Plasma",
+  "abi_tso_asintercessorsgt_plasma_overcharge": "Champion: Overcharged Plasma",
+  "abi_tso_intercessorsgt_plasma_overcharge": "Champion: Overcharged Plasma"
+ },
+ "keep": [
+  "Fire Overwatch",
+  "Lightning Deployment",
+  "Reinforced Bulwarks",
+  "War-Tempered Artifice",
+  "Primarch"
+ ],
+ "weapons": {
+  "listeningpost2": "Heavy Bolter",
+  "listeningpost3": "Reaper Autocannon",
+  "stormbolter": "Combi-bolter"
  },
  "words": [
-  [
-   "Invictor Tactical Warsuit Squad",
-   "Deceiver"
-  ],
-  [
-   "Redemptor Dreadnought Squad",
-   "Sorcerous Dreadnought"
-  ],
-  [
-   "Assault Intercessor Squad",
-   "Khopesh Rubricae"
-  ],
-  [
-   "Invictor Tactical Warsuit",
-   "Deceiver"
-  ],
-  [
-   "Bladeguard Veteran Squad",
-   "Possessed"
-  ],
-  [
-   "Redemptor Dreadnought",
-   "Sorcerous Dreadnought"
-  ],
-  [
-   "Assault Intercessor",
-   "Khopesh Rubricae"
-  ],
-  [
-   "Bladeguard Veteran",
-   "Possessed"
-  ],
-  [
-   "Infiltrator Squad",
-   "Cultists"
-  ],
-  [
-   "Intercessor Squad",
-   "Rubric Marines"
-  ],
-  [
-   "Thunderhawk Relay",
-   "Warp Gate"
-  ],
-  [
-   "Hammerfall Bunker",
-   "Hellfire Tower"
-  ],
-  [
-   "Eliminator Squad",
-   "Cabal Sorcerers"
-  ],
-  [
-   "Eradicator Squad",
-   "Havocs"
-  ],
-  [
-   "Terminator Squad",
-   "Scarab Occult Terminators"
-  ],
-  [
-   "Tarantula Turret",
-   "Heavy Bolter Turret"
-  ],
-  [
-   "Chapel Barracks",
-   "Chaos Temple"
-  ],
-  [
-   "Space Marines",
-   "Thousand Sons"
-  ],
-  [
-   "Auspex Shrine",
-   "Listening Post"
-  ],
-  [
-   "Space Marine",
-   "Thousand Son"
-  ],
-  [
-   "Chapter Keep",
-   "Desecrated Stronghold"
-  ],
-  [
-   "Infiltrator",
-   "Cultists"
-  ],
-  [
-   "Intercessor",
-   "Rubric Marines"
-  ],
-  [
-   "Eliminator",
-   "Cabal Sorcerers"
-  ],
-  [
-   "Eradicator",
-   "Havocs"
-  ],
-  [
-   "Terminator",
-   "Scarab Occult Terminators"
-  ],
-  [
-   "Strategium",
-   "Sacrificial Circle"
-  ],
-  [
-   "Drop Pod",
-   "Dreadclaw"
-  ],
-  [
-   "Chapter",
-   "Warband"
-  ],
-  [
-   "Armoury",
-   "Machine Pit"
-  ],
-  [
-   "Sanctum",
-   "Daemon Pit"
-  ]
+  ["Supercharge Macro Plasma Incinerator", "Plasma Destroyer Overcharge"],
+  ["Twin Heavy Onslaught Gatling Cannon", "Heavy Bolter"],
+  ["Invictor Tactical Warsuit Squad", "Deceiver"],
+  ["Redemptor Dreadnought Squad", "Sorcerous Dreadnought"],
+  ["Assault Intercessor Squads", "Screamers of Tzeentch"],
+  ["Repulsor Executioner Squad", "Chaos Land Raider"],
+  ["Assault Intercessor Squad", "Khopesh Rubricae"],
+  ["Invictor Tactical Warsuit", "Deceiver"],
+  ["Supercharge Plasma Pistol", "Champion: Overcharged Plasma"],
+  ["Fragstorm Grenade Barrage", "Frag Launcher"],
+  ["Bladeguard Veteran Squad", "Possessed"],
+  ["Special Issue Ammunition", "Killing Shot"],
+  ["Supercharge Combi-Plasma", "Combi-plasma: Overcharge"],
+  ["Gladiator Valiant Squad", "Chaos Vindicator"],
+  ["Gladiator Reaper Squad", "Chaos Predator"],
+  ["Redemptor Dreadnought", "Sorcerous Dreadnought"],
+  ["Chief Librarian Squad", "Exalted Sorcerer"],
+  ["Storm Bolter Drop Pod", "Dreadclaw"],
+  ["Assault Intercessors", "Screamers of Tzeentch"],
+  ["Repulsor Executioner", "Chaos Land Raider"],
+  ["Company Master Squad", "Scarab Occult Lord"],
+  ["Assault Intercessor", "Khopesh Rubricae"],
+  ["Bladeguard Veteran", "Possessed"],
+  ["a Terminator Squad", "Scarab Occult Terminators"],
+  ["Space Marine units", "Thousand Sons units"],
+  ["Infiltrator Squad", "Cultists"],
+  ["Intercessor Squad", "Rubric Marines"],
+  ["Thunderhawk Relay", "Warp Gate"],
+  ["Hammerfall Bunker", "Hellfire Tower"],
+  ["Gladiator Valiant", "Chaos Vindicator"],
+  ["Eliminator Squad", "Cabal Sorcerers"],
+  ["Eradicator Squad", "Havocs"],
+  ["Terminator Squad", "Scarab Occult Terminators"],
+  ["Tarantula Turret", "Heavy Bolter Turret"],
+  ["Gladiator Reaper", "Chaos Predator"],
+  ["an Auspex Shrine", "a Listening Post"],
+  ["Chapel Barracks", "Chaos Temple"],
+  ["Emperor's Wrath", "Doombolt: Warp Lightning"],
+  ["Outrider Squads", "Heralds of Tzeentch"],
+  ["Chief Librarian", "Exalted Sorcerer"],
+  ["Chaplain Squads", "Lords of Change"],
+  ["Power Generator", "Plasma Generator"],
+  ["Outrider Squad", "Heralds of Tzeentch"],
+  ["Company Master", "Scarab Occult Lord"],
+  ["Chaplain Squad", "Lord of Change"],
+  ["Twin Las-Talon", "Reaper Autocannon"],
+  ["Space Marines", "Thousand Sons"],
+  ["Auspex Shrine", "Listening Post"],
+  ["A Thunderhawk", "A Heldrake"],
+  ["Captain Squad", "Tzeentch Sorcerer"],
+  ["Space Marine", "Thousand Son"],
+  ["Chapter Keep", "Desecrated Stronghold"],
+  ["Storm Bolter", "Combi-bolter"],
+  ["Infiltrator", "Cultists"],
+  ["Intercessor", "Rubric Marines"],
+  ["Eliminator", "Cabal Sorcerers"],
+  ["Eradicator", "Havocs"],
+  ["Terminator", "Scarab Occult Terminators"],
+  ["Strategium", "Sacrificial Circle"],
+  ["an Armoury", "a Machine Pit"],
+  ["Gladiator", "Chaos Predator and Chaos Vindicator"],
+  ["Outriders", "Heralds of Tzeentch"],
+  ["Chaplains", "Lords of Change"],
+  ["Armouries", "Machine Pits"],
+  ["Drop Pod", "Dreadclaw"],
+  ["Outrider", "Heralds of Tzeentch"],
+  ["Chaplain", "Lord of Change"],
+  ["Chapter", "Warband"],
+  ["Armoury", "Machine Pit"],
+  ["Sanctum", "Daemon Pit"],
+  ["Captain", "Tzeentch Sorcerer"],
+  ["Smite", "Doombolt"]
  ]
 }

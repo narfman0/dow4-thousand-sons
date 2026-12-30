@@ -31,35 +31,35 @@
    "name": "Magnus the Red",
    "card": "magnus",
    "primarch": true,
-   "blurb": "The Crimson King, Daemon Primarch of Tzeentch (Primarch rules)."
+   "blurb": "The Crimson King, Daemon Primarch of Tzeentch."
   },
   {
    "id": "unit_tso_lord",
    "donor": "unit_spm_termcptuniq_default",
    "name": "Scarab Occult Lord",
    "card": "lord",
-   "blurb": "Sorcerer in Terminator armour (Terminator Captain rules)."
+   "blurb": "Sorcerer in Terminator armour."
   },
   {
    "id": "unit_tso_sorcerer",
    "donor": "unit_spm_chflibruniq_default",
    "name": "Exalted Sorcerer",
    "card": "sorcerer",
-   "blurb": "Master of the cabal (Chief Librarian rules)."
+   "blurb": "Master of the cabal."
   },
   {
    "id": "unit_tso_changer",
    "donor": "unit_spm_chaplainuniq_default",
    "name": "Lord of Change",
    "card": "changer",
-   "blurb": "Greater daemon of Tzeentch (Chaplain rules)."
+   "blurb": "Greater daemon of Tzeentch."
   },
   {
    "id": "unit_tso_exalted",
    "donor": "unit_spm_phoboscptuniq_default",
    "name": "Tzeentch Sorcerer",
    "card": "exalted",
-   "blurb": "Sees the thread before it is cut (Phobos Captain rules)."
+   "blurb": "Sees the thread before it is cut."
   }
  ],
  "resource": {

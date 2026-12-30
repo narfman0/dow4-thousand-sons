@@ -13,10 +13,10 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
 | Commander | Rules of | |
 |---|---|---|
-| Scarab Occult Lord | `unit_spm_termcptuniq_default` | Sorcerer in Terminator armour (Terminator Captain rules). |
-| Exalted Sorcerer | `unit_spm_chflibruniq_default` | Master of the cabal (Chief Librarian rules). |
-| Lord of Change | `unit_spm_chaplainuniq_default` | Greater daemon of Tzeentch (Chaplain rules). |
-| Tzeentch Sorcerer | `unit_spm_phoboscptuniq_default` | Sees the thread before it is cut (Phobos Captain rules). |
+| Scarab Occult Lord | `unit_spm_termcptuniq_default` | Sorcerer in Terminator armour. |
+| Exalted Sorcerer | `unit_spm_chflibruniq_default` | Master of the cabal. |
+| Lord of Change | `unit_spm_chaplainuniq_default` | Greater daemon of Tzeentch. |
+| Tzeentch Sorcerer | `unit_spm_phoboscptuniq_default` | Sees the thread before it is cut. |
 
 ### Magnus the Red: bought during the match
 
