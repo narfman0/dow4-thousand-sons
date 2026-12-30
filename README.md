@@ -56,7 +56,7 @@ This comes with the first release after plugin 0.4.7. In the downloads up to the
 
 ## Abilities
 
-*Built, not tested in a match yet and not in a release; it needs a shared plugin newer than 0.4.7.* Sorcerers lead, empty suits of armour obey: what
+*Tested in matches on 2026-12-30, not in a release yet; it needs a shared plugin newer than 0.4.7.* Sorcerers lead, empty suits of armour obey: what
 charged or threw grenades like a Space Marine casts a spell instead. The new abilities are built from abilities of the stock game (all factions) with
 own numbers, names and texts; their effects and sounds are stock. **New** ones are in bold.
 
@@ -75,7 +75,7 @@ own numbers, names and texts; their effects and sounds are stock. **New** ones a
 | Deceiver | **False Visions**: enemies within 25 m are slower and deal less damage for 8 s |
 | Chaos Predator, Chaos Vindicator | **Smoke Launchers**: 35 % less damage taken for 8 s |
 | Chaos Land Raider | Frag Launcher, Plasma Destroyer Overcharge |
-| Magnus the Red | Crimson King's Command; **Crimson Storm**: warp lightning at up to 50 m; **Crimson King's Design** (always on): Thousand Sons near him deal 10 % more damage and take 10 % less |
+| Magnus the Red | Crimson King's Command: everybody within 30 m deals 75 % more damage and takes 60 % less for 15 s; **Crimson Storm**: warp lightning at up to 50 m; **Crimson King's Design** (always on): Thousand Sons near him deal 10 % more damage and take 10 % less |
 | Scarab Occult Lord | Call to Slaughter; equipment: Crushing Doom, Warp Withdrawal, Fire Overwatch |
 | Exalted Sorcerer | Doombolt; equipment: Doombolt: Warp Lightning, Chains of Torment, Warp Shield |
 | Lord of Change | Threads of Fate (always on); equipment: **Bolt of Change** (lightning at up to 50 m), Whispered Secrets, Fate Denied |
@@ -175,4 +175,4 @@ is by KING Art Games.
   are under the same licence: share them with credit, not for money, under the same terms. SebTheis does not endorse this mod.
 - **Buildings** are the Chaos Space Marines' in this legion's colours.
 
-Not tested: playing it by hand, the HUD colour, voices by ear, animations judged in motion, stratagem and ability names on screen, other maps, matches between two Chaos factions.
+Not tested: playing it by hand, the HUD colour, voices by ear, animations judged in motion, other maps, matches between two Chaos factions.
