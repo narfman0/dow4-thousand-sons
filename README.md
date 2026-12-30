@@ -54,6 +54,35 @@ This comes with the first release after plugin 0.4.7. In the downloads up to the
 | Lord of Change | `unit_spm_chaplainuniq*` |
 | Tzeentch Sorcerer | `unit_spm_phoboscptuniq*` |
 
+## Abilities
+
+*Built, not tested in a match yet and not in a release; it needs a shared plugin newer than 0.4.7.* Sorcerers lead, empty suits of armour obey: what
+charged or threw grenades like a Space Marine casts a spell instead. The new abilities are built from abilities of the stock game (all factions) with
+own numbers, names and texts; their effects and sounds are stock. **New** ones are in bold.
+
+| Who | Ability |
+|---|---|
+| Cultists | Shroud of Shadow (invisible from a distance); equipment: Praise the Changer (more Cabal Power) or Fleshchange (lost members come back) |
+| Rubric Marines | Frag Grenades; **Warpfire Bolts**: +20 % damage and more armour penetration for 8 s |
+| Khopesh Rubricae | **Hollow Armour**: 35 % less damage taken for 8 s |
+| Screamers of Tzeentch | Swoop |
+| Possessed | **Warp-Knit Flesh** (always on): badly hurt, the squad heals |
+| Cabal Sorcerers | Shroud of Shadow; **Cabal Doombolt**: one strong hit on a target within 50 m |
+| Havocs | **Braced Fire**: 35 % faster fire and more armour penetration for 10 s, but much slower on their feet |
+| Scarab Occult Terminators | **Warp Step**: gone, and there again within 45 m |
+| Heralds of Tzeentch | **Veil of Fate** (always on): Thousand Sons within 20 m take 10 % less damage |
+| Sorcerous Dreadnought | Frag Launcher or Plasma Cannon: Overcharge; **Warp Discharge**: damage all around it, vehicles stop for 4 s |
+| Deceiver | **False Visions**: enemies within 25 m are slower and deal less damage for 8 s |
+| Chaos Predator, Chaos Vindicator | **Smoke Launchers**: 35 % less damage taken for 8 s |
+| Chaos Land Raider | Frag Launcher, Plasma Destroyer Overcharge |
+| Magnus the Red | Crimson King's Command; **Crimson Storm**: warp lightning at up to 50 m; **Crimson King's Design** (always on): Thousand Sons near him deal 10 % more damage and take 10 % less |
+| Scarab Occult Lord | Call to Slaughter; equipment: Crushing Doom, Warp Withdrawal, Fire Overwatch |
+| Exalted Sorcerer | Doombolt; equipment: Doombolt: Warp Lightning, Chains of Torment, Warp Shield |
+| Lord of Change | Threads of Fate (always on); equipment: **Bolt of Change** (lightning at up to 50 m), Whispered Secrets, Fate Denied |
+| Tzeentch Sorcerer | Killing Shot, Shroud of Shadow; equipment: Burning Sigil |
+
+Upgrades, research, stratagems and abilities have pictures of the pack's own; none of the Space Marines' is left.
+
 ## Buildings
 
 | Thousand Sons | Space Marines building it is a twin of |
