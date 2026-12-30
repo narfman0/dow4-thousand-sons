@@ -30,6 +30,7 @@
    "donor": "unit_spm_primarch_lion",
    "name": "Magnus the Red",
    "card": "magnus",
+   "primarch": true,
    "blurb": "The Crimson King, Daemon Primarch of Tzeentch (Primarch rules)."
   },
   {
