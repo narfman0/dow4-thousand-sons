@@ -75,7 +75,7 @@ own numbers, names and texts; their effects and sounds are stock. **New** ones a
 | Deceiver | **False Visions**: enemies within 25 m are slower and deal less damage for 8 s |
 | Chaos Predator, Chaos Vindicator | **Smoke Launchers**: 35 % less damage taken for 8 s |
 | Chaos Land Raider | Frag Launcher, Plasma Destroyer Overcharge |
-| Magnus the Red | Crimson King's Command: everybody within 30 m deals 75 % more damage and takes 60 % less for 15 s; **Crimson Storm**: warp lightning at up to 50 m; **Crimson King's Design** (always on): Thousand Sons near him deal 10 % more damage and take 10 % less |
+| Magnus the Red | Crimson King's Command: everybody within 30 m deals 75 % more damage and takes 80 % less for 15 s (at least 10 % of every blow always gets through); **Crimson Storm**: warp lightning at up to 50 m; **Crimson King's Design** (always on): Thousand Sons near him deal 10 % more damage and take 10 % less |
 | Scarab Occult Lord | Call to Slaughter; equipment: Crushing Doom, Warp Withdrawal, Fire Overwatch |
 | Exalted Sorcerer | Doombolt; equipment: Doombolt: Warp Lightning, Chains of Torment, Warp Shield |
 | Lord of Change | Threads of Fate (always on); equipment: **Bolt of Change** (lightning at up to 50 m), Whispered Secrets, Fate Denied |
