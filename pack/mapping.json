@@ -661,18 +661,194 @@
       "idle": [],
       "height": 8,
       "_note": "exhaust meshes left out; static: the model's idle clips move no bone and the built file came out without one; built box 7.14"
+    },
+    "terminator_autocannon": {
+      "source": "terminator_autocannon",
+      "idle": [
+        "idle_1",
+        "idle_2"
+      ],
+      "moveSpeed": 3.8,
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2"
+      ],
+      "fire": [
+        "fire_autocannon"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "height": 4.71,
+      "_note": "the Scarab Occult Terminator with the autocannon he bought; it hangs below his feet, so the height is raised to keep him his size"
+    },
+    "terminator_flamer": {
+      "source": "terminator_flamer",
+      "idle": [
+        "idle_1",
+        "idle_2"
+      ],
+      "moveSpeed": 3.8,
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2"
+      ],
+      "fire": [
+        "fire_1"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "height": 3.2,
+      "_note": "the Scarab Occult Terminator with the flamer he bought"
+    },
+    "dreadnought_plasma": {
+      "source": "dreadnought_plasma",
+      "idle": [
+        "idle_1"
+      ],
+      "moveSpeed": 4.8,
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "weapon_r_fire_plasma_cannon"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "height": 5.8,
+      "_note": "the Dreadnought with the plasma cannon it bought"
+    },
+    "lord_maul": {
+      "source": "lord_maul",
+      "idle": [
+        "idle_1",
+        "idle_2"
+      ],
+      "moveSpeed": 4.2,
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2"
+      ],
+      "fire": [
+        "fire_1"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "height": 3.6,
+      "_note": "the Lord with the maul he bought"
+    },
+    "lord_autocannon": {
+      "source": "lord_autocannon",
+      "idle": [
+        "idle_1",
+        "idle_2"
+      ],
+      "moveSpeed": 4.2,
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2"
+      ],
+      "fire": [
+        "fire_autocannon"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "height": 5.3,
+      "_note": "the Lord with the autocannon he bought; the upright barrel makes the built box higher, so the height is raised to keep him his size"
+    },
+    "deceiver_autocannon": {
+      "source": "deceiver_autocannon",
+      "idle": [
+        "idle_1",
+        "idle_2"
+      ],
+      "moveSpeed": 3,
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "fire_autocannon"
+      ],
+      "die": [
+        "die"
+      ],
+      "height": 5.2,
+      "_note": "the Deceiver with the autocannon it bought"
+    },
+    "aspiring_sorcerer_plasma": {
+      "source": "aspiring_sorcerer_plasma",
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "moveSpeed": 8,
+      "move": [
+        "librarian_force_weapon_run_1"
+      ],
+      "melee": [
+        "librarian_force_weapon_melee_1"
+      ],
+      "fire": [
+        "idle_firing"
+      ],
+      "height": 2.8,
+      "die": [],
+      "_note": "the squad's sorcerer with the plasma pistol he bought"
     }
   },
   "units": {
     "spm_infiltrat*": "cultist",
     "mod_spm_infiltrat*": "cultist",
     "tso_infiltrat*": "cultist",
+    "spm_intercessorsgt_hmrplasma*": "aspiring_sorcerer_plasma",
+    "mod_spm_intercessorsgt_hmrplasma*": "aspiring_sorcerer_plasma",
+    "tso_intercessorsgt_hmrplasma*": "aspiring_sorcerer_plasma",
+    "tso_wg_intercessorsgt_hmrplasma*": "aspiring_sorcerer_plasma",
+    "spm_asintercessorsgt_hmrplasma*": "aspiring_sorcerer_plasma",
+    "mod_spm_asintercessorsgt_hmrplasma*": "aspiring_sorcerer_plasma",
+    "tso_asintercessorsgt_hmrplasma*": "aspiring_sorcerer_plasma",
+    "tso_wg_asintercessorsgt_hmrplasma*": "aspiring_sorcerer_plasma",
     "spm_intercessor*": "rubric",
     "mod_spm_intercessor*": "rubric",
     "tso_intercessor*": "rubric",
     "spm_asintercessor*": "rubric_blade",
     "mod_spm_asintercessor*": "rubric_blade",
     "tso_asintercessor*": "rubric_blade",
+    "spm_terminator_assaultcannon*": "terminator_autocannon",
+    "mod_spm_terminator_assaultcannon*": "terminator_autocannon",
+    "tso_terminator_assaultcannon*": "terminator_autocannon",
+    "tso_wg_terminator_assaultcannon*": "terminator_autocannon",
+    "spm_terminator_hvyflamer*": "terminator_flamer",
+    "mod_spm_terminator_hvyflamer*": "terminator_flamer",
+    "tso_terminator_hvyflamer*": "terminator_flamer",
+    "tso_wg_terminator_hvyflamer*": "terminator_flamer",
     "spm_terminator*": "terminator",
     "mod_spm_terminator*": "terminator",
     "tso_terminator*": "terminator",
@@ -703,21 +879,33 @@
     "spm_asintercessorsgt*": "aspiring_sorcerer",
     "mod_spm_asintercessorsgt*": "aspiring_sorcerer",
     "tso_asintercessorsgt*": "aspiring_sorcerer",
-    "spm_asintjumppacksgt*": "aspiring_sorcerer",
-    "mod_spm_asintjumppacksgt*": "aspiring_sorcerer",
-    "tso_asintjumppacksgt*": "aspiring_sorcerer",
+    "spm_asintjumppacksgt*": "disc_herald",
+    "mod_spm_asintjumppacksgt*": "disc_herald",
+    "tso_asintjumppacksgt*": "disc_herald",
     "spm_eradic*": "havoc",
     "mod_spm_eradic*": "havoc",
     "tso_eradic*": "havoc",
     "spm_outrider*": "disc_herald",
     "mod_spm_outrider*": "disc_herald",
     "tso_outrider*": "disc_herald",
+    "spm_invictor_twinautocannon*": "deceiver_autocannon",
+    "mod_spm_invictor_twinautocannon*": "deceiver_autocannon",
+    "tso_invictor_twinautocannon*": "deceiver_autocannon",
+    "tso_wg_invictor_twinautocannon*": "deceiver_autocannon",
     "spm_invictor*": "deceiver",
     "mod_spm_invictor*": "deceiver",
     "tso_invictor*": "deceiver",
     "spm_primarch*": "magnus",
     "mod_spm_primarch*": "magnus",
     "tso_primarch*": "magnus",
+    "spm_termcptuniq_hammer*": "lord_maul",
+    "mod_spm_termcptuniq_hammer*": "lord_maul",
+    "tso_termcptuniq_hammer*": "lord_maul",
+    "tso_wg_termcptuniq_hammer*": "lord_maul",
+    "spm_termcptuniq_assaultcannon*": "lord_autocannon",
+    "mod_spm_termcptuniq_assaultcannon*": "lord_autocannon",
+    "tso_termcptuniq_assaultcannon*": "lord_autocannon",
+    "tso_wg_termcptuniq_assaultcannon*": "lord_autocannon",
     "spm_termcptuniq*": "lord",
     "mod_spm_termcptuniq*": "lord",
     "tso_termcptuniq*": "lord",
@@ -730,6 +918,10 @@
     "spm_phoboscptuniq*": "exalted",
     "mod_spm_phoboscptuniq*": "exalted",
     "tso_phoboscptuniq*": "exalted",
+    "spm_dreadnoughtrdm_plasmainci*": "dreadnought_plasma",
+    "mod_spm_dreadnoughtrdm_plasmainci*": "dreadnought_plasma",
+    "tso_dreadnoughtrdm_plasmainci*": "dreadnought_plasma",
+    "tso_wg_dreadnoughtrdm_plasmainci*": "dreadnought_plasma",
     "spm_dreadnoughtrdm*": "dreadnought",
     "mod_spm_dreadnoughtrdm*": "dreadnought",
     "tso_dreadnoughtrdm*": "dreadnought",

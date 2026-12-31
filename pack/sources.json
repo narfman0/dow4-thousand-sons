@@ -285,8 +285,7 @@
     "intercessorsgt",
     "eradicsgt",
     "infiltratsgt",
-    "asintercessorsgt",
-    "asintjumppacksgt"
+    "asintercessorsgt"
    ],
    "hide": [
     "chaos_plasma_pistol",
@@ -358,7 +357,8 @@
   "disc_herald": {
    "source": "daemon_tzeentch_herald",
    "donor": [
-    "outrider"
+    "outrider",
+    "asintjumppacksgt"
    ],
    "args": "--clips idle_1,idle_2,melee_1,melee_2,idle_firing,die",
    "mapping": {
@@ -1117,6 +1117,271 @@
     "idle": [],
     "_note": "exhaust meshes left out; static: the model's idle clips move no bone and the built file came out without one; built box 7.14"
    }
+  },
+  "terminator_autocannon": {
+   "source": "chaos_lord_terminator",
+   "donor": [],
+   "show": [
+    "terminator_body_d2",
+    "foreleg_d2",
+    "standard_chest_armor",
+    "terminator_head_d201_rubrik",
+    "shoulder_undivided_01_d2",
+    "shoulder_undivided_parts_d2",
+    "shoulder_undivided_r_01_d2",
+    "reaper_autocannon",
+    "power_sword_d2"
+   ],
+   "mapping": {
+    "height": 4.71,
+    "idle": [
+     "idle_1",
+     "idle_2"
+    ],
+    "moveSpeed": 3.8,
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2"
+    ],
+    "fire": [
+     "fire_autocannon"
+    ],
+    "die": [
+     "die_1"
+    ],
+    "_note": "the Scarab Occult Terminator with the autocannon he bought; it hangs below his feet, so the height is raised to keep him his size"
+   },
+   "keys": [
+    "spm_terminator_assaultcannon*",
+    "mod_spm_terminator_assaultcannon*",
+    "tso_terminator_assaultcannon*",
+    "tso_wg_terminator_assaultcannon*"
+   ]
+  },
+  "terminator_flamer": {
+   "source": "chaos_lord_terminator",
+   "donor": [],
+   "show": [
+    "terminator_body_d2",
+    "foreleg_d2",
+    "standard_chest_armor",
+    "terminator_head_d201_rubrik",
+    "shoulder_undivided_01_d2",
+    "shoulder_undivided_parts_d2",
+    "shoulder_undivided_r_01_d2",
+    "weapon_combi_flamer",
+    "power_sword_d2"
+   ],
+   "mapping": {
+    "height": 3.2,
+    "idle": [
+     "idle_1",
+     "idle_2"
+    ],
+    "moveSpeed": 3.8,
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2"
+    ],
+    "fire": [
+     "fire_1"
+    ],
+    "die": [
+     "die_1"
+    ],
+    "_note": "the Scarab Occult Terminator with the flamer he bought"
+   },
+   "keys": [
+    "spm_terminator_hvyflamer*",
+    "mod_spm_terminator_hvyflamer*",
+    "tso_terminator_hvyflamer*",
+    "tso_wg_terminator_hvyflamer*"
+   ]
+  },
+  "dreadnought_plasma": {
+   "source": "chaos_dreadnought",
+   "donor": [],
+   "args": "--show corpus,cloth_undivided,foot_r,foot_l,object01,object02,object03,object04,chaos_dreadnought_leg_left_shin,chaos_dreadnought_leg_left,chaos_dreadnought_leg_right_shin,chaos_dreadnought_leg_right,chaos_dreadnought_pelvis,dreadnaught_melee_shoulder_l,dreadnaught_melee_bicep_l,dreadnaught_melee_forearm_l,dreadnaught_melee_wrist_l,dreadnaught_melee_l_panel,dreadnaught_melee_shoulder_r,weapon_plasma_cannon --clips idle_1,run_1,melee_1,melee_2,melee_3,weapon_r_fire_plasma_cannon,die_1",
+   "mapping": {
+    "height": 5.8,
+    "idle": [
+     "idle_1"
+    ],
+    "moveSpeed": 4.8,
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2",
+     "melee_3"
+    ],
+    "fire": [
+     "weapon_r_fire_plasma_cannon"
+    ],
+    "die": [
+     "die_1"
+    ],
+    "_note": "the Dreadnought with the plasma cannon it bought"
+   },
+   "keys": [
+    "spm_dreadnoughtrdm_plasmainci*",
+    "mod_spm_dreadnoughtrdm_plasmainci*",
+    "tso_dreadnoughtrdm_plasmainci*",
+    "tso_wg_dreadnoughtrdm_plasmainci*"
+   ]
+  },
+  "lord_maul": {
+   "source": "chaos_lord_terminator",
+   "donor": [],
+   "args": "--show terminator_body_d2,foreleg_d2,standard_chest_armor,terminator_head_d201,horns_d2_02,shoulder_undivided_01_d2,shoulder_undivided_parts_d2,shoulder_undivided_r_01_d2,cape_d2_01,double_hand_mace_d2,stormbolter_d201 --clips idle_1,idle_2,run_1,melee_1,melee_2,fire_1,die_1",
+   "mapping": {
+    "height": 3.6,
+    "idle": [
+     "idle_1",
+     "idle_2"
+    ],
+    "moveSpeed": 4.2,
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2"
+    ],
+    "fire": [
+     "fire_1"
+    ],
+    "die": [
+     "die_1"
+    ],
+    "_note": "the Lord with the maul he bought"
+   },
+   "keys": [
+    "spm_termcptuniq_hammer*",
+    "mod_spm_termcptuniq_hammer*",
+    "tso_termcptuniq_hammer*",
+    "tso_wg_termcptuniq_hammer*"
+   ]
+  },
+  "lord_autocannon": {
+   "source": "chaos_lord_terminator",
+   "donor": [],
+   "args": "--show terminator_body_d2,foreleg_d2,standard_chest_armor,terminator_head_d201,horns_d2_02,shoulder_undivided_01_d2,shoulder_undivided_parts_d2,shoulder_undivided_r_01_d2,cape_d2_01,power_sword_d2,reaper_autocannon --clips idle_1,idle_2,run_1,melee_1,melee_2,fire_autocannon,die_1",
+   "mapping": {
+    "height": 5.3,
+    "idle": [
+     "idle_1",
+     "idle_2"
+    ],
+    "moveSpeed": 4.2,
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2"
+    ],
+    "fire": [
+     "fire_autocannon"
+    ],
+    "die": [
+     "die_1"
+    ],
+    "_note": "the Lord with the autocannon he bought; the upright barrel makes the built box higher, so the height is raised to keep him his size"
+   },
+   "keys": [
+    "spm_termcptuniq_assaultcannon*",
+    "mod_spm_termcptuniq_assaultcannon*",
+    "tso_termcptuniq_assaultcannon*",
+    "tso_wg_termcptuniq_assaultcannon*"
+   ]
+  },
+  "deceiver_autocannon": {
+   "source": "daemon_deceiver",
+   "donor": [],
+   "hide": [
+    "defiler_heavy_flamer",
+    "rotation"
+   ],
+   "mapping": {
+    "height": 5.2,
+    "idle": [
+     "idle_1",
+     "idle_2"
+    ],
+    "moveSpeed": 3,
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2",
+     "melee_3"
+    ],
+    "fire": [
+     "fire_autocannon"
+    ],
+    "die": [
+     "die"
+    ],
+    "_note": "the Deceiver with the autocannon it bought"
+   },
+   "race": "daemons",
+   "teamcolour": "deamons_race/daemons_of_tzeentch.teamcolour",
+   "surface": {
+    "organic": true
+   },
+   "keys": [
+    "spm_invictor_twinautocannon*",
+    "mod_spm_invictor_twinautocannon*",
+    "tso_invictor_twinautocannon*",
+    "tso_wg_invictor_twinautocannon*"
+   ]
+  },
+  "aspiring_sorcerer_plasma": {
+   "source": "aspiring_sorcerer",
+   "donor": [],
+   "hide": [
+    "chaos_bolt_pistol",
+    "holster"
+   ],
+   "mapping": {
+    "height": 2.8,
+    "idle": [
+     "idle_1",
+     "idle_2",
+     "idle_3"
+    ],
+    "moveSpeed": 8,
+    "move": [
+     "librarian_force_weapon_run_1"
+    ],
+    "melee": [
+     "librarian_force_weapon_melee_1"
+    ],
+    "fire": [
+     "idle_firing"
+    ],
+    "die": [],
+    "_note": "the squad's sorcerer with the plasma pistol he bought"
+   },
+   "keys": [
+    "spm_intercessorsgt_hmrplasma*",
+    "mod_spm_intercessorsgt_hmrplasma*",
+    "tso_intercessorsgt_hmrplasma*",
+    "tso_wg_intercessorsgt_hmrplasma*",
+    "spm_asintercessorsgt_hmrplasma*",
+    "mod_spm_asintercessorsgt_hmrplasma*",
+    "tso_asintercessorsgt_hmrplasma*",
+    "tso_wg_asintercessorsgt_hmrplasma*"
+   ]
   }
  }
 }
