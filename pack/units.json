@@ -1,6 +1,16 @@
 {
   "units": [
-    {"id": "unit_tso_magnus", "boards": false, "donor": "unit_spm_primarch_lion", "population": 20, "upkeep": 90},
+    {"id": "unit_tso_magnus", "boards": false, "donor": "unit_spm_primarch_lion", "population": 20, "upkeep": 90, "own": {
+      "hp": 17500, "contempt": 250, "speed": 5.5, "turn": 1000,
+      "armor": 8, "invuln": 0.2, "vision": 70, "shootRange": 12, "meleeRange": 11, "attackRange": -5, "retreatTime": 14, "retreatSpeed": 5.5, "downedAt": 30, "rating": 20,
+      "weapons": {
+        "wpn_spm_primarch_melee": {"damage": 2700, "ap": 10, "invulnAp": 0, "minRange": 0, "maxRange": -1, "optimalRange": 14, "cooldown": 0},
+        "wpn_spm_primarch_charge": {"damage": 240, "ap": 1, "invulnAp": 0, "minRange": 5, "maxRange": 30, "optimalRange": 14, "cooldown": 0}
+      },
+      "orders": ["abi_com_retreat", "abi_com_general_hero_reinforcement"],
+      "abilities": ["abi_spm_primarch_aggroreduction"],
+      "slots": ["upg_spm_lion_battlecry", "upg_spm_lion_charge"]
+    }},
     {"id": "unit_tso_lord", "donor": "unit_spm_termcptuniq_default"},
     {"id": "unit_tso_sorcerer", "donor": "unit_spm_chflibruniq_default"},
     {"id": "unit_tso_changer", "boards": false, "donor": "unit_spm_chaplainuniq_default"},
@@ -19,6 +29,8 @@
     "unit_spm_infernus": ["upg_spm_intercessor_stalkerboltrifle", "upg_spm_intercessor_autoboltrifle", "upg_spm_intercessor_auxgrenade", "upg_spm_intercessorsgt_pwrflame", "upg_spm_intercessorsgt_hmrplasma", "upg_spm_intercessor_grenade_ability"]
   },
   "abilities": {
+    "abi_spm_lion_battlecry": {"cooldown": 45, "duration": 15, "radius": 30, "buff": {"AllDamage": 0.75, "IncomingDamageMultiplier": -0.8}},
+    "abi_spm_primarch_aggroreduction": {"buff": {"AggroWeight": -0.75}},
     "abi_tso_brimstone_bomb": {"like": "abi_spm_general_grenade_throw", "give": ["unit_spm_infernus"]},
     "abi_tso_splitting_flesh": {"like": "abi_spm_infiltrator_restore_model", "give": ["unit_spm_infernus"]},
     "abi_tso_warpfire_bolts": {"like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_intercessor"], "without": ["DamageTarget"], "duration": 8, "cooldown": 40, "buff": {"FiringRate": 0}, "with": [["buff_nec_skorpekhlduniq_madness", "AllDamage", 0.2], ["buff_adm_skimarshaluniq_statboost_buff", "ArmorPenetration", 4]]},
