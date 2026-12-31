@@ -76,6 +76,8 @@
     "Icons_strat_spm_debuff_globalcombat": "curse",
     "Icons_strat_spm_util_globalreveal": "warp_sight",
     "Icon_strat_spm_reinforce_terminator": "scarabs",
+    "abi_tso_brimstone_bomb": "abi_grenade",
+    "abi_tso_splitting_flesh": "abi_regrow",
     "abi_spm_infiltrator_restore_model": "abi_regrow",
     "upg_spm_infiltrat_heal": "abi_regrow",
     "abi_spm_termcptuniq_offense_debuff": "abi_weaken",

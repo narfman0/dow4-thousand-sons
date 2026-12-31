@@ -1,5 +1,15 @@
 {
  "names": {
+  "tooltip_abi_tso_splitting_flesh_title": "Splitting Flesh",
+  "tooltip_abi_tso_splitting_flesh_content": "Lost members return one by one over time, at no cost.",
+  "upg_tso_splitting_flesh_name": "Splitting Flesh",
+  "upg_tso_splitting_flesh_description": "Lost members return one by one over time, at no cost.",
+  "tooltip_abi_tso_brimstone_bomb_title": "Brimstone Bomb",
+  "tooltip_abi_tso_brimstone_bomb_content": "• <indent=3%>Throw a grenade at target enemy, dealing area damage</indent>\n• <indent=3%>Negates cover</indent>",
+  "upg_tso_brimstone_bomb_name": "Brimstone Bomb",
+  "upg_tso_brimstone_bomb_description": "• <indent=3%>Throw a grenade at target enemy, dealing area damage</indent>\n• <indent=3%>Negates cover</indent>",
+  "unit_tso_infernus_pyreblaster_role": "Daemon Infantry",
+  "unit_tso_infernus_pyreblaster_description": "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Lost members return</indent>",
   "unit_tso_magnus_name": "Magnus the Red",
   "unit_tso_lord_name": "Scarab Occult Lord",
   "unit_tso_sorcerer_name": "Exalted Sorcerer",

@@ -7,9 +7,15 @@
     {"id": "unit_tso_exalted", "donor": "unit_spm_phoboscptuniq_default"}
   ],
   "offers": [
-    {"at": "bdg_spm_hq", "like": "unit_spm_chflibruniq_default", "unit": "unit_tso_magnus", "price": [1200, 150], "time": 45, "needs": "bdg_spm_production3_s2"}
+    {"at": "bdg_spm_hq", "like": "unit_spm_chflibruniq_default", "unit": "unit_tso_magnus", "price": [1200, 150], "time": 45, "needs": "bdg_spm_production3_s2"},
+    {"at": "bdg_spm_production1", "like": "unit_spm_intercessor_boltrifle_default", "unit": "unit_spm_infernus_pyreblaster", "price": [260, 0], "time": 15, "marks": true, "rating": 5}
   ],
+  "drop": {
+    "unit_spm_infernus": ["upg_spm_intercessor_stalkerboltrifle", "upg_spm_intercessor_autoboltrifle", "upg_spm_intercessor_auxgrenade", "upg_spm_intercessorsgt_pwrflame", "upg_spm_intercessorsgt_hmrplasma", "upg_spm_intercessor_grenade_ability"]
+  },
   "abilities": {
+    "abi_tso_brimstone_bomb": {"like": "abi_spm_general_grenade_throw", "give": ["unit_spm_infernus"]},
+    "abi_tso_splitting_flesh": {"like": "abi_spm_infiltrator_restore_model", "give": ["unit_spm_infernus"]},
     "abi_tso_warpfire_bolts": {"like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_intercessor"], "without": ["DamageTarget"], "duration": 8, "cooldown": 40, "buff": {"FiringRate": 0}, "with": [["buff_nec_skorpekhlduniq_madness", "AllDamage", 0.2], ["buff_adm_skimarshaluniq_statboost_buff", "ArmorPenetration", 4]]},
     "abi_tso_hollow_armour": {"like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_asintercessor"], "without": ["DamageTarget"], "duration": 8, "cooldown": 45, "buff": {"FiringRate": 0}, "with": [["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", -0.35]]},
     "abi_tso_warp_knit_flesh": {"like": "abi_adm_tchnoarchuniq_selfrepair", "give": ["unit_spm_bladeguard"], "fallen": true, "amount": 3.125, "without": ["SetAnimatorParameter"]},
@@ -26,7 +32,7 @@
   },
   "stats": {
     "unit_spm_infiltrat": {"squad": 2.0, "hp": 0.5, "damage": 0.5, "cost": 0.75},
-    "unit_spm_infernus": {"hp": 0.8, "damage": 1.1},
+    "unit_spm_infernus": {"hp": 0.8, "damage": 1.1, "upkeep": 20.8},
     "unit_spm_asintjumppack": {"hp": 0.9, "speed": 1.2, "damage": 1.05},
     "unit_spm_bladeguard": {"hp": 1.1, "speed": 1.15, "damage": 1.1, "cost": 1.32},
     "unit_spm_dreadnoughtrdm": {"hp": 1.05, "damage": 1.1, "speed": 0.95},

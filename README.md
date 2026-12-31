@@ -57,6 +57,9 @@ get him.
 | Lord of Change | `unit_spm_chaplainuniq*` |
 | Tzeentch Sorcerer | `unit_spm_phoboscptuniq*` |
 
+**Not in 0.6.0:** Pink Horrors are on sale, in the Chaos Temple beside the Rubric Marines: 260 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
+them. Computer players do not buy them yet. It needs a shared plugin newer than 0.6.0.
+
 ## Abilities
 
 *New in 0.6.0; it needs the shared plugin 0.6.0, so update both together. Tested in matches on 2026-12-30.* Sorcerers lead, empty suits of armour obey: what
@@ -67,6 +70,7 @@ own numbers, names and texts; their effects and sounds are stock. **New** ones a
 |---|---|
 | Cultists | Shroud of Shadow (invisible from a distance); equipment: Praise the Changer (more Cabal Power) or Fleshchange (lost members come back) |
 | Rubric Marines | Frag Grenades; **Warpfire Bolts**: +20 % damage and more armour penetration for 8 s |
+| Pink Horrors (not in 0.6.0) | Brimstone Bomb; **Splitting Flesh** (always on): lost members come back one by one, free |
 | Khopesh Rubricae | **Hollow Armour**: 35 % less damage taken for 8 s |
 | Screamers of Tzeentch | Swoop |
 | Possessed | **Warp-Knit Flesh** (always on): badly hurt, the squad heals |
