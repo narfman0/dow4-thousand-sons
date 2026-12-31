@@ -58,18 +58,18 @@ get him.
 | Lord of Change | `unit_spm_chaplainuniq*` |
 | Tzeentch Sorcerer | `unit_spm_phoboscptuniq*` |
 
-**Not in 0.6.0:** Pink Horrors are on sale, in the Chaos Temple beside the Rubric Marines: 260 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
-them. Computer players do not buy them yet. It needs a shared plugin newer than 0.6.0.
+**New in 0.7.0:** Pink Horrors are on sale, in the Chaos Temple beside the Rubric Marines: 260 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
+them. Computer players do not buy them yet. It needs the shared plugin 0.7.0.
 
 ## Transports
 
-Not in 0.6.0. The Chaos Land Raider carries two squads, commanders on foot included. Select infantry and right-click on the transport to board; its button
+*New in 0.7.0.* The Chaos Land Raider carries two squads, commanders on foot included. Select infantry and right-click on the transport to board; its button
 "Unload" lets everybody out. A squad inside keeps its card in the unit bar, grey, and nobody shoots from inside. When the transport is destroyed,
 its passengers are thrown out with 40 % less health. Vehicles, walkers, Heralds of Tzeentch on their discs, Screamers, the Lord of Change and Magnus stay outside. The computer player
 does not load its transports.
 
 New beside it: the **Chaos Rhino**, 280 requisition, 20 power, 20 seconds, from the first vehicle building, without its upgrade. It carries two squads, is faster than the
-tanks and lightly armoured, and has only a combi-bolter against infantry. The computer player does not buy it. It needs a shared plugin newer than 0.6.0.
+tanks and lightly armoured, and has only a combi-bolter against infantry. The computer player does not buy it. It needs the shared plugin 0.7.0.
 
 ## Abilities
 
@@ -81,7 +81,7 @@ own numbers, names and texts; their effects and sounds are stock. **New** ones a
 |---|---|
 | Cultists | Shroud of Shadow (invisible from a distance); equipment: Praise the Changer (more Cabal Power) or Fleshchange (lost members come back) |
 | Rubric Marines | Frag Grenades; **Warpfire Bolts**: +20 % damage and more armour penetration for 8 s |
-| Pink Horrors (not in 0.6.0) | Brimstone Bomb; **Splitting Flesh** (always on): lost members come back one by one, free |
+| Pink Horrors (new in 0.7.0) | Brimstone Bomb; **Splitting Flesh** (always on): lost members come back one by one, free |
 | Khopesh Rubricae | **Hollow Armour**: 35 % less damage taken for 8 s |
 | Screamers of Tzeentch | Swoop |
 | Possessed | **Warp-Knit Flesh** (always on): badly hurt, the squad heals |
