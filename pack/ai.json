@@ -4,16 +4,16 @@
     {"cultists": 1, "rubrics": 0.6, "horrors": 0.6},
     {"rubrics": 1, "horrors": 0.6, "khopesh": 0.9},
     {"rubrics": 0.8, "horrors": 0.5, "khopesh": 0.9, "havocs": 0.3, "possessed": 0.6},
-    {"rubrics": 0.4, "horrors": 0.3, "khopesh": 0.5, "cabal": 0.7, "occult": 1, "deceiver": 0.8, "heralds": 0.4, "possessed": 1.1, "havocs": 0.3},
+    {"rubrics": 0.24, "horrors": 0.24, "khopesh": 0.8, "cabal": 0.7, "occult": 1, "deceiver": 0.8, "heralds": 0.4, "possessed": 1.76, "havocs": 0.3},
     {"cultists": 0.15, "rubrics": 0.15, "khopesh": 0.15, "horrors": 0.15, "cabal": 0.15, "occult": 0.15, "heralds": 0.15, "possessed": 0.15, "havocs": 0.15, "deceiver": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15},
     {"cultists": 0.15, "rubrics": 0.15, "khopesh": 0.15, "horrors": 0.15, "cabal": 0.15, "occult": 0.15, "heralds": 0.15, "possessed": 0.15, "havocs": 0.15, "deceiver": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15},
     {"cultists": 0.15, "rubrics": 0.15, "khopesh": 0.15, "horrors": 0.15, "cabal": 0.15, "occult": 0.15, "heralds": 0.15, "possessed": 0.15, "havocs": 0.15, "deceiver": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15}
   ],
   "lateFrom": 4,
   "late": {
-    "occult": {"occult": 1.3, "predator": 1.5, "possessed": 0.8, "cabal": 0.5, "raider": 0.7},
-    "cabal": {"cabal": 0.8, "dreadnought": 1.8, "predator": 1.3, "rubrics": 0.5},
-    "daemons": {"deceiver": 1, "possessed": 1.4, "heralds": 0.8, "horrors": 0.8, "predator": 1.2}
+    "occult": {"occult": 2, "predator": 2, "possessed": 0.8, "cabal": 0.5, "raider": 1.12},
+    "cabal": {"cabal": 0.8, "dreadnought": 2, "predator": 0.78, "rubrics": 0.5},
+    "daemons": {"deceiver": 1, "possessed": 2, "heralds": 0.8, "horrors": 0.8, "predator": 0.72}
   },
   "army": [[2, 4], [3, 5], [4, 7], [6, 8], [7, 9], [9, 11], [11, 13]],
   "strength": [[10, 18], [14, 24], [20, 38], [34, 54], [52, 82], [82, 130], [130, 200]],
@@ -53,5 +53,20 @@
     "dreadnought": {"tier": 2, "units": {"unit_spm_dreadnoughtrdm_onsgatling_default": 1}},
     "predator": {"tier": 2, "units": {"unit_spm_gladiator_reaper_default": 1}},
     "raider": {"tier": 2, "units": {"unit_spm_repulsorexec_plasmainci_default": 1}}
+  },
+  "wargear": {
+    "occult": ["upg_spm_terminator_assaultcannon", "upg_spm_terminator_hvyflamer"],
+    "cabal": ["upg_spm_eliminator_lasfusil", "upg_spm_eliminatorsgt_instigatorcarbine", "upg_spm_terminator_assaultcannon", "upg_spm_terminator_hvyflamer"],
+    "daemons": ["upg_spm_terminator_assaultcannon", "upg_spm_terminator_hvyflamer"]
+  },
+  "research": {
+    "occult": ["res_spm_resistance_meleedamage_1", "res_spm_veterancy_common_1", "res_spm_conquerspeed_1", "res_spm_advancedprod_damage_1", "res_spm_tank_invulsave_1", "res_spm_veterancy_production2_1", "res_spm_vehicle_listeningpost_toughness_1", "res_spm_aoc_boost_1", "res_spm_production2_productionspeed_terminator", "res_spm_reservespeed_skipmarker_1", "res_spm_startingunits_armor_1", "res_spm_productionspeed_prod1", "res_spm_production3_xp_buff_1", "res_spm_reserve_slots_1", "res_spm_redeployment_slots_1", "res_spm_vanguard_armor_1", "res_spm_walker_toughness_1", "res_spm_stealth_strength_1"],
+    "cabal": ["res_spm_resistance_meleedamage_1", "res_spm_tank_invulsave_1", "res_spm_advancedprod_damage_1", "res_spm_conquerspeed_1", "res_spm_veterancy_common_1", "res_spm_veterancy_production2_1", "res_spm_vehicle_listeningpost_toughness_1", "res_spm_walker_toughness_1", "res_spm_startingunits_armor_1", "res_spm_aoc_boost_1", "res_spm_productionspeed_prod1", "res_spm_reservespeed_skipmarker_1", "res_spm_production3_xp_buff_1", "res_spm_reserve_slots_1", "res_spm_vanguard_armor_1", "res_spm_redeployment_slots_1", "res_spm_stealth_strength_1", "res_spm_production2_productionspeed_terminator", "res_spm_outrider_meleedamage_1"],
+    "daemons": ["res_spm_resistance_meleedamage_1", "res_spm_veterancy_common_1", "res_spm_conquerspeed_1", "res_spm_vehicle_listeningpost_toughness_1", "res_spm_veterancy_production2_1", "res_spm_tank_invulsave_1", "res_spm_advancedprod_damage_1", "res_spm_aoc_boost_1", "res_spm_walker_toughness_1", "res_spm_reservespeed_skipmarker_1", "res_spm_startingunits_armor_1", "res_spm_outrider_meleedamage_1", "res_spm_vanguard_armor_1", "res_spm_productionspeed_prod1", "res_spm_stealth_strength_1", "res_spm_reserve_slots_1", "res_spm_redeployment_slots_1", "res_spm_production2_productionspeed_terminator", "res_spm_production3_xp_buff_1"]
+  },
+  "stratagems": {
+    "occult": ["strat_spm_buff_veterancy", "strat_spm_attack_orbitalbeam"],
+    "cabal": ["strat_spm_buff_veterancy", "strat_spm_attack_orbitalbeam"],
+    "daemons": ["strat_spm_attack_orbitalbeam", "strat_spm_buff_veterancy"]
   }
 }
