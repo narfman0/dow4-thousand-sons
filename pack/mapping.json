@@ -53,6 +53,7 @@
     },
     "rubric_blade": {
       "source": "rubric_blade",
+      "rightHanded": true,
       "idle": [
         "melee_idle_1",
         "idle_1"
