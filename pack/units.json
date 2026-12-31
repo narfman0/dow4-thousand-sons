@@ -16,7 +16,7 @@
     "abi_tso_veil_of_fate": {"like": "abi_adm_skimarshaluniq_aurabuff", "give": ["unit_spm_outrider"], "radius": 20, "stack": false, "buff": {"AllDamage": 0, "IncomingDamageMultiplier": -0.1}},
     "abi_tso_warp_discharge": {"like": "abi_nec_chronomancuniq_lightning", "give": ["unit_spm_dreadnoughtrdm"], "damage": 0.8, "cooldown": 45},
     "abi_spm_invictor_fragstorm_attack": {"like": "abi_spm_termcptuniq_offense_debuff", "radius": 25, "duration": 8, "cooldown": 45, "buff": {"AllDamage": -0.15}, "with": [["buff_nec_chronomancuniq_timefreeze_bubble_debuff", "MotionSpeed", -0.3]], "auto": "aoe_damage_owner_center"},
-    "abi_tso_smoke_launchers": {"like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_gladiator"], "without": ["DamageTarget"], "duration": 8, "cooldown": 45, "buff": {"FiringRate": 0}, "with": [["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", -0.35]]},
+    "abi_tso_smoke_launchers": {"like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_gladiator"], "without": ["DamageTarget"], "duration": 8, "cooldown": 45, "smoke": true, "buff": {"FiringRate": 0}, "with": [["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", -0.35]]},
     "abi_spm_lion_charge": {"like": "abi_spm_chflibruniq_smite_lightning", "damage": 2.0, "cooldown": 35},
     "abi_tso_crimson_kings_design": {"like": "abi_adm_skimarshaluniq_aurabuff", "give": ["unit_spm_primarch_lion"], "radius": 25, "stack": false, "buff": {"AllDamage": 0.1, "IncomingDamageMultiplier": -0.1}},
     "abi_spm_chaplainuniq_charge": {"like": "abi_spm_chflibruniq_smite_lightning", "cooldown": 25}
