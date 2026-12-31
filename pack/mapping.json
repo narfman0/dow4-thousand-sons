@@ -3,6 +3,7 @@
   "models": {
     "cultist": {
       "source": "cultist",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
@@ -73,6 +74,7 @@
     },
     "terminator": {
       "source": "terminator",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2"
@@ -161,6 +163,7 @@
     },
     "cabalist": {
       "source": "cabalist",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
@@ -181,6 +184,7 @@
     },
     "aspiring_sorcerer": {
       "source": "aspiring_sorcerer",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
@@ -281,6 +285,7 @@
     },
     "magnus": {
       "source": "stl_magnus",
+      "leftHanded": true,
       "height": 8.0,
       "moveSpeed": 2.0,
       "idle": [
@@ -302,6 +307,7 @@
     },
     "lord": {
       "source": "lord",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2"
@@ -325,6 +331,7 @@
     },
     "sorcerer": {
       "source": "sorcerer",
+      "leftHanded": true,
       "idle": [
         "idle_2",
         "idle_3"
@@ -376,6 +383,7 @@
     },
     "exalted": {
       "source": "exalted",
+      "leftHanded": true,
       "idle": [
         "idle_2",
         "idle_3"
@@ -740,6 +748,7 @@
     },
     "terminator_autocannon": {
       "source": "terminator_autocannon",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2"
@@ -763,6 +772,7 @@
     },
     "terminator_flamer": {
       "source": "terminator_flamer",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2"
@@ -817,6 +827,7 @@
     },
     "lord_maul": {
       "source": "lord_maul",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2"
@@ -840,6 +851,7 @@
     },
     "lord_autocannon": {
       "source": "lord_autocannon",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2"
@@ -898,6 +910,7 @@
     },
     "aspiring_sorcerer_plasma": {
       "source": "aspiring_sorcerer_plasma",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",

@@ -10,6 +10,7 @@
    ],
    "args": "--show chaos_cultist_unit_torso,space_marine_shoulder_pad_l,space_marine_shoulder_pad_r,cultist_sword,chaos_bolt_pistol --clips idle_1,idle_2,idle_3,run_1,melee_1,fire,die_1,die_2",
    "mapping": {
+    "leftHanded": true,
     "height": 2.3,
     "idle": [
      "idle_1",
@@ -135,6 +136,7 @@
     "power_sword_d2"
    ],
    "mapping": {
+    "leftHanded": true,
     "height": 3.2,
     "idle": [
      "idle_1",
@@ -261,6 +263,7 @@
     "holster"
    ],
    "mapping": {
+    "leftHanded": true,
     "height": 2.8,
     "idle": [
      "idle_1",
@@ -293,6 +296,7 @@
     "holster"
    ],
    "mapping": {
+    "leftHanded": true,
     "height": 2.8,
     "idle": [
      "idle_1",
@@ -432,6 +436,7 @@
     "primarch"
    ],
    "mapping": {
+    "leftHanded": true,
     "height": 8.0,
     "moveSpeed": 2.0,
     "idle": [
@@ -460,6 +465,7 @@
    ],
    "args": "--show terminator_body_d2,foreleg_d2,standard_chest_armor,terminator_head_d201,horns_d2_02,shoulder_undivided_01_d2,shoulder_undivided_parts_d2,shoulder_undivided_r_01_d2,cape_d2_01,power_sword_d2,stormbolter_d201 --clips idle_1,idle_2,run_1,melee_1,melee_2,fire_1,die_1",
    "mapping": {
+    "leftHanded": true,
     "height": 3.6,
     "idle": [
      "idle_1",
@@ -489,6 +495,7 @@
    ],
    "args": "--show chaos_sorcerer_legs,chaos_sorcerer_shoulderpad_l,chaos_sorcerer_shoulderpad_r,chaos_sorcerer_bedlam_staff,chaos_bolt_pistol --clips idle_2,idle_3,run_1,librarian_force_weapon_melee_1,fire,die_1",
    "mapping": {
+    "leftHanded": true,
     "height": 3.5,
     "idle": [
      "idle_2",
@@ -558,6 +565,7 @@
     "the_key"
    ],
    "mapping": {
+    "leftHanded": true,
     "height": 3.2,
     "idle": [
      "idle_2",
@@ -1137,6 +1145,7 @@
     "power_sword_d2"
    ],
    "mapping": {
+    "leftHanded": true,
     "height": 4.71,
     "idle": [
      "idle_1",
@@ -1180,6 +1189,7 @@
     "power_sword_d2"
    ],
    "mapping": {
+    "leftHanded": true,
     "height": 3.2,
     "idle": [
      "idle_1",
@@ -1246,6 +1256,7 @@
    "donor": [],
    "args": "--show terminator_body_d2,foreleg_d2,standard_chest_armor,terminator_head_d201,horns_d2_02,shoulder_undivided_01_d2,shoulder_undivided_parts_d2,shoulder_undivided_r_01_d2,cape_d2_01,double_hand_mace_d2,stormbolter_d201 --clips idle_1,idle_2,run_1,melee_1,melee_2,fire_1,die_1",
    "mapping": {
+    "leftHanded": true,
     "height": 3.6,
     "idle": [
      "idle_1",
@@ -1279,6 +1290,7 @@
    "donor": [],
    "args": "--show terminator_body_d2,foreleg_d2,standard_chest_armor,terminator_head_d201,horns_d2_02,shoulder_undivided_01_d2,shoulder_undivided_parts_d2,shoulder_undivided_r_01_d2,cape_d2_01,power_sword_d2,reaper_autocannon --clips idle_1,idle_2,run_1,melee_1,melee_2,fire_autocannon,die_1",
    "mapping": {
+    "leftHanded": true,
     "height": 5.3,
     "idle": [
      "idle_1",
@@ -1358,6 +1370,7 @@
     "holster"
    ],
    "mapping": {
+    "leftHanded": true,
     "height": 2.8,
     "idle": [
      "idle_1",
