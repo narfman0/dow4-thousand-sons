@@ -236,7 +236,12 @@
       ],
       "height": 2.73,
       "move": [],
-      "_note": "no move clip by name (fine for tanks and skimmers)"
+      "_note": "no move clip by name (fine for tanks and skimmers)",
+      "muzzle": {
+        "eff_R_bolterpistol": ["bip01 r hand", 0.9135, 1.802, 0.6116],
+        "eff_R_gun": ["bip01 r hand", 0.9135, 1.802, 0.6116],
+        "eff_L_gun": ["bip01 r hand", 0.9135, 1.802, 0.6116]
+      }
     },
     "deceiver": {
       "source": "deceiver",
@@ -259,7 +264,16 @@
       "die": [
         "die"
       ],
-      "height": 5.2
+      "height": 5.2,
+      "muzzle": {
+        "eff_incendium_01": ["defiler_battlecannon", -0.01907, 1.894, 2.523],
+        "eff_heavybolter": ["defiler_battlecannon", -0.01907, 1.894, 2.523],
+        "eff_fragstormgrenadelauncher_01": ["defiler_battlecannon", -0.01907, 1.894, 2.523],
+        "eff_fragstormgrenadelauncher_02": ["defiler_battlecannon", -0.01907, 1.894, 2.523],
+        "eff_fragstormgrenadelauncher_03": ["defiler_battlecannon", -0.01907, 1.894, 2.523],
+        "eff_ironhailheavystubber_R": ["defiler_battlecannon", -0.01907, 1.894, 2.523],
+        "eff_ironhailheavystubber_L": ["defiler_battlecannon", -0.01907, 1.894, 2.523]
+      }
     },
     "magnus": {
       "source": "stl_magnus",
@@ -347,7 +361,13 @@
       ],
       "height": 5.6,
       "fire": [],
-      "lift": -1.0
+      "lift": -1.0,
+      "muzzle": {
+        "rider_eff_staff": ["bip01 r hand", 1.507, 3.69, 0.435],
+        "rider_eff_R_hand": ["bip01 r hand", 1.507, 3.69, 0.435],
+        "eff_R_gun": ["bip01 r hand", 1.507, 3.69, 0.435],
+        "eff_L_gun": ["bip01 r hand", 1.507, 3.69, 0.435]
+      }
     },
     "exalted": {
       "source": "exalted",
@@ -391,7 +411,19 @@
         "die_1"
       ],
       "height": 5.8,
-      "_note": "plain hull (vis_master), left claw, right autocannon; built box 3.71 with the icon on the hull"
+      "_note": "plain hull (vis_master), left claw, right autocannon; built box 3.71 with the icon on the hull",
+      "muzzle": {
+        "eff_fraglauncher_L1": ["weapon_autocannon", 1.117, 1.838, 2.211],
+        "eff_fraglauncher_L": ["weapon_autocannon", 1.117, 1.838, 2.211],
+        "eff_fraglauncher_L3": ["weapon_autocannon", 1.117, 1.838, 2.211],
+        "eff_fraglauncher_L2": ["weapon_autocannon", 1.117, 1.838, 2.211],
+        "eff_fraglauncher_R1": ["weapon_autocannon", 1.117, 1.838, 2.211],
+        "eff_fraglauncher_R": ["weapon_autocannon", 1.117, 1.838, 2.211],
+        "eff_fraglauncher_R3": ["weapon_autocannon", 1.117, 1.838, 2.211],
+        "eff_fraglauncher_R2": ["weapon_autocannon", 1.117, 1.838, 2.211],
+        "eff_R_heavyonslaughtgatlingcannon": ["weapon_autocannon", 1.117, 1.838, 2.211],
+        "eff_heavyflamer": ["dreadnaught_melee_wrist_l", -1.283, 0.7351, 1.062]
+      }
     },
     "predator": {
       "source": "predator",
@@ -430,7 +462,19 @@
             "aim_vertical_right"
           ]
         }
-      ]
+      ],
+      "muzzle": {
+        "eff_L_heavy_onslaught_gatling_cannon": ["autocannon_barel_1", 0.2178, 2.198, 2.891],
+        "eff_R_heavy_onslaught_gatling_cannon": ["autocannon_barel_1", 0.2178, 2.198, 2.891],
+        "eff_L_tempest_bolter_reaper_01": ["hb_barrel_l_1", -2.103, 1.196, 0.7864],
+        "eff_L_tempest_bolter_reaper_02": ["hb_barrel_l_1", -2.103, 1.196, 0.7864],
+        "eff_L_tempest_bolter_reaper_03": ["hb_barrel_l_1", -2.103, 1.196, 0.7864],
+        "eff_L_tempest_bolter_reaper_04": ["hb_barrel_l_1", -2.103, 1.196, 0.7864],
+        "eff_R_tempest_bolter_reaper_01": ["hb_barrel_r_1", 2.103, 1.196, 0.7864],
+        "eff_R_tempest_bolter_reaper_02": ["hb_barrel_r_1", 2.103, 1.196, 0.7864],
+        "eff_R_tempest_bolter_reaper_03": ["hb_barrel_r_1", 2.103, 1.196, 0.7864],
+        "eff_R_tempest_bolter_reaper_04": ["hb_barrel_r_1", 2.103, 1.196, 0.7864]
+      }
     },
     "vindicator": {
       "source": "vindicator",
@@ -460,7 +504,15 @@
           "yaw": "aim_horizontal_hull",
           "arc": 50
         }
-      ]
+      ],
+      "muzzle": {
+        "eff_L_twin_las_talon": ["vindicator_gun", -0.4675, 1.491, 3.04],
+        "eff_R_twin_las_talon": ["vindicator_gun", -0.4675, 1.491, 3.04],
+        "eff_L_multi_melta_valiant_01": ["vindicator_gun", -0.4675, 1.491, 3.04],
+        "eff_L_multi_melta_valiant_02": ["vindicator_gun", -0.4675, 1.491, 3.04],
+        "eff_R_multi_melta_valiant_01": ["vindicator_gun", -0.4675, 1.491, 3.04],
+        "eff_R_multi_melta_valiant_02": ["vindicator_gun", -0.4675, 1.491, 3.04]
+      }
     },
     "land_raider": {
       "source": "land_raider",
@@ -505,7 +557,26 @@
           "yaw": "aim_horizontal_hull",
           "arc": 50
         }
-      ]
+      ],
+      "muzzle": {
+        "eff_weapon_twinIcarusIronhailHeavyStubber_L": ["hb_barrels_1", -0.4999, 2.6, 2.404],
+        "eff_weapon_twinIcarusIronhailHeavyStubber_R": ["hb_barrels_1", -0.294, 2.6, 2.404],
+        "eff_weapon_heavyOnslaughtGatlingCannon": ["hb_barrels_1", -0.294, 2.6, 2.404],
+        "eff_L_frag_grenade_4": ["hb_barrels_1", -0.294, 2.6, 2.404],
+        "eff_L_frag_grenade_5": ["hb_barrels_1", -0.294, 2.6, 2.404],
+        "eff_L_frag_grenade_6": ["hb_barrels_1", -0.294, 2.6, 2.404],
+        "eff_R_frag_grenade_4": ["hb_barrels_1", -0.294, 2.6, 2.404],
+        "eff_R_frag_grenade_5": ["hb_barrels_1", -0.294, 2.6, 2.404],
+        "eff_R_frag_grenade_6": ["hb_barrels_1", -0.294, 2.6, 2.404],
+        "eff_weapon_heavyLaserDestroyer": ["land_raider_lascannons_r", 2.89, 1.902, 0.7654],
+        "eff_weapon_twinHeavyBolter_R": ["hb_barrels_1", -0.08803, 2.6, 2.404],
+        "eff_weapon_twinHeavyBolter_L": ["hb_barrels_1", -0.4999, 2.6, 2.404],
+        "eff_weapon_stormbolters_L1": ["hb_barrels_1", -0.4999, 2.6, 2.404],
+        "eff_weapon_stormbolters_L2": ["hb_barrels_1", -0.4999, 2.6, 2.404],
+        "eff_weapon_stormbolters_R1": ["hb_barrels_1", -0.08803, 2.6, 2.404],
+        "eff_weapon_stormbolters_R2": ["hb_barrels_1", -0.08803, 2.6, 2.404],
+        "eff_weapon_macroplasmaincinerator": ["land_raider_lascannons_r", 2.89, 1.902, 0.7654]
+      }
     },
     "bld_hq": {
       "source": "bld_hq",
@@ -729,7 +800,15 @@
         "die_1"
       ],
       "height": 5.8,
-      "_note": "the Dreadnought with the plasma cannon it bought"
+      "_note": "the Dreadnought with the plasma cannon it bought",
+      "muzzle": {
+        "eff_macroplasmaincinerator": ["weapon_plasma_cannon", 1.152, 1.828, 1.5],
+        "eff_stormbolter_L1": ["weapon_plasma_cannon", 1.152, 1.828, 1.5],
+        "eff_stormbolter_L2": ["weapon_plasma_cannon", 1.152, 1.828, 1.5],
+        "eff_stormbolter_R1": ["weapon_plasma_cannon", 1.152, 1.828, 1.5],
+        "eff_stormbolter_R2": ["weapon_plasma_cannon", 1.152, 1.828, 1.5],
+        "eff_onslaughtgatlingcannon": ["dreadnaught_melee_wrist_l", -1.283, 0.7351, 1.062]
+      }
     },
     "lord_maul": {
       "source": "lord_maul",
@@ -799,7 +878,17 @@
         "die"
       ],
       "height": 5.2,
-      "_note": "the Deceiver with the autocannon it bought"
+      "_note": "the Deceiver with the autocannon it bought",
+      "muzzle": {
+        "eff_twinautocannon_01": ["autocannon", 1.767, 3.607, 0.8992],
+        "eff_twinautocannon_02": ["autocannon", 1.767, 3.607, 0.8992],
+        "eff_heavybolter": ["defiler_battlecannon", -0.01907, 1.894, 2.523],
+        "eff_fragstormgrenadelauncher_01": ["defiler_battlecannon", -0.01907, 1.894, 2.523],
+        "eff_fragstormgrenadelauncher_02": ["defiler_battlecannon", -0.01907, 1.894, 2.523],
+        "eff_fragstormgrenadelauncher_03": ["defiler_battlecannon", -0.01907, 1.894, 2.523],
+        "eff_ironhailheavystubber_R": ["defiler_battlecannon", -0.01907, 1.894, 2.523],
+        "eff_ironhailheavystubber_L": ["defiler_battlecannon", -0.01907, 1.894, 2.523]
+      }
     },
     "aspiring_sorcerer_plasma": {
       "source": "aspiring_sorcerer_plasma",
