@@ -1,5 +1,10 @@
 {
  "names": {
+  "unit_tso_rhino_name": "Chaos Rhino",
+  "unit_tso_rhino_role": "Transport",
+  "unit_tso_rhino_description": "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>",
+  "upg_tso_rhino_name": "Combi-Bolter",
+  "upg_tso_rhino_description": "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>",
   "tooltip_abi_tso_splitting_flesh_title": "Splitting Flesh",
   "tooltip_abi_tso_splitting_flesh_content": "Lost members return one by one over time, at no cost.",
   "upg_tso_splitting_flesh_name": "Splitting Flesh",
