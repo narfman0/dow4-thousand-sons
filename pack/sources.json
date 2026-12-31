@@ -197,6 +197,7 @@
    ],
    "args": "--clips idle_1,idle_2,move_glide,melee_attack_1,melee_attack_2,melee_attack_3,die_1",
    "mapping": {
+    "paintedIn": [49, 99, 156, 152, 106, 204, 255, 214, 63],
     "height": 0.9,
     "idle": [
      "idle_1",
@@ -362,6 +363,7 @@
    ],
    "args": "--clips idle_1,idle_2,melee_1,melee_2,idle_firing,die",
    "mapping": {
+    "paintedIn": [49, 99, 156, 152, 106, 204, 255, 214, 63],
     "height": 2.73,
     "idle": [
      "idle_1",
@@ -396,6 +398,7 @@
     "rotation1"
    ],
    "mapping": {
+    "paintedIn": [49, 99, 156, 152, 106, 204, 255, 214, 63],
     "height": 5.2,
     "idle": [
      "idle_1",
@@ -514,6 +517,7 @@
    ],
    "args": "--vis vis_body,vis_sword --clips idle_1,idle_2,move_1,melee_1,melee_2,melee_3,die_1",
    "mapping": {
+    "paintedIn": [49, 99, 156, 152, 106, 204, 255, 214, 63],
     "height": 5.6,
     "idle": [
      "idle_1",
@@ -1311,6 +1315,7 @@
     "rotation"
    ],
    "mapping": {
+    "paintedIn": [49, 99, 156, 152, 106, 204, 255, 214, 63],
     "height": 5.2,
     "idle": [
      "idle_1",

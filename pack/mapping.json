@@ -118,6 +118,7 @@
     },
     "screamer": {
       "source": "screamer",
+      "paintedIn": [49, 99, 156, 152, 106, 204, 255, 214, 63],
       "idle": [
         "idle_1",
         "idle_2"
@@ -221,6 +222,7 @@
     },
     "disc_herald": {
       "source": "disc_herald",
+      "paintedIn": [49, 99, 156, 152, 106, 204, 255, 214, 63],
       "idle": [
         "idle_1",
         "idle_2"
@@ -246,6 +248,7 @@
     },
     "deceiver": {
       "source": "deceiver",
+      "paintedIn": [49, 99, 156, 152, 106, 204, 255, 214, 63],
       "idle": [
         "idle_1",
         "idle_2"
@@ -344,6 +347,7 @@
     },
     "changer": {
       "source": "changer",
+      "paintedIn": [49, 99, 156, 152, 106, 204, 255, 214, 63],
       "idle": [
         "idle_1",
         "idle_2"
@@ -859,6 +863,7 @@
     },
     "deceiver_autocannon": {
       "source": "deceiver_autocannon",
+      "paintedIn": [49, 99, 156, 152, 106, 204, 255, 214, 63],
       "idle": [
         "idle_1",
         "idle_2"
