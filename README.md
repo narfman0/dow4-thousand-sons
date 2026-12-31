@@ -29,8 +29,8 @@ population and 90 requisition a minute. If he falls, you can buy him again for t
 something else first, or his button may stay grey). Computer players save for him and buy him too, from Medium up; Easy and Very Easy
 do not get him.
 
-This is on `main` and comes with the first release after 0.5.0. In 0.5.0 he costs 700 requisition and 60 power, can be bought from the
-start, and computer players do not get him.
+This is so since 0.6.0. In 0.5.0 he cost 700 requisition and 60 power, could be bought from the start, and computer players did not
+get him.
 
 ## Units
 
@@ -59,7 +59,7 @@ start, and computer players do not get him.
 
 ## Abilities
 
-*Tested in matches on 2026-12-30, not in a release yet; it needs a shared plugin newer than 0.4.7.* Sorcerers lead, empty suits of armour obey: what
+*New in 0.6.0; it needs the shared plugin 0.6.0, so update both together. Tested in matches on 2026-12-30.* Sorcerers lead, empty suits of armour obey: what
 charged or threw grenades like a Space Marine casts a spell instead. The new abilities are built from abilities of the stock game (all factions) with
 own numbers, names and texts; their effects and sounds are stock. **New** ones are in bold.
 
