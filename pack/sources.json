@@ -99,6 +99,7 @@
     "space_marine_shoulder_pad_r"
    ],
    "mapping": {
+    "rightHanded": true,
     "height": 2.8,
     "idle": [
      "melee_idle_1",
