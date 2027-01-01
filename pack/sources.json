@@ -3,6 +3,55 @@
  "speech": "chaos_marines",
  "teamcolour": "chaos_marine_race/thousand_sons.teamcolour",
  "models": {
+  "avatar": {
+   "source": "own_unblinking",
+   "donor": [
+    "tso_avatar"
+   ],
+   "mapping": {
+    "idle": [
+     "idle_1",
+     "idle_1",
+     "idle_2"
+    ],
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2",
+     "melee_3"
+    ],
+    "die": [
+     "die_1"
+    ],
+    "cast": {
+     "abi_tso_unblinking_gaze": "cast_1"
+    },
+    "quiet": true,
+    "height": 12,
+    "moveSpeed": 3.48
+   }
+  },
+  "belfry": {
+   "source": "own_obelisk_ring",
+   "donor": [
+    "bdg_tso_obelisks"
+   ],
+   "mapping": {
+    "idle": [
+     "idle_1"
+    ],
+    "stages": {
+     "build": "build_1",
+     "fill": "fill_1",
+     "full": "idle_full",
+     "fall": "die_1"
+    },
+    "height": 14,
+    "front": "camera"
+   }
+  },
   "cultist": {
    "source": "cultist",
    "donor": [
