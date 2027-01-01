@@ -32,6 +32,7 @@
     { "for": ["dreadnought*", "deceiver*"], "below": 0.6, "effect": "062c6c42a3e774c45817e82ee6985688", "form": "size=0.18 speed=1.4 life=1.5 rate=0.4 trail", "at": [[0.2, 0.9, -0.6]] },
     { "for": ["land_raider", "predator", "vindicator"], "below": 0.3, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "form": "light=0", "at": [[0.3, 0.7, -1.1]] },
     { "for": ["dreadnought*", "deceiver*"], "below": 0.3, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "form": "light=0", "at": [[0.2, 0.75, -0.3]] },
-    { "for": ["bdg_*"], "below": 0.5, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "form": "light=0", "size": 2, "at": [[2, 0.4, 2], [-2, 0.5, -1]] }
+    { "for": ["bdg_tso_hq*", "bdg_tso_production*", "bdg_tso_researchcenter*", "bdg_tso_redeployment*", "bdg_tso_listeningpost*", "bdg_tso_power*", "bdg_tso_turret*", "bdg_tso_droppod*"], "below": 0.5, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "form": "light=0", "size": 2, "at": [[2, 0.4, 2], [-2, 0.5, -1]] },
+    { "note": "Ring of Obelisks: on two of the obelisks; at the places of the other buildings the fire hung in the air over the crystal", "for": ["bdg_tso_obelisks*"], "below": 0.5, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "form": "light=0", "size": 2, "at": [[3.8, 0.59, 4.2], [-5.5, 0.65, 1.9]] }
   ]
 }
