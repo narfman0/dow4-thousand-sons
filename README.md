@@ -122,9 +122,15 @@ Upgrades, research, stratagems and abilities have pictures of the pack's own; no
 
 1. Install the **DoW4 BepInEx Pack** from Nexus Mods and start the game once.
 2. Download `DoW4ThousandSons-<version>.zip` from this repository's Releases page and unpack it into the game folder, next to
-   `DawnOfWar4.exe`. It holds the shared plugin and this pack (`BepInEx/plugins/DoW4Factions/packs/tso/`). The zips of
-   several factions go over each other; unpack the one with the highest version last, because each brings its own plugin.
+   `DawnOfWar4.exe`. Nothing else is needed: from 0.8.0 on the zip adds one folder, `BepInEx/plugins/DoW4ThousandSons/`, with the faction and
+   its own copy of the shared plugin. With several factions the newest copy runs for all of them, so the order of unpacking does not
+   matter.
 3. Pick **Thousand Sons** in the skirmish lobby's faction list.
+
+**Update:** unpack the new zip over the old one. Up to 0.7.0 all factions lay together in `BepInEx/plugins/DoW4Factions/`. They may stay
+there: of a faction that is there twice the newer one is used. Of zips up to 0.7.0 unpack the one with the highest version last.
+
+**Uninstall:** delete `BepInEx/plugins/DoW4ThousandSons/`, and `BepInEx/plugins/DoW4Factions/packs/tso/` if it is there.
 
 The download brings the faction's models, unit pictures and voices. They are converted from Ultimate Apocalypse, the mods it
 carries and Dawn of War: Soulstorm, and are not ours: see
