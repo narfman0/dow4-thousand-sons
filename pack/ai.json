@@ -5,9 +5,9 @@
     {"rubrics": 1, "horrors": 0.6, "khopesh": 0.9},
     {"rubrics": 0.8, "horrors": 0.5, "khopesh": 0.9, "havocs": 0.3, "possessed": 0.6},
     {"rubrics": 0.24, "horrors": 0.24, "khopesh": 0.8, "cabal": 0.7, "occult": 1, "deceiver": 0.8, "heralds": 0.4, "possessed": 1.76, "havocs": 0.3},
-    {"cultists": 0.15, "rubrics": 0.15, "khopesh": 0.15, "horrors": 0.15, "cabal": 0.15, "occult": 0.15, "heralds": 0.15, "possessed": 0.15, "havocs": 0.15, "deceiver": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15},
-    {"cultists": 0.15, "rubrics": 0.15, "khopesh": 0.15, "horrors": 0.15, "cabal": 0.15, "occult": 0.15, "heralds": 0.15, "possessed": 0.15, "havocs": 0.15, "deceiver": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15},
-    {"cultists": 0.15, "rubrics": 0.15, "khopesh": 0.15, "horrors": 0.15, "cabal": 0.15, "occult": 0.15, "heralds": 0.15, "possessed": 0.15, "havocs": 0.15, "deceiver": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15}
+    {"cultists": 0.15, "rubrics": 0.15, "khopesh": 0.15, "horrors": 0.15, "cabal": 0.15, "occult": 0.15, "heralds": 0.15, "possessed": 0.15, "havocs": 0.15, "deceiver": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15, "rhino": 0.4},
+    {"cultists": 0.15, "rubrics": 0.15, "khopesh": 0.15, "horrors": 0.15, "cabal": 0.15, "occult": 0.15, "heralds": 0.15, "possessed": 0.15, "havocs": 0.15, "deceiver": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15, "rhino": 0.4},
+    {"cultists": 0.15, "rubrics": 0.15, "khopesh": 0.15, "horrors": 0.15, "cabal": 0.15, "occult": 0.15, "heralds": 0.15, "possessed": 0.15, "havocs": 0.15, "deceiver": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15, "rhino": 0.4}
   ],
   "lateFrom": 4,
   "late": {
@@ -52,7 +52,8 @@
     "deceiver": {"tier": 1, "units": {"unit_spm_invictor_incendium_default": 1}},
     "dreadnought": {"tier": 2, "units": {"unit_spm_dreadnoughtrdm_onsgatling_default": 1}},
     "predator": {"tier": 2, "units": {"unit_spm_gladiator_reaper_default": 1}},
-    "raider": {"tier": 2, "units": {"unit_spm_repulsorexec_plasmainci_default": 1}}
+    "raider": {"tier": 2, "units": {"unit_spm_repulsorexec_plasmainci_default": 1}},
+    "rhino": {"tier": 1, "units": {"unit_tso_rhino": 1, "unit_spm_intercessor_boltrifle_default": [2, 2]}}
   },
   "wargear": {
     "occult": ["upg_spm_terminator_assaultcannon", "upg_spm_terminator_hvyflamer"],
