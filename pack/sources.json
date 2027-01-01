@@ -453,12 +453,12 @@
    ],
    "mapping": {
     "paintedIn": [49, 99, 156, 152, 106, 204, 255, 214, 63],
-    "height": 5.2,
+    "height": 8.1, "ring": 1.35,
     "idle": [
      "idle_1",
      "idle_2"
     ],
-    "moveSpeed": 3,
+    "moveSpeed": 4.67,
     "move": [
      "run_1"
     ],
@@ -672,7 +672,7 @@
    ],
    "args": "--show predator_chassis,predator_track_l,predator_track_r,predator_l_wheels,predator_r_wheels,exaust_chassis,predator_turretbase,predator_autocannon,autocannon_barel_1,predator_autocannon_shield_1,autocannon_ammo_box,predator_lsidegunmount,predator_heavybolter_lside,hb_barrel_l_1,predator_rsidegunmount,predator_heavybolter_rside,hb_barrel_r_1,hatch,hatch_closed --clips idle_1,fire_main_autocannon,die_1,death_2",
    "mapping": {
-    "height": 4.0,
+    "height": 5.2,
     "idle": [
      "idle_1"
     ],
@@ -717,7 +717,7 @@
    ],
    "args": "--show vindicator_hull,predator_chassis,vindicator_gun,predator_track_l,predator_track_r,predator_l_wheels,predator_r_wheels,exaust_chassis,hatch,hatch_closed --clips idle_1,vindicator_fire,death_1,death_2",
    "mapping": {
-    "height": 3.3,
+    "height": 4.3,
     "idle": [
      "idle_1"
     ],
@@ -755,7 +755,7 @@
    ],
    "args": "--show predator_chassis,predator_track_l,predator_track_r,predator_l_wheels,predator_r_wheels,space_marine_gunner_torso,space_marine_gunner_shoulder_pad_l,space_marine_gunner_shoulder_pad_r,space_marine_gunner_arm_l,space_marine_gunner_arm_r,connector,combi_bolter,head_1 --clips idle_1,gunner_idle_1,gunner_fire,death_1,death_2 --borrow chaos_vindicator=idle_1,death_1,death_2",
    "mapping": {
-    "height": 4.0,
+    "height": 5.2,
     "idle": [
      "idle_1"
     ],
@@ -785,7 +785,7 @@
    ],
    "args": "--show predator_chassis,predator_track_l,predator_track_r,land_raider_heavybolters,hb_barrels_1,land_raider_lascannons_l,land_raider_lascannons_r,land_raider_periscope_l,land_raider_periscope_r,exaust,hatch,hatch_closed --clips idle_1,fire_left,fire_right,death_1,death_2",
    "mapping": {
-    "height": 4.65,
+    "height": 6.2,
     "idle": [
      "idle_1"
     ],
@@ -1410,12 +1410,12 @@
    ],
    "mapping": {
     "paintedIn": [49, 99, 156, 152, 106, 204, 255, 214, 63],
-    "height": 5.2,
+    "height": 8.1, "ring": 1.35,
     "idle": [
      "idle_1",
      "idle_2"
     ],
-    "moveSpeed": 3,
+    "moveSpeed": 4.67,
     "move": [
      "run_1"
     ],
