@@ -39,7 +39,7 @@
         "fall": "die_1"
       },
       "height": 14,
-      "front": "camera",
+      "front": "camera-round",
       "_note": "own model: dow4-factions art/leaders/obelisk_ring, packed by tools/avatar_art.py; 17.5 m wide"
     },
     "cultist": {
