@@ -32,6 +32,23 @@ do not get him.
 This is so since 0.6.0. In 0.5.0 he cost 700 requisition and 60 power, could be bought from the start, and computer players did not
 get him.
 
+### The Ring of Obelisks and The Unblinking
+
+New in 0.8.0; needs the shared plugin 0.8.0. The Unblinking is the Thousand Sons' avatar: a one-eyed bird sorcerer in white and gold, blue wings that end in violet, a staff with splinters of crystal
+floating round its head, 12 m high, the biggest thing on the field. No building sells him. You pay for him in squads:
+
+1. Own an **upgraded Daemon Pit** and build the **Ring of Obelisks**: 800 requisition, 120 power, 60 seconds. Everybody sees it, from the first moment, and gets a message.
+2. Select infantry and right-click on the ring. The squads go in and are gone for good; each fills it by its price, less for men already lost. It is full at 1500: one after another the nine
+   obelisks light up and rise off their sockets. Commanders, Magnus, vehicles, Heralds of Tzeentch and Screamers stay outside.
+3. A bell tolls for 30 seconds, then he comes and the ring is used up. If it is destroyed before that, everything you gave is lost.
+
+One ring at a time, and none while he lives. He takes 40 population, and 150 requisition and 6 power a minute. His blows hit whole groups and hurt buildings even more; **Warp Glare** (always on) hurts
+enemies close to him and takes 2 of their armour, and **Unblinking Gaze** makes enemies within 40 m 30 % slower and 20 % weaker for 10 seconds. He is slow, cannot retreat or be revived, and where he falls the
+ground burns with warpfire for 30 seconds, for your troops too. His rules and numbers are those of the Death Guard's avatar. Computer players build the ring and use him on Hard and Very Hard.
+
+Both models were generated with Tripo from our own description, then taken apart, rigged and animated by this project; the sounds are this project's own.
+His wings, robe and gold and the ring's blue stone and gold follow the army's colours in the Army Painter.
+
 ## Units
 
 | Thousand Sons | Space Marines unit it is a twin of |
@@ -52,6 +69,7 @@ get him.
 | Chaos Vindicator | `unit_spm_gladiator_valiant*` |
 | Chaos Land Raider (carries two squads) | `unit_spm_repulsorexec*` |
 | Chaos Rhino (carries two squads) | extra unit, on sale in the first vehicle building |
+| The Unblinking (new in 0.8.0) | extra unit, comes out of the Ring of Obelisks |
 | Magnus the Red | `unit_spm_primarch*` |
 | Scarab Occult Lord | `unit_spm_termcptuniq*` |
 | Exalted Sorcerer | `unit_spm_chflibruniq*` |
@@ -94,6 +112,7 @@ own numbers, names and texts; their effects and sounds are stock. **New** ones a
 | Chaos Predator, Chaos Vindicator | **Smoke Launchers**: 35 % less damage taken for 8 s |
 | Chaos Land Raider | Frag Launcher, Plasma Destroyer Overcharge |
 | Magnus the Red | Crimson King's Command: everybody within 30 m deals 75 % more damage and takes 80 % less for 15 s (at least 10 % of every blow always gets through); **Crimson Storm**: warp lightning at up to 50 m; **Crimson King's Design** (always on): Thousand Sons near him deal 10 % more damage and take 10 % less |
+| The Unblinking (new in 0.8.0) | **Warp Glare** (always on); **Unblinking Gaze**: enemies within 40 m are 30 % slower and deal 20 % less damage for 10 s |
 | Scarab Occult Lord | Call to Slaughter; equipment: Crushing Doom, Warp Withdrawal, Fire Overwatch |
 | Exalted Sorcerer | Doombolt; equipment: Doombolt: Warp Lightning, Chains of Torment, Warp Shield |
 | Lord of Change | Threads of Fate (always on); equipment: **Bolt of Change** (lightning at up to 50 m), Whispered Secrets, Fate Denied |
@@ -117,6 +136,7 @@ Upgrades, research, stratagems and abilities have pictures of the pack's own; no
 | Power Node | `bdg_spm_powernode*` |
 | Heavy Bolter Turret | `bdg_spm_turretsmall*` |
 | Hellfire Tower | `bdg_spm_turretlarge*` |
+| Ring of Obelisks (new in 0.8.0) | extra building, on the rules of `bdg_spm_production3_s1` |
 
 ## Install
 
@@ -132,7 +152,7 @@ there: of a faction that is there twice the newer one is used. Of zips up to 0.7
 
 **Uninstall:** delete `BepInEx/plugins/DoW4ThousandSons/`, and `BepInEx/plugins/DoW4Factions/packs/tso/` if it is there.
 
-The download brings the faction's models, unit pictures and voices. They are converted from Ultimate Apocalypse, the mods it
+The download brings the faction's models, unit pictures and voices. The Unblinking and the Ring of Obelisks were generated with Tripo from our own description. All others are converted from Ultimate Apocalypse, the mods it
 carries and Dawn of War: Soulstorm, and are not ours: see
 [dow4-factions, Credits](https://github.com/narfman0/dow4-factions/blob/main/CREDITS.md).
 
