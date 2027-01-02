@@ -73,12 +73,18 @@
   "Flying Daemons": "空飛ぶディーモン",
   "Daemon Cavalry": "ディーモン騎兵",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>機動力が非常に高い</indent>\n• <indent=3%>周囲の味方を防護</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>近接攻撃が大の得意</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>深手を負うと回復する</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>近接攻撃が大の得意</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>深手を負うと回復する</indent>",
   "Anti-Infantry Daemon Engine": "対歩兵ディーモンエンジン",
   "All-Purpose Daemon Engine": "万能ディーモンエンジン",
   "Psyker Infantry": "サイカー歩兵",
-  "• <indent=3%>Mightiest of sorcerers</indent>\n• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>最強の妖術師</indent>\n• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>",
+  "• <indent=3%>Mightiest of sorcerers</indent>\n• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>最強の妖術師</indent>\n• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>",
   "• <indent=3%>High-mobility leader</indent>\n• <indent=3%>Powerful psyker</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>機動力に優れたリーダー</indent>\n• <indent=3%>強力な異能者</indent>\n• <indent=3%>味方を強化する</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Jumps over obstacles</indent>": "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>障害物を飛び越えられる</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can supercharge gun</indent>": "• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>ビークルに有効</indent>\n• <indent=3%>武器の過充填が可能</indent>",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Must stop to fire</indent>": "• <indent=3%>遠距離を得意とする</indent>\n• <indent=3%>遠くからは見えない</indent>\n• <indent=3%>移動中は射撃できない</indent>",
+  "Anti-Tank Infantry": "対アーマー歩兵",
+  "• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Can launch grenades</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>グレネードを投擲可能</indent>\n• <indent=3%>耐久力が非常に高い</indent>",
+  "• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Very high durability</indent>\n• <indent=3%>Low mobility</indent>": "• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>\n• <indent=3%>機動力が低い</indent>",
   "Frag Launcher": "フラグランチャー",
   "Terminator Muster": "ターミネイター召集",
   "Plasma Cannon: Overcharge": "プラズマキャノン：オーバーチャージ",
@@ -615,10 +621,6 @@
    "b23d0274",
    "妖術ドレッドノート"
   ],
-  "unit_spm_dreadnoughtrdm_plasmainci_description": [
-   "622f3fb5",
-   "• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>ビークルに有効</indent>\n• <indent=3%>武器の過充填が可能</indent>"
-  ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "b23d0274",
    "妖術ドレッドノート"
@@ -687,17 +689,9 @@
    "fa7280e5",
    "ティーンチのソーサラー"
   ],
-  "unit_spm_repulsorexec_lasdestroyer_description": [
-   "ceaf2784",
-   "• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>グレネードを投擲可能</indent>\n• <indent=3%>耐久力が非常に高い</indent>"
-  ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "3f5a8a84",
    "ケイオス・ランドレイダー"
-  ],
-  "unit_spm_repulsorexec_plasmainci_default_description": [
-   "ceaf2784",
-   "• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>グレネードを投擲可能</indent>\n• <indent=3%>耐久力が非常に高い</indent>"
   ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "3f5a8a84",

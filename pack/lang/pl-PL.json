@@ -73,12 +73,18 @@
   "Flying Daemons": "Latające Demony",
   "Daemon Cavalry": "Demoniczna Kawaleria",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Ogromna mobilność</indent>\n• <indent=3%>Osłania sojuszników</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>Świetne w zwarciu</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Leczy ciężkie rany</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>Świetne w zwarciu</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Leczy ciężkie rany</indent>",
   "Anti-Infantry Daemon Engine": "Machina na piechotę",
   "All-Purpose Daemon Engine": "Machina Demonów",
   "Psyker Infantry": "Piechota Psioniczna",
-  "• <indent=3%>Mightiest of sorcerers</indent>\n• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Najsilniejszy czarownik</indent>\n• <indent=3%>Świetne na każdy cel</indent>\n• <indent=3%>Wielka wytrzymałość</indent>",
+  "• <indent=3%>Mightiest of sorcerers</indent>\n• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Najsilniejszy czarownik</indent>\n• <indent=3%>Świetne na każdy cel</indent>\n• <indent=3%>Wielka wytrzymałość</indent>",
   "• <indent=3%>High-mobility leader</indent>\n• <indent=3%>Powerful psyker</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>Zwinny dowódca</indent>\n• <indent=3%>Potężny psionik</indent>\n• <indent=3%>Wzmacnia swoich</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Jumps over obstacles</indent>": "• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Pokonuje przeszkody</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can supercharge gun</indent>": "• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Może przeciążyć broń</indent>",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Must stop to fire</indent>": "• <indent=3%>Dobre na długi dystans</indent>\n• <indent=3%>Niewidoczne z daleka</indent>\n• <indent=3%>Strzela tylko z miejsca</indent>",
+  "Anti-Tank Infantry": "Piechota na pancerz",
+  "• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Can launch grenades</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Świetne na każdy cel</indent>\n• <indent=3%>Wystrzeliwuje granaty</indent>\n• <indent=3%>Wielka wytrzymałość</indent>",
+  "• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Very high durability</indent>\n• <indent=3%>Low mobility</indent>": "• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Wielka wytrzymałość</indent>\n• <indent=3%>Niska mobilność</indent>",
   "Frag Launcher": "Wyrzutnia Odłamkowa",
   "Terminator Muster": "Zaciąg Terminatorów",
   "Plasma Cannon: Overcharge": "Działo Plazmowe: Przeciążenie",
@@ -587,10 +593,6 @@
    "f7486c99",
    "Piechota do zwarcia"
   ],
-  "unit_spm_asintjumppack_jump_description": [
-   "497dbcdd",
-   "• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Pokonuje przeszkody</indent>"
-  ],
   "unit_spm_asintjumppack_jump_name": [
    "bb0d2025",
    "Marines Rubryki z Chepeszami"
@@ -627,10 +629,6 @@
    "838bc293",
    "Maszyna Krocząca"
   ],
-  "unit_spm_dreadnoughtrdm_plasmainci_description": [
-   "622f3fb5",
-   "• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Może przeciążyć broń</indent>"
-  ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "b23d0274",
    "Czarnoksięski Drednot"
@@ -647,17 +645,9 @@
    "edaedb61",
    "Szpon Grozy"
   ],
-  "unit_spm_eliminator_boltsniper_default_description": [
-   "8b1e5287",
-   "• <indent=3%>Dobre na długi dystans</indent>\n• <indent=3%>Niewidoczne z daleka</indent>\n• <indent=3%>Strzela tylko z miejsca</indent>"
-  ],
   "unit_spm_eliminator_boltsniper_default_name": [
    "c98e99f2",
    "Czarnoksiężnicy Kabały"
-  ],
-  "unit_spm_eliminator_boltsniper_one_shot_description": [
-   "8b1e5287",
-   "• <indent=3%>Dobre na długi dystans</indent>\n• <indent=3%>Niewidoczne z daleka</indent>\n• <indent=3%>Strzela tylko z miejsca</indent>"
   ],
   "unit_spm_eliminator_boltsniper_one_shot_name": [
    "c98e99f2",
@@ -670,10 +660,6 @@
   "unit_spm_eradic_meltarifle_default_name": [
    "632a0879",
    "Spustoszyciele"
-  ],
-  "unit_spm_eradic_meltarifle_default_role": [
-   "f7c288c1",
-   "Piechota na pancerz"
   ],
   "unit_spm_gladiator_reaper_default_description": [
    "8bca0371",
@@ -743,17 +729,9 @@
    "fa7280e5",
    "Czarnoksiężnik Tzeentcha"
   ],
-  "unit_spm_repulsorexec_lasdestroyer_description": [
-   "ceaf2784",
-   "• <indent=3%>Świetne na każdy cel</indent>\n• <indent=3%>Wystrzeliwuje granaty</indent>\n• <indent=3%>Wielka wytrzymałość</indent>"
-  ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "3f5a8a84",
    "Land Raider Chaosu"
-  ],
-  "unit_spm_repulsorexec_plasmainci_default_description": [
-   "ceaf2784",
-   "• <indent=3%>Świetne na każdy cel</indent>\n• <indent=3%>Wystrzeliwuje granaty</indent>\n• <indent=3%>Wielka wytrzymałość</indent>"
   ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "3f5a8a84",
@@ -782,10 +760,6 @@
   "unit_spm_termcptuniq_hammer_name": [
    "c21e68ce",
    "Lord Tajemnego Skarabeusza"
-  ],
-  "unit_spm_terminator_stormbolter_default_description": [
-   "8f5c7abb",
-   "• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Wielka wytrzymałość</indent>\n• <indent=3%>Niska mobilność</indent>"
   ],
   "unit_spm_terminator_stormbolter_default_name": [
    "48f18abc",

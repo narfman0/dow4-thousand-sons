@@ -73,12 +73,18 @@
   "Flying Daemons": "Démons volants",
   "Daemon Cavalry": "Cavalerie démoniaque",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Très grande mobilité</indent>\n• <indent=3%>Abrite les alliés</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>Excellent en mêlée</indent>\n• <indent=3%>Efficace contre tout</indent>\n• <indent=3%>Guérit si très blessée</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>Excellent en mêlée</indent>\n• <indent=3%>Efficace contre tout</indent>\n• <indent=3%>Guérit si très blessée</indent>",
   "Anti-Infantry Daemon Engine": "Machine anti-infanterie",
   "All-Purpose Daemon Engine": "Machine-démon polyvalente",
   "Psyker Infantry": "Infanterie psyker",
-  "• <indent=3%>Mightiest of sorcerers</indent>\n• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Le plus grand sorcier</indent>\n• <indent=3%>Excelle contre tout</indent>\n• <indent=3%>Durabilité très élevée</indent>",
+  "• <indent=3%>Mightiest of sorcerers</indent>\n• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Le plus grand sorcier</indent>\n• <indent=3%>Excelle contre tout</indent>\n• <indent=3%>Durabilité très élevée</indent>",
   "• <indent=3%>High-mobility leader</indent>\n• <indent=3%>Powerful psyker</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>Chef très mobile</indent>\n• <indent=3%>Puissant psyker</indent>\n• <indent=3%>Renforce les alliés</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Jumps over obstacles</indent>": "• <indent=3%>Bon au corps-à-corps</indent>\n• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Saute les obstacles</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can supercharge gun</indent>": "• <indent=3%>Bon à toute portée</indent>\n• <indent=3%>Bon contre véhicules</indent>\n• <indent=3%>Surcharge son arme</indent>",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Must stop to fire</indent>": "• <indent=3%>Efficace à longue portée</indent>\n• <indent=3%>Invisible à distance</indent>\n• <indent=3%>Ne tire qu'à l'arrêt</indent>",
+  "Anti-Tank Infantry": "Infanterie anti-char",
+  "• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Can launch grenades</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Excelle contre tout</indent>\n• <indent=3%>Lance des grenades</indent>\n• <indent=3%>Durabilité très élevée</indent>",
+  "• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Very high durability</indent>\n• <indent=3%>Low mobility</indent>": "• <indent=3%>Efficace contre tout</indent>\n• <indent=3%>Durabilité très élevée</indent>\n• <indent=3%>Faible mobilité</indent>",
   "Frag Launcher": "Lanceur frag",
   "Terminator Muster": "Mobilisation de Terminators",
   "Plasma Cannon: Overcharge": "Canon à plasma : Surcharge",
@@ -587,10 +593,6 @@
    "f7486c99",
    "Infanterie de mêlée"
   ],
-  "unit_spm_asintjumppack_jump_description": [
-   "497dbcdd",
-   "• <indent=3%>Bon au corps-à-corps</indent>\n• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Saute les obstacles</indent>"
-  ],
   "unit_spm_asintjumppack_jump_name": [
    "bb0d2025",
    "Rubricae à khopesh"
@@ -623,10 +625,6 @@
    "b23d0274",
    "Dreadnought Ensorcelé"
   ],
-  "unit_spm_dreadnoughtrdm_plasmainci_description": [
-   "622f3fb5",
-   "• <indent=3%>Bon à toute portée</indent>\n• <indent=3%>Bon contre véhicules</indent>\n• <indent=3%>Surcharge son arme</indent>"
-  ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "b23d0274",
    "Dreadnought Ensorcelé"
@@ -639,17 +637,9 @@
    "edaedb61",
    "Dreadclaw"
   ],
-  "unit_spm_eliminator_boltsniper_default_description": [
-   "8b1e5287",
-   "• <indent=3%>Efficace à longue portée</indent>\n• <indent=3%>Invisible à distance</indent>\n• <indent=3%>Ne tire qu'à l'arrêt</indent>"
-  ],
   "unit_spm_eliminator_boltsniper_default_name": [
    "c98e99f2",
    "Sorciers de la Cabale"
-  ],
-  "unit_spm_eliminator_boltsniper_one_shot_description": [
-   "8b1e5287",
-   "• <indent=3%>Efficace à longue portée</indent>\n• <indent=3%>Invisible à distance</indent>\n• <indent=3%>Ne tire qu'à l'arrêt</indent>"
   ],
   "unit_spm_eliminator_boltsniper_one_shot_name": [
    "c98e99f2",
@@ -662,10 +652,6 @@
   "unit_spm_eradic_meltarifle_default_name": [
    "632a0879",
    "Havocs"
-  ],
-  "unit_spm_eradic_meltarifle_default_role": [
-   "f7c288c1",
-   "Infanterie anti-char"
   ],
   "unit_spm_gladiator_reaper_default_description": [
    "8bca0371",
@@ -731,17 +717,9 @@
    "fa7280e5",
    "Sorcier de Tzeentch"
   ],
-  "unit_spm_repulsorexec_lasdestroyer_description": [
-   "ceaf2784",
-   "• <indent=3%>Excelle contre tout</indent>\n• <indent=3%>Lance des grenades</indent>\n• <indent=3%>Durabilité très élevée</indent>"
-  ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "3f5a8a84",
    "Land Raider du Chaos"
-  ],
-  "unit_spm_repulsorexec_plasmainci_default_description": [
-   "ceaf2784",
-   "• <indent=3%>Excelle contre tout</indent>\n• <indent=3%>Lance des grenades</indent>\n• <indent=3%>Durabilité très élevée</indent>"
   ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "3f5a8a84",
@@ -758,10 +736,6 @@
   "unit_spm_termcptuniq_hammer_name": [
    "c21e68ce",
    "Seigneur du Scarabée Occulte"
-  ],
-  "unit_spm_terminator_stormbolter_default_description": [
-   "8f5c7abb",
-   "• <indent=3%>Efficace contre tout</indent>\n• <indent=3%>Durabilité très élevée</indent>\n• <indent=3%>Faible mobilité</indent>"
   ],
   "unit_spm_terminator_stormbolter_default_name": [
    "48f18abc",

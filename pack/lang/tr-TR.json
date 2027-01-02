@@ -73,12 +73,18 @@
   "Flying Daemons": "Uçan İblisler",
   "Daemon Cavalry": "İblis Süvari",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Çok hareketli</indent>\n• <indent=3%>Birimlere kalkan olur</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>Yakın dövüşte çok iyi</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Ağır yarada iyileşir</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>Yakın dövüşte çok iyi</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Ağır yarada iyileşir</indent>",
   "Anti-Infantry Daemon Engine": "Anti Piyade İblis Makinesi",
   "All-Purpose Daemon Engine": "Çok Amaçlı İblis Makinesi",
   "Psyker Infantry": "Ruhsezer Piyade",
-  "• <indent=3%>Mightiest of sorcerers</indent>\n• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>En kudretli büyücü</indent>\n• <indent=3%>Her hedefe çok etkili</indent>\n• <indent=3%>Çok dayanıklı</indent>",
+  "• <indent=3%>Mightiest of sorcerers</indent>\n• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>En kudretli büyücü</indent>\n• <indent=3%>Her hedefe çok etkili</indent>\n• <indent=3%>Çok dayanıklı</indent>",
   "• <indent=3%>High-mobility leader</indent>\n• <indent=3%>Powerful psyker</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>Çok hareketli lider</indent>\n• <indent=3%>Güçlü bir ruhsezerdir</indent>\n• <indent=3%>Müttefikleri güçlendirir</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Jumps over obstacles</indent>": "• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Engellerden atlar</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can supercharge gun</indent>": "• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Silahını aşırı yükler</indent>",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Must stop to fire</indent>": "• <indent=3%>Uzun mesafede etkili</indent>\n• <indent=3%>Uzaktan görülemez</indent>\n• <indent=3%>Yalnız dururken ateş</indent>",
+  "Anti-Tank Infantry": "Anti Zırh Piyade",
+  "• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Can launch grenades</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Her hedefe çok etkili</indent>\n• <indent=3%>El bombası fırlatabilir</indent>\n• <indent=3%>Çok dayanıklı</indent>",
+  "• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Very high durability</indent>\n• <indent=3%>Low mobility</indent>": "• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Çok dayanıklı</indent>\n• <indent=3%>Düşük hareketlilik</indent>",
   "Frag Launcher": "Parça Tesirli Bomba Atar",
   "Terminator Muster": "Terminatör İçtiması",
   "Plasma Cannon: Overcharge": "Plazma Topu: Aşırı Yükleme",
@@ -587,10 +593,6 @@
    "f7486c99",
    "Yakın Dövüşçüler"
   ],
-  "unit_spm_asintjumppack_jump_description": [
-   "497dbcdd",
-   "• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Engellerden atlar</indent>"
-  ],
   "unit_spm_asintjumppack_jump_name": [
    "bb0d2025",
    "Kopeşli Rubrikler"
@@ -623,10 +625,6 @@
    "b23d0274",
    "Büyülü Dretnot"
   ],
-  "unit_spm_dreadnoughtrdm_plasmainci_description": [
-   "622f3fb5",
-   "• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Silahını aşırı yükler</indent>"
-  ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "b23d0274",
    "Büyülü Dretnot"
@@ -639,17 +637,9 @@
    "edaedb61",
    "Dehşetpençe"
   ],
-  "unit_spm_eliminator_boltsniper_default_description": [
-   "8b1e5287",
-   "• <indent=3%>Uzun mesafede etkili</indent>\n• <indent=3%>Uzaktan görülemez</indent>\n• <indent=3%>Yalnız dururken ateş</indent>"
-  ],
   "unit_spm_eliminator_boltsniper_default_name": [
    "c98e99f2",
    "Kabal Büyücüleri"
-  ],
-  "unit_spm_eliminator_boltsniper_one_shot_description": [
-   "8b1e5287",
-   "• <indent=3%>Uzun mesafede etkili</indent>\n• <indent=3%>Uzaktan görülemez</indent>\n• <indent=3%>Yalnız dururken ateş</indent>"
   ],
   "unit_spm_eliminator_boltsniper_one_shot_name": [
    "c98e99f2",
@@ -731,17 +721,9 @@
    "fa7280e5",
    "Tzeentch Büyücüsü"
   ],
-  "unit_spm_repulsorexec_lasdestroyer_description": [
-   "ceaf2784",
-   "• <indent=3%>Her hedefe çok etkili</indent>\n• <indent=3%>El bombası fırlatabilir</indent>\n• <indent=3%>Çok dayanıklı</indent>"
-  ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "3f5a8a84",
    "Kaos Kara Akıncısı"
-  ],
-  "unit_spm_repulsorexec_plasmainci_default_description": [
-   "ceaf2784",
-   "• <indent=3%>Her hedefe çok etkili</indent>\n• <indent=3%>El bombası fırlatabilir</indent>\n• <indent=3%>Çok dayanıklı</indent>"
   ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "3f5a8a84",
@@ -770,10 +752,6 @@
   "unit_spm_termcptuniq_hammer_name": [
    "c21e68ce",
    "Okült Skarab Lordu"
-  ],
-  "unit_spm_terminator_stormbolter_default_description": [
-   "8f5c7abb",
-   "• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Çok dayanıklı</indent>\n• <indent=3%>Düşük hareketlilik</indent>"
   ],
   "unit_spm_terminator_stormbolter_default_name": [
    "48f18abc",
