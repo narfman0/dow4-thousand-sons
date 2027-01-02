@@ -1,0 +1,799 @@
+{
+ "_comment": "Translation into zh-TW, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Thousand Sons": "千子",
+  "Magnus the Red": "赤紅馬格努斯",
+  "The Crimson King, Daemon Primarch of Tzeentch.": "緋紅之王，奸奇的惡魔原體。",
+  "Scarab Occult Lord": "聖甲蟲祕教領主",
+  "Sorcerer in Terminator armour.": "身披終結者護甲的巫師。",
+  "Exalted Sorcerer": "崇高巫師",
+  "Master of the cabal.": "密會大師。",
+  "Lord of Change": "萬變魔君",
+  "Greater daemon of Tzeentch.": "奸奇的大惡魔。",
+  "Tzeentch Sorcerer": "奸奇巫師",
+  "Sees the thread before it is cut.": "在命運絲線斷裂前便已看見。",
+  "Cabal Power": "密會之力",
+  "Gathered by study: it grows with time and with the places of research.": "由鑽研積聚：隨時間與研究場所而增長。",
+  "Chaos Rhino": "混沌犀牛運兵車",
+  "Transport": "運輸載具",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>可搭載兩個小隊</indent>\n• <indent=3%>機動性高</indent>\n• <indent=3%>輕度武裝</indent>",
+  "Combi-Bolter": "複合爆彈槍",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>射速高</indent>\n• <indent=3%>對裝甲單位效果不佳</indent>",
+  "Splitting Flesh": "分裂之軀",
+  "Lost members return one by one over time, at no cost.": "失去的成員會隨時間逐一回歸，無需費用。",
+  "Brimstone Bomb": "硫磺炸彈",
+  "• <indent=3%>Throw a grenade at target enemy, dealing area damage</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>朝目標敵人投擲手榴彈，造成範圍傷害</indent>\n• <indent=3%>無視掩體</indent>",
+  "Daemon Infantry": "惡魔步兵",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Lost members return</indent>": "• <indent=3%>短射程效果佳</indent>\n• <indent=3%>可焚燒整個小隊</indent>\n• <indent=3%>失去的成員會回歸</indent>",
+  "The Unblinking": "不眠之眼",
+  "Avatar": "化身",
+  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>可攻擊整群敵人</indent>\n• <indent=3%>可摧毀建築</indent>\n• <indent=3%>行動緩慢，無法撤退</indent>",
+  "Ring of Obelisks": "方尖碑環",
+  "Sacrifice": "獻祭",
+  "Right-click sends infantry in, for good. When full, The Unblinking comes after 30 s. If it falls before that, all is lost.": "按右鍵可派步兵進入，進入後無法返回。滿員時，不眠之眼將於 30 秒後降臨。若在此之前遭到摧毀，一切將化為烏有。",
+  "Unblinking Gaze": "不眠凝視",
+  "Enemies within 40 m are 30 % slower and deal 20 % less damage for 10 seconds.": "40 公尺內的敵人速度減慢 30%，造成的傷害降低 20%，持續 10 秒。",
+  "Warp Glare": "亞空間怒視",
+  "Enemies close to him lose armour and take damage.": "靠近他的敵人會失去護甲並受到傷害。",
+  "Frag Grenades": "爆裂手榴彈",
+  "Mark for Death": "死亡標記",
+  "Redeployment Time": "重新部署時間",
+  "Warpfire Bolts": "亞空間火焰爆彈",
+  "Deals more damage and pierces armour better for a duration.": "一段時間內提升造成的傷害與穿甲。",
+  "Hollow Armour": "空洞護甲",
+  "Takes less damage for a duration.": "一段時間內降低受到的傷害。",
+  "Warp-Knit Flesh": "亞空間癒合",
+  "Automatically restores HP for a duration when badly hurt.": "受到重傷時，一段時間內自動補充生命值。",
+  "Cabal Doombolt": "密會末日魔彈",
+  "Launch a psychic attack at target enemy, dealing damage. Not possible while held in melee.": "對目標敵人發動靈能攻擊，造成傷害。陷入近戰時無法使用。",
+  "Braced Fire": "穩固射擊",
+  "Fires faster and pierces armour better for a duration. Moves much slower meanwhile.": "一段時間內提升射速與穿甲，但移動速度會大幅減慢。",
+  "Warp Step": "亞空間躍步",
+  "Vanish and appear at target location in range.": "消失並出現在範圍內的目標位置。",
+  "Veil of Fate": "命運面紗",
+  "Thousand Sons nearby take less damage. Several of them count once.": "降低附近千子受到的傷害。多個單位僅計算一次。",
+  "Warp Discharge": "亞空間釋放",
+  "Release the power of the warp, dealing area damage around the walker and disabling enemy vehicles for a duration.": "釋放亞空間之力，對行者周圍造成範圍傷害，並使敵方載具癱瘓一段時間。",
+  "False Visions": "虛假幻象",
+  "Enemies in range move slower and deal less damage for a duration.": "一段時間內，範圍內的敵人移動速度減慢，造成的傷害降低。",
+  "Smoke Launchers": "煙霧發射器",
+  "Crimson Storm": "緋紅風暴",
+  "Call warp lightning down on target location, dealing heavy area damage.": "對目標位置降下亞空間閃電，造成大量範圍傷害。",
+  "Crimson King's Design": "緋紅之王的謀劃",
+  "Thousand Sons nearby deal more damage and take less damage.": "附近的千子造成的傷害提升，受到的傷害降低。",
+  "Bolt of Change": "變化魔彈",
+  "Launch warp lightning at target location, dealing area damage.": "朝目標位置發射亞空間閃電，造成範圍傷害。",
+  "Bound Daemon": "受縛惡魔",
+  "Praise the Changer": "讚美變幻之主",
+  "Increases damage dealt by the Commander.": "提升指揮官造成的傷害。",
+  "• <indent=3%>A pack of daemons takes the squad's place</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Swoop</b></indent>": "• <indent=3%>由一群惡魔取代此小隊</indent>\n• <indent=3%>提升最大生命值</indent>\n\n賦予能力：\n• <indent=3%><b>飛撲</b></indent>",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Plasma Cannon: Overcharge</b></indent>": "• <indent=3%>對重裝甲單位效果佳</indent>\n• <indent=3%>對載具效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>電漿砲：超載</b></indent>",
+  "Swoop to target location, ignoring obstacles and dealing damage on arrival.": "飛撲至目標位置，無視障礙物，並在抵達時造成傷害。",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Screamers</indent>": "• <indent=3%>近戰效果佳</indent>\n• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>可替換為尖嘯者</indent>",
+  "Flying Daemons": "飛行惡魔",
+  "Daemon Cavalry": "惡魔騎兵",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>機動性極高</indent>\n• <indent=3%>為附近單位提供護盾</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>近戰效果極佳</indent>\n• <indent=3%>對所有目標效果佳</indent>\n• <indent=3%>重傷時會自我治療</indent>",
+  "Anti-Infantry Daemon Engine": "對步兵惡魔引擎",
+  "All-Purpose Daemon Engine": "多功能惡魔引擎",
+  "Psyker Infantry": "靈能者步兵",
+  "• <indent=3%>Mightiest of sorcerers</indent>\n• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>最強大的巫師</indent>\n• <indent=3%>對所有目標效果極佳</indent>\n• <indent=3%>耐力極高</indent>",
+  "• <indent=3%>High-mobility leader</indent>\n• <indent=3%>Powerful psyker</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>高機動性領袖</indent>\n• <indent=3%>強大靈能者</indent>\n• <indent=3%>增強友方單位</indent>",
+  "Frag Launcher": "爆裂榴彈發射器",
+  "Terminator Muster": "終結者集結",
+  "Plasma Cannon: Overcharge": "電漿砲：超載",
+  "Victory Foreseen": "預見勝利",
+  "Overcharged Shot": "超載射擊",
+  "Seer's Warband": "先知戰幫",
+  "Plasma Destroyer Overcharge": "電漿毀滅砲超載",
+  "Havoc Launcher": "浩劫飛彈發射器",
+  "Coven: Warp Wards": "巫會：亞空間結界",
+  "Warband: Shrouded": "戰幫：遮蔽",
+  "Retinue: Hardened": "親衛隊：強化",
+  "Lord's Retinue": "領主親衛隊",
+  "Killing Shot": "致命射擊",
+  "Burning Sigil": "燃燒符印",
+  "Reaper Autocannon": "收割者自動砲",
+  "Aspiring Sorcerer: Khopesh and Plasma Pistol": "野心巫師：鐮形劍與電漿手槍",
+  "Herald: Warp Lance": "使者：亞空間光矛",
+  "Cabal Leader: Witchfire": "密會首領：巫火",
+  "Killing Shot: Honed": "致命射擊：精進",
+  "Warpfire Pistol: Overcharge": "亞空間火焰手槍：超載",
+  "Force Staff": "力場杖",
+  "Coven: Warp Fury": "巫會：亞空間之怒",
+  "Death Foreseen": "預見死亡",
+  "Aura of Dread": "恐怖氣場",
+  "Court of Change": "變化宮廷",
+  "Marksman Bolters": "神射手爆彈槍",
+  "Sorcerer's Bolt Pistol": "巫師爆彈手槍",
+  "Sorcerer's Coven": "巫師巫會",
+  "Warp Withdrawal": "亞空間撤離",
+  "Fleshchange": "血肉異變",
+  "Doombolt: Warp Lightning": "末日魔彈：亞空間閃電",
+  "Staff of Change": "變化法杖",
+  "Warpfire Pistol": "亞空間火焰手槍",
+  "Warp-Forged Plate": "亞空間鍛造護甲",
+  "Inferno Bolt Pistol": "煉獄爆彈手槍",
+  "Fate Denied": "逆命",
+  "Whispered Secrets": "低語祕密",
+  "Mark of Chaos": "混沌印記",
+  "Call to Slaughter": "屠殺號召",
+  "Daemon Blade": "惡魔之刃",
+  "Warpflame": "亞空間烈焰",
+  "Crushing Doom": "碾壓厄運",
+  "Aspiring Sorcerer: Khopesh and Hand Flamer": "野心巫師：鐮形劍與掌中噴火器",
+  "Herald: Witchfire": "使者：巫火",
+  "Rapid-Fire Bolters": "速射爆彈槍",
+  "Plasma Cannon": "電漿砲",
+  "Twin Lascannon": "雙聯雷射砲",
+  "Doombolt": "末日魔彈",
+  "Winged Onslaught": "飛翼猛攻",
+  "Daemon Maul": "惡魔槌",
+  "Blade Mastery": "刀劍精通",
+  "Ensorcelled Plate": "附魔護甲",
+  "Warp-Charged Blade": "亞空間充能之刃",
+  "Warp-Fed Wards": "亞空間滋養結界",
+  "Talons of Change": "變化之爪",
+  "Aspiring Sorcerer: Khopesh and Bolt Pistol": "野心巫師：鐮形劍與爆彈手槍",
+  "Missile Launcher": "飛彈發射器",
+  "Warp-Hardened Armour": "亞空間硬化護甲",
+  "Swoop": "飛撲",
+  "Flamers": "噴火器",
+  "Plasma Destroyer": "電漿毀滅砲",
+  "Hellfire Flamers": "地獄火噴火器",
+  "Thread Cut Short": "斬斷命線",
+  "Reinforced Turrets I": "強化砲塔 I",
+  "Reinforced Turrets II": "強化砲塔 II",
+  "Listening Post Plating I": "監聽站裝甲 I",
+  "Listening Post Plating II": "監聽站裝甲 II",
+  "Listening Post Plating III": "監聽站裝甲 III",
+  "Blooded Engines": "染血引擎",
+  "Chains of Torment": "折磨鎖鏈",
+  "Cabal Sorcerers Reinforcements": "密會巫師援軍",
+  "Scarabs from the Warp": "亞空間聖甲蟲",
+  "Grenade Launchers": "榴彈發射器",
+  "Call the Screamers": "召喚尖嘯者",
+  "Hexfire Guns": "咒火槍",
+  "Fortify Listening Post": "加固監聽站",
+  "Fortify Listening Post II": "加固監聽站 II",
+  "Doombolt: Daze": "末日魔彈：暈眩",
+  "Hardened Structures": "強化建築",
+  "Unholy Vigour I": "邪惡活力 I",
+  "Unholy Vigour II": "邪惡活力 II",
+  "Unholy Vigour III": "邪惡活力 III",
+  "Bladed Discs": "刃緣圓盤",
+  "Curse of Chaos": "混沌詛咒",
+  "Shroud of Shadow": "暗影帷幕",
+  "Daemonforged Weapons I": "惡魔鍛造武器 I",
+  "Daemonforged Weapons II": "惡魔鍛造武器 II",
+  "Daemonforged Weapons III": "惡魔鍛造武器 III",
+  "Long War Veterans": "萬年長戰老兵",
+  "Temple Muster": "神殿集結",
+  "Scavenged Armour": "拾荒護甲",
+  "Threads of Fate": "命運絲線",
+  "Warp Storm": "亞空間風暴",
+  "Warp Rift": "亞空間裂隙",
+  "Dark Omen": "黑暗預兆",
+  "Heralds of Tzeentch Reinforcements": "奸奇使者援軍",
+  "Heavy Flamer": "重型噴火器",
+  "Expand Chaos Temple": "擴建混沌神殿",
+  "Expand Machine Pit": "擴建機械坑",
+  "Expand Daemon Pit": "擴建惡魔坑",
+  "Warp Gate Capacity": "亞空間之門容量",
+  "Dreadclaw": "恐爪空投艙",
+  "Heldrake Strike": "地獄飛龍空襲",
+  "Warp Sight": "亞空間視界",
+  "Warp Lances": "亞空間光矛",
+  "Chaos Vindicator": "混沌辯護者戰車",
+  "Warp Shield": "亞空間護盾",
+  "Twin Heavy Flamer": "雙聯重型噴火器",
+  "Dreadclaw Plating": "恐爪空投艙裝甲",
+  "Shrouding Rites": "遮蔽儀式",
+  "Blooded Warband": "染血戰幫",
+  "Dreadnought Hide": "無畏機兵外殼",
+  "Chaos Predator": "混沌掠食者戰車",
+  "Warptime": "亞空間時流",
+  "Demolisher Cannon": "破壞者加農砲",
+  "Dreadclaw Weapons": "恐爪空投艙武器",
+  "Tank Armour I": "戰車裝甲 I",
+  "Tank Armour II": "戰車裝甲 II",
+  "Dark Favour": "黑暗眷顧",
+  "Autocannon Turret": "自動砲砲塔",
+  "Relentless Advance": "無情推進",
+  "Daemonic Wards": "惡魔結界",
+  "Dreadnought Frame I": "無畏機兵骨架 I",
+  "Dreadnought Frame II": "無畏機兵骨架 II",
+  "Warded Flesh": "結界之軀",
+  "Sorcerous Dreadnought": "巫術無畏機兵",
+  "Reserve Capacity": "後備軍容量",
+  "Khopesh Rubricae": "鐮形劍紅字戰士",
+  "Screamers of Tzeentch": "奸奇尖嘯者",
+  "Sacrificial Circle": "獻祭法陣",
+  "Plasma Generator": "電漿發電機",
+  "Crimson King's Command": "緋紅之王號令",
+  "Dark Chirurgery": "黑暗手術",
+  "Swift Conquest I": "迅捷征服 I",
+  "Swift Conquest II": "迅捷征服 II",
+  "Plasma Siphon I": "電漿虹吸器 I",
+  "Plasma Siphon II": "電漿虹吸器 II",
+  "Plasma Siphon III": "電漿虹吸器 III",
+  "Swift Reserves": "迅捷後備軍",
+  "Chaos Land Raider": "混沌蘭德掠襲者",
+  "Listening Post": "監聽站",
+  "Rubric Marines": "紅字戰士",
+  "Warp Gate": "亞空間之門",
+  "Possessed": "附魔戰士",
+  "Cabal Sorcerers": "密會巫師",
+  "Scarab Occult Terminators": "聖甲蟲祕教終結者",
+  "Chaos Temple": "混沌神殿",
+  "Machine Pit": "機械坑",
+  "Daemon Pit": "惡魔坑",
+  "Heavy Bolter Turret": "重型爆彈槍砲塔",
+  "Hellfire Tower": "地獄火塔樓",
+  "Burning Ambition": "熾熱野心",
+  "Cultists": "邪教徒",
+  "Pink Horrors": "粉紅懼妖",
+  "Heralds of Tzeentch": "奸奇使者",
+  "Deceiver": "欺詐者",
+  "Power Node": "電力節點",
+  "Aspiring Champions": "野心冠軍",
+  "Havocs": "浩劫戰士",
+  "Desecrated Stronghold": "褻瀆要塞",
+  "Alpha Legion": "阿爾法軍團",
+  "Black Legion": "黑色軍團",
+  "Death Guard": "死亡守衛",
+  "Emperor's Children": "帝皇之子",
+  "Iron Warriors": "鋼鐵戰士",
+  "Night Lords": "午夜領主",
+  "Word Bearers": "懷言者",
+  "World Eaters": "吞世者",
+  "Belfry": "鐘樓",
+  "Cultist": "邪教徒",
+  "Rubric": "紅字戰士",
+  "Rubric Blade": "紅字戰士刀刃",
+  "Terminator": "終結者",
+  "Horror": "懼妖",
+  "Screamer": "尖嘯者",
+  "Cabalist": "密會成員",
+  "Aspiring Sorcerer": "野心巫師",
+  "Havoc": "浩劫戰士",
+  "Disc Herald": "圓盤使者",
+  "Magnus": "馬格努斯",
+  "Lord": "領主",
+  "Sorcerer": "巫師",
+  "Changer": "萬變魔君",
+  "Exalted": "崇高巫師",
+  "Dreadnought": "無畏機兵",
+  "Predator": "掠食者戰車",
+  "Vindicator": "辯護者戰車",
+  "Rhino": "犀牛運兵車",
+  "Land Raider": "蘭德掠襲者",
+  "Headquarters": "總部",
+  "Temple": "神殿",
+  "Circle": "法陣",
+  "Warpgate": "亞空間之門",
+  "Listening Post 2": "監聽站 2",
+  "Listening Post 3": "監聽站 3",
+  "Generator": "發電機",
+  "Turret": "砲塔",
+  "Turret Missile": "飛彈砲塔",
+  "Tower": "塔樓",
+  "Terminator Autocannon": "終結者自動砲",
+  "Terminator Flamer": "終結者噴火器",
+  "Dreadnought Plasma": "無畏機兵電漿砲",
+  "Lord Maul": "領主動力槌",
+  "Lord Autocannon": "領主自動砲",
+  "Deceiver Autocannon": "欺詐者自動砲",
+  "Aspiring Sorcerer Plasma": "野心巫師電漿手槍"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "5d7ea720",
+   "• <indent=3%>裝備複合爆彈槍</indent>\n• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>耐力低</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "edaedb61",
+   "恐爪空投艙"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "bcd91635",
+   "褻瀆要塞"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "監聽站 I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "66ac0613",
+   "• <indent=3%>提供軍備</indent>\n• <indent=3%>防止敵人佔領</indent>\n• <indent=3%>裝備重型爆彈槍</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "監聽站 II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "cd20a7a0",
+   "• <indent=3%>提供軍備</indent>\n• <indent=3%>防止敵人佔領</indent>\n• <indent=3%>裝備收割者自動砲</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "監聽站 III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "電漿發電機"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "c2a73766",
+   "混沌神殿"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "c2a73766",
+   "混沌神殿"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "a5d94bb8",
+   "機械坑"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "a5d94bb8",
+   "機械坑"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "46a22587",
+   "惡魔坑"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "46a22587",
+   "惡魔坑"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "3db7f269",
+   "亞空間之門"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "4a801b45",
+   "獻祭法陣"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "8fb88875",
+   "地獄火塔樓"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "8fb88875",
+   "地獄火塔樓"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "71216204",
+   "重型爆彈槍砲塔"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "71216204",
+   "重型爆彈槍砲塔"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "6b121a8c",
+   "需要升級建築：惡魔坑"
+  ],
+  "rec_spm_build_production1": [
+   "34eb9d87",
+   "建造混沌神殿"
+  ],
+  "rec_spm_build_production2": [
+   "4ebaaf44",
+   "建造機械坑"
+  ],
+  "rec_spm_build_production3": [
+   "c3231a40",
+   "建造惡魔坑"
+  ],
+  "rec_spm_build_production3_plain": [
+   "181c500c",
+   "建造以生產戰幫精英"
+  ],
+  "rec_spm_build_redeployment": [
+   "a54afed4",
+   "建造亞空間之門"
+  ],
+  "rec_spm_build_researchcenter": [
+   "6f6ad358",
+   "建造獻祭法陣"
+  ],
+  "rec_spm_research_production1_s1": [
+   "70b5d118",
+   "可進行研究：混沌神殿"
+  ],
+  "rec_spm_research_production1_s2": [
+   "70b5d118",
+   "可進行研究：混沌神殿"
+  ],
+  "rec_spm_research_production2_s1": [
+   "f5b72bee",
+   "可進行研究：機械坑"
+  ],
+  "rec_spm_research_production2_s2": [
+   "f5b72bee",
+   "可進行研究：機械坑"
+  ],
+  "rec_spm_research_production3_s1": [
+   "9c013bfc",
+   "可進行研究：惡魔坑"
+  ],
+  "rec_spm_research_production3_s2": [
+   "9c013bfc",
+   "可進行研究：惡魔坑"
+  ],
+  "rec_spm_research_researchcenter": [
+   "df731498",
+   "可進行研究：獻祭法陣"
+  ],
+  "rec_spm_upgrade_production1": [
+   "d8b681c4",
+   "可升級：混沌神殿"
+  ],
+  "rec_spm_upgrade_production2": [
+   "515e1932",
+   "可升級：機械坑"
+  ],
+  "rec_spm_upgrade_production3": [
+   "98ae25f9",
+   "可升級：惡魔坑"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "c9962853",
+   "提升惡魔坑單位造成的傷害。"
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "d5bc8df7",
+   "提升奸奇使者造成的近戰傷害。"
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "94d932e0",
+   "大幅縮短聖甲蟲祕教終結者的生產時間與後備軍生產時間。"
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "5d594d36",
+   "提升惡魔坑單位的經驗值獲得量。"
+  ],
+  "res_spm_production3_xp_buff_1_name": [
+   "2adf8e70",
+   "戰幫英雄"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "422e7687",
+   "縮短混沌神殿單位的生產時間。"
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "b41fc097",
+   "提升亞空間之門的最大儲備量。"
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "5dd5c0c7",
+   "縮短後備軍與亞空間之門單位的部署時間。\n\n移除褻瀆要塞範圍外建築的額外部署時間。"
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "ec9032c0",
+   "提升下列單位的護甲：\n• <indent=3%>邪教徒</indent>\n• <indent=3%>紅字戰士</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "c28bb6c6",
+   "提升下列單位的無敵豁免效果：\n• <indent=3%>巫術無畏機兵</indent>\n• <indent=3%>混沌掠食者戰車與混沌辯護者戰車</indent>\n• <indent=3%>混沌蘭德掠襲者</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "e22b2a4b",
+   "提升下列單位的最大生命值：\n• <indent=3%>邪教徒</indent>\n• <indent=3%>密會巫師</indent>\n• <indent=3%>欺詐者</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "增加監聽站與載具的最大生命值。"
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "2283e792",
+   "混沌神殿與惡魔坑生產的所有單位初始即為老兵等級 1。\n\n不適用於：\n• <indent=3%>巫術無畏機兵</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "322f4a5c",
+   "機械坑生產的所有單位初始即為老兵等級 1。"
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "d706b734",
+   "提升下列單位的最大生命值：\n• <indent=3%>欺詐者</indent>\n• <indent=3%>巫術無畏機兵</indent>"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "733351fa",
+   "超載射擊"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "733351fa",
+   "超載射擊"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "473f2f46",
+   "末日魔彈"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "a8101391",
+   "爆裂榴彈發射器"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "125491cd",
+   "電漿毀滅砲超載"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "d0fe4b41",
+   "提升密會之力獲得量。"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "b403cf9a",
+   "邪教徒通訊陣列"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "733351fa",
+   "超載射擊"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "a8101391",
+   "爆裂榴彈發射器"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "f3bc9754",
+   "提升所有千子單位造成的傷害，並降低其受到的傷害。"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "0ca7ece3",
+   "提升密會之力獲得量，以及所有單位造成的所有傷害。"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "c05d86a4",
+   "亞空間火焰手槍：超載"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "c05d86a4",
+   "亞空間火焰手槍：超載"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "cb6716d5",
+   "致命射擊"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "a8101391",
+   "爆裂榴彈發射器"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "125491cd",
+   "電漿毀滅砲超載"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "89d4189a",
+   "地獄飛龍對目標位置進行轟炸，對範圍內的一切事物造成傷害。"
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "b1ab8c19",
+   "將聖甲蟲祕教終結者部署至目標位置。"
+  ],
+  "tooltip_vet_spm_content": [
+   "c01e53b1",
+   "單位可透過戰鬥獲得經驗值。達到特定經驗值門檻時會提升老兵等級。\n\n每提升一個老兵等級，單位的最大生命值都會增加。\n\n千子單位每提升一個老兵等級，造成的傷害也會提升。"
+  ],
+  "tooltip_vet_spm_title": [
+   "bad65cad",
+   "千子老兵等級"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "bb0d2025",
+   "鐮形劍紅字戰士"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "bb0d2025",
+   "鐮形劍紅字戰士"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "4f142e2a",
+   "附魔戰士"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "75a1a632",
+   "萬變魔君"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "a7aad77e",
+   "崇高巫師"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "b23d0274",
+   "巫術無畏機兵"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "b23d0274",
+   "巫術無畏機兵"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "5d7ea720",
+   "• <indent=3%>裝備複合爆彈槍</indent>\n• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>耐力低</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "edaedb61",
+   "恐爪空投艙"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "c98e99f2",
+   "密會巫師"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "c98e99f2",
+   "密會巫師"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "632a0879",
+   "浩劫戰士"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "819e1bad",
+   "混沌掠食者戰車"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "77eca417",
+   "混沌辯護者戰車"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "49d7e7fc",
+   "邪教徒"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "d73a26bb",
+   "紅字戰士"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "d73a26bb",
+   "紅字戰士"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "158017a7",
+   "欺詐者"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "158017a7",
+   "欺詐者"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "f805c557",
+   "奸奇使者"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "fa7280e5",
+   "奸奇巫師"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "3f5a8a84",
+   "混沌蘭德掠襲者"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "3f5a8a84",
+   "混沌蘭德掠襲者"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "c21e68ce",
+   "聖甲蟲祕教領主"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "c21e68ce",
+   "聖甲蟲祕教領主"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "c21e68ce",
+   "聖甲蟲祕教領主"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "48f18abc",
+   "聖甲蟲祕教終結者"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "17df02a8",
+   "• <indent=3%>替換一個成員的武器</indent>\n• <indent=3%>對重裝甲單位效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>超載射擊</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "17df02a8",
+   "• <indent=3%>替換一個成員的武器</indent>\n• <indent=3%>對重裝甲單位效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>超載射擊</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "473f2f46",
+   "末日魔彈"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "8acbf96d",
+   "將<b>末日魔彈</b>能力升級為<b>末日魔彈：亞空間閃電</b>。增加效果範圍。"
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "爆裂榴彈發射器"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "82d95089",
+   "• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>無視掩體和駐防地</indent>\n\n賦予能力：\n• <indent=3%><b>爆裂榴彈發射器</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "78a0ea89",
+   "• <indent=3%>對重裝甲單位效果佳</indent>\n• <indent=3%>對載具效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>電漿毀滅砲超載</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "d0fe4b41",
+   "提升密會之力獲得量。"
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "b403cf9a",
+   "邪教徒通訊陣列"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "17df02a8",
+   "• <indent=3%>替換一個成員的武器</indent>\n• <indent=3%>對重裝甲單位效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>超載射擊</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "爆裂榴彈發射器"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "監聽站 I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "監聽站 II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "監聽站 III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "0ca7ece3",
+   "提升密會之力獲得量，以及所有單位造成的所有傷害。"
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "ae4620df",
+   "• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>射程長</indent>\n\n賦予能力：\n• <indent=3%><b>致命射擊</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "d941d583",
+   "• <indent=3%>對載具效果佳</indent>\n• <indent=3%>提升移動速度</indent>\n\n賦予能力：\n• <indent=3%><b>亞空間火焰手槍：超載</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "電漿發電機"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "電漿發電機"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "電漿發電機"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "d3924d99",
+   "解鎖密會巫師、欺詐者和額外研究。"
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "f5b8f203",
+   "解鎖混沌掠食者戰車、混沌蘭德掠襲者和額外研究。"
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "0f17f177",
+   "解鎖聖甲蟲祕教終結者、巫術無畏機兵和額外研究。"
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "爆裂榴彈發射器"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "196c0adc",
+   "• <indent=3%>對裝甲單位效果佳</indent>\n• <indent=3%>造成範圍傷害</indent>\n\n賦予能力：\n• <indent=3%><b>電漿毀滅砲超載</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "125491cd",
+   "電漿毀滅砲超載"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "cd92bd63",
+   "複合爆彈槍/動力劍"
+  ]
+ }
+}

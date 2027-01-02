@@ -1,0 +1,799 @@
+{
+ "_comment": "Translation into it-IT, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Thousand Sons": "Mille Figli",
+  "Magnus the Red": "Magnus il Rosso",
+  "The Crimson King, Daemon Primarch of Tzeentch.": "Il Re Cremisi, Primarca Demone di Tzeentch.",
+  "Scarab Occult Lord": "Signore dello Scarabeo Occulto",
+  "Sorcerer in Terminator armour.": "Stregone in armatura Terminator.",
+  "Exalted Sorcerer": "Stregone Eccelso",
+  "Master of the cabal.": "Maestro della cabala.",
+  "Lord of Change": "Signore del Mutamento",
+  "Greater daemon of Tzeentch.": "Demone maggiore di Tzeentch.",
+  "Tzeentch Sorcerer": "Stregone di Tzeentch",
+  "Sees the thread before it is cut.": "Vede il filo prima che sia reciso.",
+  "Cabal Power": "Potere della Cabala",
+  "Gathered by study: it grows with time and with the places of research.": "Si raccoglie con lo studio: cresce col tempo e con i luoghi di ricerca.",
+  "Chaos Rhino": "Rhino del Caos",
+  "Transport": "Trasporto",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>Trasporta due squadre</indent>\n• <indent=3%>Mobilità elevata</indent>\n• <indent=3%>Armamento leggero</indent>",
+  "Combi-Bolter": "Combirequiem",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Elevata cadenza di fuoco</indent>\n• <indent=3%>Inefficace contro le armature</indent>",
+  "Splitting Flesh": "Carne che si scinde",
+  "Lost members return one by one over time, at no cost.": "I membri persi ritornano uno alla volta nel tempo, senza alcun costo.",
+  "Brimstone Bomb": "Bomba sulfurea",
+  "• <indent=3%>Throw a grenade at target enemy, dealing area damage</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>Lancia una granata contro il nemico bersaglio, infliggendo danni ad area</indent>\n• <indent=3%>Nega la copertura</indent>",
+  "Daemon Infantry": "Fanteria demoniaca",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Lost members return</indent>": "• <indent=3%>Efficace a distanza ridotta</indent>\n• <indent=3%>Brucia intere squadre</indent>\n• <indent=3%>I membri persi ritornano</indent>",
+  "The Unblinking": "L'Occhio Insonne",
+  "Avatar": "Avatar",
+  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>Colpisce interi gruppi</indent>\n• <indent=3%>Abbatte le strutture</indent>\n• <indent=3%>Lento, non può ritirarsi</indent>",
+  "Ring of Obelisks": "Anello di obelischi",
+  "Sacrifice": "Sacrificio",
+  "Right-click sends infantry in, for good. When full, The Unblinking comes after 30 s. If it falls before that, all is lost.": "Fai clic destro per inviare fanteria, che non tornerà. Quando è pieno, L'Occhio Insonne arriva dopo 30 s. Se l'anello cade prima, tutto è perduto.",
+  "Unblinking Gaze": "Sguardo insonne",
+  "Enemies within 40 m are 30 % slower and deal 20 % less damage for 10 seconds.": "I nemici entro 40 m sono più lenti del 30% e infliggono il 20% di danni in meno per 10 secondi.",
+  "Warp Glare": "Bagliore del Warp",
+  "Enemies close to him lose armour and take damage.": "I nemici vicini a lui perdono armatura e subiscono danni.",
+  "Frag Grenades": "Granate a frammentazione",
+  "Mark for Death": "Marchiato a morte",
+  "Redeployment Time": "Tempo di nuovo schieramento",
+  "Warpfire Bolts": "Dardi di fuoco del Warp",
+  "Deals more damage and pierces armour better for a duration.": "Infligge più danni e perfora meglio le armature per breve tempo.",
+  "Hollow Armour": "Armatura vuota",
+  "Takes less damage for a duration.": "Subisce meno danni per breve tempo.",
+  "Warp-Knit Flesh": "Carne ricucita dal Warp",
+  "Automatically restores HP for a duration when badly hurt.": "Ripristina automaticamente PS per breve tempo quando è gravemente ferita.",
+  "Cabal Doombolt": "Dardo funesto della Cabala",
+  "Launch a psychic attack at target enemy, dealing damage. Not possible while held in melee.": "Lancia un attacco psichico contro il nemico bersaglio, infliggendo danni. Impossibile se impegnato in mischia.",
+  "Braced Fire": "Fuoco stabilizzato",
+  "Fires faster and pierces armour better for a duration. Moves much slower meanwhile.": "Spara più velocemente e perfora meglio le armature per breve tempo, ma si muove molto più lentamente.",
+  "Warp Step": "Passo del Warp",
+  "Vanish and appear at target location in range.": "Svanisci e riappari nella posizione bersaglio nel raggio d'azione.",
+  "Veil of Fate": "Velo del destino",
+  "Thousand Sons nearby take less damage. Several of them count once.": "Le unità dei Mille Figli vicine subiscono meno danni. Più unità di questo tipo contano una volta sola.",
+  "Warp Discharge": "Scarica del Warp",
+  "Release the power of the warp, dealing area damage around the walker and disabling enemy vehicles for a duration.": "Libera il potere del Warp, infliggendo danni ad area intorno al camminatore e disattivando i veicoli nemici per breve tempo.",
+  "False Visions": "False visioni",
+  "Enemies in range move slower and deal less damage for a duration.": "I nemici nel raggio d'azione si muovono più lentamente e infliggono meno danni per breve tempo.",
+  "Smoke Launchers": "Lanciafumogeni",
+  "Crimson Storm": "Tempesta cremisi",
+  "Call warp lightning down on target location, dealing heavy area damage.": "Invoca fulmini del Warp sulla posizione bersaglio, infliggendo ingenti danni ad area.",
+  "Crimson King's Design": "Disegno del Re Cremisi",
+  "Thousand Sons nearby deal more damage and take less damage.": "Le unità dei Mille Figli vicine infliggono più danni e ne subiscono meno.",
+  "Bolt of Change": "Dardo del mutamento",
+  "Launch warp lightning at target location, dealing area damage.": "Lancia fulmini del Warp sulla posizione bersaglio, infliggendo danni ad area.",
+  "Bound Daemon": "Demone vincolato",
+  "Praise the Changer": "Lode al Mutatore",
+  "Increases damage dealt by the Commander.": "Aumenta i danni inflitti dal Comandante.",
+  "• <indent=3%>A pack of daemons takes the squad's place</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Swoop</b></indent>": "• <indent=3%>Un branco di demoni prende il posto della squadra</indent>\n• <indent=3%>Aumenta i PS massimi</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Picchiata</b></indent>",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Plasma Cannon: Overcharge</b></indent>": "• <indent=3%>Efficace contro le armature pesanti</indent>\n• <indent=3%>Efficace contro i veicoli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Cannone plasma: Sovraccarico</b></indent>",
+  "Swoop to target location, ignoring obstacles and dealing damage on arrival.": "Scendi in picchiata sulla posizione bersaglio, ignorando gli ostacoli e infliggendo danni all'arrivo.",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Screamers</indent>": "• <indent=3%>Efficace in mischia</indent>\n• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Scambiabile con Strillatori</indent>",
+  "Flying Daemons": "Demoni volanti",
+  "Daemon Cavalry": "Cavalleria demoniaca",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Mobilità molto elevata</indent>\n• <indent=3%>Fa da scudo alle unità vicine</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>Eccellente in mischia</indent>\n• <indent=3%>Efficace contro tutti i bersagli</indent>\n• <indent=3%>Guarisce se gravemente ferita</indent>",
+  "Anti-Infantry Daemon Engine": "Macchina demoniaca anti-fanteria",
+  "All-Purpose Daemon Engine": "Macchina demoniaca multiuso",
+  "Psyker Infantry": "Fanteria di psionici",
+  "• <indent=3%>Mightiest of sorcerers</indent>\n• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Il più potente degli stregoni</indent>\n• <indent=3%>Eccellente contro tutti i bersagli</indent>\n• <indent=3%>Durevolezza molto elevata</indent>",
+  "• <indent=3%>High-mobility leader</indent>\n• <indent=3%>Powerful psyker</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>Leader a elevata mobilità</indent>\n• <indent=3%>Potente psionico</indent>\n• <indent=3%>Potenzia le unità alleate</indent>",
+  "Frag Launcher": "Lanciatore a frammentazione",
+  "Terminator Muster": "Adunata dei Terminator",
+  "Plasma Cannon: Overcharge": "Cannone plasma: Sovraccarico",
+  "Victory Foreseen": "Vittoria prevista",
+  "Overcharged Shot": "Colpo sovraccarico",
+  "Seer's Warband": "Banda del Veggente",
+  "Plasma Destroyer Overcharge": "Sovraccarico del distruttore plasma",
+  "Havoc Launcher": "Lanciamissili havoc",
+  "Coven: Warp Wards": "Congrega: Protezioni del Warp",
+  "Warband: Shrouded": "Banda: Ammantata",
+  "Retinue: Hardened": "Seguito: Temprato",
+  "Lord's Retinue": "Seguito del Signore",
+  "Killing Shot": "Colpo letale",
+  "Burning Sigil": "Sigillo ardente",
+  "Reaper Autocannon": "Cannone automatico mietitore",
+  "Aspiring Sorcerer: Khopesh and Plasma Pistol": "Aspirante Stregone: Khopesh e pistola plasma",
+  "Herald: Warp Lance": "Araldo: Lancia del Warp",
+  "Cabal Leader: Witchfire": "Capo della Cabala: Fuoco stregato",
+  "Killing Shot: Honed": "Colpo letale: Affinato",
+  "Warpfire Pistol: Overcharge": "Pistola a fuoco del Warp: Sovraccarico",
+  "Force Staff": "Bastone psichico",
+  "Coven: Warp Fury": "Congrega: Furia del Warp",
+  "Death Foreseen": "Morte prevista",
+  "Aura of Dread": "Aura di terrore",
+  "Court of Change": "Corte del mutamento",
+  "Marksman Bolters": "Requiem di precisione",
+  "Sorcerer's Bolt Pistol": "Pistola requiem dello Stregone",
+  "Sorcerer's Coven": "Congrega dello Stregone",
+  "Warp Withdrawal": "Ritirata nel Warp",
+  "Fleshchange": "Mutazione della carne",
+  "Doombolt: Warp Lightning": "Dardo funesto: Fulmini del Warp",
+  "Staff of Change": "Bastone del mutamento",
+  "Warpfire Pistol": "Pistola a fuoco del Warp",
+  "Warp-Forged Plate": "Corazza forgiata nel Warp",
+  "Inferno Bolt Pistol": "Pistola requiem inferno",
+  "Fate Denied": "Destino negato",
+  "Whispered Secrets": "Segreti sussurrati",
+  "Mark of Chaos": "Marchio del Caos",
+  "Call to Slaughter": "Chiamata al massacro",
+  "Daemon Blade": "Lama demoniaca",
+  "Warpflame": "Fiamma del Warp",
+  "Crushing Doom": "Condanna schiacciante",
+  "Aspiring Sorcerer: Khopesh and Hand Flamer": "Aspirante Stregone: Khopesh e pistola lanciafiamme",
+  "Herald: Witchfire": "Araldo: Fuoco stregato",
+  "Rapid-Fire Bolters": "Requiem a fuoco rapido",
+  "Plasma Cannon": "Cannone plasma",
+  "Twin Lascannon": "Doppio cannone laser",
+  "Doombolt": "Dardo funesto",
+  "Winged Onslaught": "Assalto alato",
+  "Daemon Maul": "Mazza demoniaca",
+  "Blade Mastery": "Maestria della lama",
+  "Ensorcelled Plate": "Corazza incantata",
+  "Warp-Charged Blade": "Lama carica di Warp",
+  "Warp-Fed Wards": "Protezioni nutrite dal Warp",
+  "Talons of Change": "Artigli del mutamento",
+  "Aspiring Sorcerer: Khopesh and Bolt Pistol": "Aspirante Stregone: Khopesh e pistola requiem",
+  "Missile Launcher": "Lanciamissili",
+  "Warp-Hardened Armour": "Armatura temprata nel Warp",
+  "Swoop": "Picchiata",
+  "Flamers": "Lanciafiamme",
+  "Plasma Destroyer": "Distruttore plasma",
+  "Hellfire Flamers": "Lanciafiamme del fuoco infernale",
+  "Thread Cut Short": "Filo reciso",
+  "Reinforced Turrets I": "Torrette rinforzate I",
+  "Reinforced Turrets II": "Torrette rinforzate II",
+  "Listening Post Plating I": "Corazzatura dei Posti d'ascolto I",
+  "Listening Post Plating II": "Corazzatura dei Posti d'ascolto II",
+  "Listening Post Plating III": "Corazzatura dei Posti d'ascolto III",
+  "Blooded Engines": "Macchine veterane",
+  "Chains of Torment": "Catene del tormento",
+  "Cabal Sorcerers Reinforcements": "Rinforzi di Stregoni della Cabala",
+  "Scarabs from the Warp": "Scarabei dal Warp",
+  "Grenade Launchers": "Lanciagranate",
+  "Call the Screamers": "Chiama gli Strillatori",
+  "Hexfire Guns": "Fucili a fuoco stregato",
+  "Fortify Listening Post": "Fortifica Posto d'ascolto",
+  "Fortify Listening Post II": "Fortifica Posto d'ascolto II",
+  "Doombolt: Daze": "Dardo funesto: Stordimento",
+  "Hardened Structures": "Strutture rinforzate",
+  "Unholy Vigour I": "Vigore empio I",
+  "Unholy Vigour II": "Vigore empio II",
+  "Unholy Vigour III": "Vigore empio III",
+  "Bladed Discs": "Dischi affilati",
+  "Curse of Chaos": "Maledizione del Caos",
+  "Shroud of Shadow": "Sudario d'ombra",
+  "Daemonforged Weapons I": "Armi forgiate dai demoni I",
+  "Daemonforged Weapons II": "Armi forgiate dai demoni II",
+  "Daemonforged Weapons III": "Armi forgiate dai demoni III",
+  "Long War Veterans": "Veterani della Lunga Guerra",
+  "Temple Muster": "Adunata del Tempio",
+  "Scavenged Armour": "Armature recuperate",
+  "Threads of Fate": "Fili del destino",
+  "Warp Storm": "Tempesta del Warp",
+  "Warp Rift": "Squarcio del Warp",
+  "Dark Omen": "Presagio oscuro",
+  "Heralds of Tzeentch Reinforcements": "Rinforzi di Araldi di Tzeentch",
+  "Heavy Flamer": "Lanciafiamme pesante",
+  "Expand Chaos Temple": "Amplia Tempio del Caos",
+  "Expand Machine Pit": "Amplia Fossa delle macchine",
+  "Expand Daemon Pit": "Amplia Fossa dei demoni",
+  "Warp Gate Capacity": "Capacità del Portale del Warp",
+  "Dreadclaw": "Dreadclaw",
+  "Heldrake Strike": "Attacco dell'Heldrake",
+  "Warp Sight": "Visione del Warp",
+  "Warp Lances": "Lance del Warp",
+  "Chaos Vindicator": "Vindicator del Caos",
+  "Warp Shield": "Scudo del Warp",
+  "Twin Heavy Flamer": "Doppio lanciafiamme pesante",
+  "Dreadclaw Plating": "Corazzatura delle Dreadclaw",
+  "Shrouding Rites": "Riti del sudario",
+  "Blooded Warband": "Banda veterana",
+  "Dreadnought Hide": "Corazza dei Dreadnought",
+  "Chaos Predator": "Predator del Caos",
+  "Warptime": "Tempo del Warp",
+  "Demolisher Cannon": "Cannone Demolisher",
+  "Dreadclaw Weapons": "Armi delle Dreadclaw",
+  "Tank Armour I": "Corazza dei carri I",
+  "Tank Armour II": "Corazza dei carri II",
+  "Dark Favour": "Favore oscuro",
+  "Autocannon Turret": "Torretta con cannone automatico",
+  "Relentless Advance": "Avanzata implacabile",
+  "Daemonic Wards": "Protezioni demoniache",
+  "Dreadnought Frame I": "Telaio dei Dreadnought I",
+  "Dreadnought Frame II": "Telaio dei Dreadnought II",
+  "Warded Flesh": "Carne protetta",
+  "Sorcerous Dreadnought": "Dreadnought Stregonesco",
+  "Reserve Capacity": "Capacità della Riserva",
+  "Khopesh Rubricae": "Rubricae con Khopesh",
+  "Screamers of Tzeentch": "Strillatori di Tzeentch",
+  "Sacrificial Circle": "Cerchio sacrificale",
+  "Plasma Generator": "Generatore al plasma",
+  "Crimson King's Command": "Comando del Re Cremisi",
+  "Dark Chirurgery": "Chirurgia oscura",
+  "Swift Conquest I": "Conquista rapida I",
+  "Swift Conquest II": "Conquista rapida II",
+  "Plasma Siphon I": "Sifone al plasma I",
+  "Plasma Siphon II": "Sifone al plasma II",
+  "Plasma Siphon III": "Sifone al plasma III",
+  "Swift Reserves": "Riserve rapide",
+  "Chaos Land Raider": "Land Raider del Caos",
+  "Listening Post": "Posto d'ascolto",
+  "Rubric Marines": "Marines della Rubrica",
+  "Warp Gate": "Portale del Warp",
+  "Possessed": "Posseduto",
+  "Cabal Sorcerers": "Stregoni della Cabala",
+  "Scarab Occult Terminators": "Terminator dello Scarabeo Occulto",
+  "Chaos Temple": "Tempio del Caos",
+  "Machine Pit": "Fossa delle macchine",
+  "Daemon Pit": "Fossa dei demoni",
+  "Heavy Bolter Turret": "Torretta con requiem pesante",
+  "Hellfire Tower": "Torre del fuoco infernale",
+  "Burning Ambition": "Ambizione ardente",
+  "Cultists": "Cultisti",
+  "Pink Horrors": "Orrori Rosa",
+  "Heralds of Tzeentch": "Araldi di Tzeentch",
+  "Deceiver": "Ingannatore",
+  "Power Node": "Nodo energetico",
+  "Aspiring Champions": "Aspiranti Campioni",
+  "Havocs": "Havoc",
+  "Desecrated Stronghold": "Roccaforte profanata",
+  "Alpha Legion": "Legione Alpha",
+  "Black Legion": "Legione Nera",
+  "Death Guard": "Guardia della Morte",
+  "Emperor's Children": "Figli dell'Imperatore",
+  "Iron Warriors": "Guerrieri di Ferro",
+  "Night Lords": "Signori della Notte",
+  "Word Bearers": "Portatori della Parola",
+  "World Eaters": "Divoratori di Mondi",
+  "Belfry": "Campanile",
+  "Cultist": "Cultista",
+  "Rubric": "Marine della Rubrica",
+  "Rubric Blade": "Marine della Rubrica con lama",
+  "Terminator": "Terminator",
+  "Horror": "Orrore",
+  "Screamer": "Strillatore",
+  "Cabalist": "Cabalista",
+  "Aspiring Sorcerer": "Aspirante Stregone",
+  "Havoc": "Havoc",
+  "Disc Herald": "Araldo su disco",
+  "Magnus": "Magnus",
+  "Lord": "Signore",
+  "Sorcerer": "Stregone",
+  "Changer": "Signore del Mutamento",
+  "Exalted": "Eccelso",
+  "Dreadnought": "Dreadnought",
+  "Predator": "Predator",
+  "Vindicator": "Vindicator",
+  "Rhino": "Rhino",
+  "Land Raider": "Land Raider",
+  "Headquarters": "Quartier generale",
+  "Temple": "Tempio",
+  "Circle": "Cerchio",
+  "Warpgate": "Portale del Warp",
+  "Listening Post 2": "Posto d'ascolto 2",
+  "Listening Post 3": "Posto d'ascolto 3",
+  "Generator": "Generatore",
+  "Turret": "Torretta",
+  "Turret Missile": "Torretta lanciamissili",
+  "Tower": "Torre",
+  "Terminator Autocannon": "Terminator con cannone automatico",
+  "Terminator Flamer": "Terminator con lanciafiamme",
+  "Dreadnought Plasma": "Dreadnought al plasma",
+  "Lord Maul": "Signore con mazza",
+  "Lord Autocannon": "Signore con cannone automatico",
+  "Deceiver Autocannon": "Ingannatore con cannone automatico",
+  "Aspiring Sorcerer Plasma": "Aspirante Stregone con plasma"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "5d7ea720",
+   "• <indent=3%>Possiede un combirequiem</indent>\n• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Durevolezza ridotta</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "edaedb61",
+   "Dreadclaw"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "bcd91635",
+   "Roccaforte profanata"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "Posto d'ascolto I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "66ac0613",
+   "• <indent=3%>Fornisce Requisizione</indent>\n• <indent=3%>Impedisce la cattura da parte del nemico</indent>\n• <indent=3%>Possiede un requiem pesante</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "Posto d'ascolto II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "cd20a7a0",
+   "• <indent=3%>Fornisce Requisizione</indent>\n• <indent=3%>Impedisce la cattura da parte del nemico</indent>\n• <indent=3%>Possiede un cannone automatico mietitore</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "Posto d'ascolto III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "Generatore al plasma"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "c2a73766",
+   "Tempio del Caos"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "c2a73766",
+   "Tempio del Caos"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "a5d94bb8",
+   "Fossa delle macchine"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "a5d94bb8",
+   "Fossa delle macchine"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "46a22587",
+   "Fossa dei demoni"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "46a22587",
+   "Fossa dei demoni"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "3db7f269",
+   "Portale del Warp"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "4a801b45",
+   "Cerchio sacrificale"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "8fb88875",
+   "Torre del fuoco infernale"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "8fb88875",
+   "Torre del fuoco infernale"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "71216204",
+   "Torretta con requiem pesante"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "71216204",
+   "Torretta con requiem pesante"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "6b121a8c",
+   "Struttura potenziata richiesta: Fossa dei demoni"
+  ],
+  "rec_spm_build_production1": [
+   "34eb9d87",
+   "Costruisci un Tempio del Caos"
+  ],
+  "rec_spm_build_production2": [
+   "4ebaaf44",
+   "Costruisci una Fossa delle macchine"
+  ],
+  "rec_spm_build_production3": [
+   "c3231a40",
+   "Costruisci una Fossa dei demoni"
+  ],
+  "rec_spm_build_production3_plain": [
+   "181c500c",
+   "Costruisci per produrre l'élite della banda"
+  ],
+  "rec_spm_build_redeployment": [
+   "a54afed4",
+   "Costruisci un Portale del Warp"
+  ],
+  "rec_spm_build_researchcenter": [
+   "6f6ad358",
+   "Costruisci un Cerchio sacrificale"
+  ],
+  "rec_spm_research_production1_s1": [
+   "70b5d118",
+   "Ricerca disponibile: Tempio del Caos"
+  ],
+  "rec_spm_research_production1_s2": [
+   "70b5d118",
+   "Ricerca disponibile: Tempio del Caos"
+  ],
+  "rec_spm_research_production2_s1": [
+   "f5b72bee",
+   "Ricerca disponibile: Fossa delle macchine"
+  ],
+  "rec_spm_research_production2_s2": [
+   "f5b72bee",
+   "Ricerca disponibile: Fossa delle macchine"
+  ],
+  "rec_spm_research_production3_s1": [
+   "9c013bfc",
+   "Ricerca disponibile: Fossa dei demoni"
+  ],
+  "rec_spm_research_production3_s2": [
+   "9c013bfc",
+   "Ricerca disponibile: Fossa dei demoni"
+  ],
+  "rec_spm_research_researchcenter": [
+   "df731498",
+   "Ricerca disponibile: Cerchio sacrificale"
+  ],
+  "rec_spm_upgrade_production1": [
+   "d8b681c4",
+   "Potenziamento disponibile: Tempio del Caos"
+  ],
+  "rec_spm_upgrade_production2": [
+   "515e1932",
+   "Potenziamento disponibile: Fossa delle macchine"
+  ],
+  "rec_spm_upgrade_production3": [
+   "98ae25f9",
+   "Potenziamento disponibile: Fossa dei demoni"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "c9962853",
+   "Aumenta i danni inflitti dalle unità delle Fosse dei demoni."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "d5bc8df7",
+   "Aumenta i danni in mischia inflitti dagli Araldi di Tzeentch."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "94d932e0",
+   "Riduce notevolmente i tempi di produzione, anche in Riserva, dei Terminator dello Scarabeo Occulto."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "5d594d36",
+   "Aumenta l'ottenimento di ESP per le unità delle Fosse dei demoni."
+  ],
+  "res_spm_production3_xp_buff_1_name": [
+   "2adf8e70",
+   "Eroi della banda"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "422e7687",
+   "Riduce il tempo di produzione delle unità del Tempio del Caos."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "b41fc097",
+   "Aumenta la capacità massima dei Portali del Warp."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "5dd5c0c7",
+   "Riduce il tempo di schieramento delle unità dalla Riserva e dal Portale del Warp.\n\nRimuove il tempo di schieramento aggiuntivo per le strutture fuori dal raggio di una Roccaforte profanata."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "ec9032c0",
+   "Aumenta l'armatura di queste unità:\n• <indent=3%>Cultisti</indent>\n• <indent=3%>Marines della Rubrica</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "c28bb6c6",
+   "Aumenta Salvataggio Invulnerabile per queste unità:\n• <indent=3%>Dreadnought Stregonesco</indent>\n• <indent=3%>Predator del Caos e Vindicator del Caos</indent>\n• <indent=3%>Land Raider del Caos</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "e22b2a4b",
+   "Aumenta i PS massimi di queste unità:\n• <indent=3%>Cultisti</indent>\n• <indent=3%>Stregoni della Cabala</indent>\n• <indent=3%>Ingannatore</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "Aumenta i PS massimi dei Posti d'ascolto e dei veicoli."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "2283e792",
+   "Tutte le unità prodotte dal Tempio del Caos e dalle Fosse dei demoni iniziano al livello di maestria 1.\n\nNon si applica a:\n• <indent=3%>Dreadnought Stregonesco</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "322f4a5c",
+   "Tutte le unità prodotte dalle Fosse delle macchine iniziano al livello di maestria 1."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "d706b734",
+   "Aumenta i PS massimi di queste unità:\n• <indent=3%>Ingannatore</indent>\n• <indent=3%>Dreadnought Stregonesco</indent>"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "733351fa",
+   "Colpo sovraccarico"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "733351fa",
+   "Colpo sovraccarico"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "473f2f46",
+   "Dardo funesto"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "a8101391",
+   "Lanciatore a frammentazione"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "125491cd",
+   "Sovraccarico del distruttore plasma"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "d0fe4b41",
+   "Aumenta l'ottenimento di Potere della Cabala."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "b403cf9a",
+   "Sistema di comunicazione dei Cultisti"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "733351fa",
+   "Colpo sovraccarico"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "a8101391",
+   "Lanciatore a frammentazione"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "f3bc9754",
+   "Aumenta i danni inflitti e riduce i danni subiti da tutte le unità dei Mille Figli."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "0ca7ece3",
+   "Aumenta l'ottenimento di Potere della Cabala e tutti i danni inflitti da tutte le unità."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "c05d86a4",
+   "Pistola a fuoco del Warp: Sovraccarico"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "c05d86a4",
+   "Pistola a fuoco del Warp: Sovraccarico"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "cb6716d5",
+   "Colpo letale"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "a8101391",
+   "Lanciatore a frammentazione"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "125491cd",
+   "Sovraccarico del distruttore plasma"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "89d4189a",
+   "Un Heldrake bombarda la posizione bersaglio, infliggendo danni a tutto ciò che si trova nel raggio d'azione."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "b1ab8c19",
+   "Schiera Terminator dello Scarabeo Occulto nella posizione bersaglio."
+  ],
+  "tooltip_vet_spm_content": [
+   "c01e53b1",
+   "Le unità ottengono ESP combattendo. La maestria si acquisisce a determinate soglie di ESP.\n\nOgni livello di maestria aumenta i PS massimi dell'unità.\n\nA ogni livello di maestria aumentano anche i danni inflitti dalle unità dei Mille Figli."
+  ],
+  "tooltip_vet_spm_title": [
+   "bad65cad",
+   "Maestria Mille Figli"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "bb0d2025",
+   "Rubricae con Khopesh"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "bb0d2025",
+   "Rubricae con Khopesh"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "4f142e2a",
+   "Posseduto"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "75a1a632",
+   "Signore del Mutamento"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "a7aad77e",
+   "Stregone Eccelso"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "b23d0274",
+   "Dreadnought Stregonesco"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "b23d0274",
+   "Dreadnought Stregonesco"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "5d7ea720",
+   "• <indent=3%>Possiede un combirequiem</indent>\n• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Durevolezza ridotta</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "edaedb61",
+   "Dreadclaw"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "c98e99f2",
+   "Stregoni della Cabala"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "c98e99f2",
+   "Stregoni della Cabala"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "632a0879",
+   "Havoc"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "819e1bad",
+   "Predator del Caos"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "77eca417",
+   "Vindicator del Caos"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "49d7e7fc",
+   "Cultisti"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "d73a26bb",
+   "Marines della Rubrica"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "d73a26bb",
+   "Marines della Rubrica"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "158017a7",
+   "Ingannatore"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "158017a7",
+   "Ingannatore"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "f805c557",
+   "Araldi di Tzeentch"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "fa7280e5",
+   "Stregone di Tzeentch"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "3f5a8a84",
+   "Land Raider del Caos"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "3f5a8a84",
+   "Land Raider del Caos"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "c21e68ce",
+   "Signore dello Scarabeo Occulto"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "c21e68ce",
+   "Signore dello Scarabeo Occulto"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "c21e68ce",
+   "Signore dello Scarabeo Occulto"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "48f18abc",
+   "Terminator dello Scarabeo Occulto"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "17df02a8",
+   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Efficace contro le armature pesanti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo sovraccarico</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "17df02a8",
+   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Efficace contro le armature pesanti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo sovraccarico</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "473f2f46",
+   "Dardo funesto"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "8acbf96d",
+   "Potenzia l'abilità <b>Dardo funesto</b>, che diventa <b>Dardo funesto: Fulmini del Warp</b>. Aumenta l'area d'effetto."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "Lanciatore a frammentazione"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "82d95089",
+   "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Annulla copertura e guarnigioni</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Lanciatore a frammentazione</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "78a0ea89",
+   "• <indent=3%>Efficace contro le armature pesanti</indent>\n• <indent=3%>Efficace contro i veicoli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Sovraccarico del distruttore plasma</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "d0fe4b41",
+   "Aumenta l'ottenimento di Potere della Cabala."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "b403cf9a",
+   "Sistema di comunicazione dei Cultisti"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "17df02a8",
+   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Efficace contro le armature pesanti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo sovraccarico</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "Lanciatore a frammentazione"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "Posto d'ascolto I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "Posto d'ascolto II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "Posto d'ascolto III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "0ca7ece3",
+   "Aumenta l'ottenimento di Potere della Cabala e tutti i danni inflitti da tutte le unità."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "ae4620df",
+   "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Lunga gittata</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo letale</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "d941d583",
+   "• <indent=3%>Efficace contro i veicoli</indent>\n• <indent=3%>Aumenta la velocità di movimento</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Pistola a fuoco del Warp: Sovraccarico</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "Generatore al plasma"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "Generatore al plasma"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "Generatore al plasma"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "d3924d99",
+   "Sblocca Stregoni della Cabala, Ingannatori e ricerche aggiuntive."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "f5b8f203",
+   "Sblocca Predator del Caos, Land Raider del Caos e ricerche aggiuntive."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "0f17f177",
+   "Sblocca Terminator dello Scarabeo Occulto, Dreadnought Stregoneschi e ricerche aggiuntive."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "Lanciatore a frammentazione"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "196c0adc",
+   "• <indent=3%>Efficace contro le armature</indent>\n• <indent=3%>Infligge danni ad area</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Sovraccarico del distruttore plasma</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "125491cd",
+   "Sovraccarico del distruttore plasma"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "cd92bd63",
+   "Combirequiem/Spada potenziata"
+  ]
+ }
+}

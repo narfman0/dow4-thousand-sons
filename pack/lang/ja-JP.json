@@ -1,0 +1,799 @@
+{
+ "_comment": "Translation into ja-JP, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Thousand Sons": "サウザンド・サン",
+  "Magnus the Red": "赤のマグヌス",
+  "The Crimson King, Daemon Primarch of Tzeentch.": "深紅の王。ティーンチのディーモン総主長",
+  "Scarab Occult Lord": "スカラベ・オカルト・ロード",
+  "Sorcerer in Terminator armour.": "ターミネイターアーマーをまとうソーサラー",
+  "Exalted Sorcerer": "エグザルテッド・ソーサラー",
+  "Master of the cabal.": "結社の長",
+  "Lord of Change": "ロード・オヴ・チェンジ",
+  "Greater daemon of Tzeentch.": "ティーンチの上級ディーモン",
+  "Tzeentch Sorcerer": "ティーンチのソーサラー",
+  "Sees the thread before it is cut.": "運命の糸が断たれる前に、その糸を見る",
+  "Cabal Power": "結社の力",
+  "Gathered by study: it grows with time and with the places of research.": "研鑽によって集まる力。時とともに、そして研究施設が増えるほど高まる",
+  "Chaos Rhino": "ケイオス・ライノ",
+  "Transport": "輸送車両",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>二個分隊を輸送できる</indent>\n• <indent=3%>機動力が高い</indent>\n• <indent=3%>武装が貧弱</indent>",
+  "Combi-Bolter": "コンビボルター",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>連射速度が高い</indent>\n• <indent=3%>アーマーにほとんど攻撃が効かない</indent>",
+  "Splitting Flesh": "分裂する肉体",
+  "Lost members return one by one over time, at no cost.": "失われたメンバーが、時間経過とともに一体ずつ無償で復活する",
+  "Brimstone Bomb": "ブリムストーン爆弾",
+  "• <indent=3%>Throw a grenade at target enemy, dealing area damage</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>対象の敵にグレネードを投げ、範囲ダメージを与える</indent>\n• <indent=3%>遮蔽物を無効化する</indent>",
+  "Daemon Infantry": "ディーモン歩兵",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Lost members return</indent>": "• <indent=3%>近距離を得意とする</indent>\n• <indent=3%>分隊をまとめて焼き払う</indent>\n• <indent=3%>失われたメンバーが復活する</indent>",
+  "The Unblinking": "まばたかぬもの",
+  "Avatar": "アヴァター",
+  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>敵集団をまとめて攻撃する</indent>\n• <indent=3%>建造物を打ち壊す</indent>\n• <indent=3%>動きが遅く、退却できない</indent>",
+  "Ring of Obelisks": "オベリスクの環",
+  "Sacrifice": "生贄",
+  "Right-click sends infantry in, for good. When full, The Unblinking comes after 30 s. If it falls before that, all is lost.": "右クリックで歩兵を送り込む。歩兵は二度と戻らない。満員になると30秒後にまばたかぬものが現れる。その前に破壊されると、すべてが失われる",
+  "Unblinking Gaze": "まばたかぬ凝視",
+  "Enemies within 40 m are 30 % slower and deal 20 % less damage for 10 seconds.": "10秒間、40m以内の敵の移動速度が30%、与ダメージが20%低下する",
+  "Warp Glare": "歪みの眼光",
+  "Enemies close to him lose armour and take damage.": "周囲の敵はアーマーが減少し、ダメージを受ける",
+  "Frag Grenades": "フラッググレネード",
+  "Mark for Death": "死の標的",
+  "Redeployment Time": "再配置時間",
+  "Warpfire Bolts": "歪みの火の矢",
+  "Deals more damage and pierces armour better for a duration.": "一定時間、与ダメージとアーマー貫通が増加する",
+  "Hollow Armour": "虚ろなる鎧",
+  "Takes less damage for a duration.": "一定時間、被ダメージが減少する",
+  "Warp-Knit Flesh": "歪み編みの肉体",
+  "Automatically restores HP for a duration when badly hurt.": "深手を負うと、一定時間HPが自動回復する",
+  "Cabal Doombolt": "結社のドゥームボルト",
+  "Launch a psychic attack at target enemy, dealing damage. Not possible while held in melee.": "対象の敵にサイキック攻撃を放ち、ダメージを与える。近接戦闘中は使用できない",
+  "Braced Fire": "据え撃ち",
+  "Fires faster and pierces armour better for a duration. Moves much slower meanwhile.": "一定時間、連射速度とアーマー貫通が増加する。効果中は移動速度が大幅に下がる",
+  "Warp Step": "歪み渡り",
+  "Vanish and appear at target location in range.": "姿を消し、範囲内の指定位置に現れる",
+  "Veil of Fate": "宿命の帳",
+  "Thousand Sons nearby take less damage. Several of them count once.": "周囲のサウザンド・サンの被ダメージが減少する。複数いても効果は重複しない",
+  "Warp Discharge": "歪みの放電",
+  "Release the power of the warp, dealing area damage around the walker and disabling enemy vehicles for a duration.": "歪みの力を解き放ってウォーカーの周囲に範囲ダメージを与え、一定時間敵のビークルを行動不能にする",
+  "False Visions": "偽りの幻視",
+  "Enemies in range move slower and deal less damage for a duration.": "一定時間、範囲内の敵の移動速度が下がり、与ダメージが減少する",
+  "Smoke Launchers": "スモークランチャー",
+  "Crimson Storm": "深紅の嵐",
+  "Call warp lightning down on target location, dealing heavy area damage.": "指定位置に歪みの稲妻を降らせ、強力な範囲ダメージを与える",
+  "Crimson King's Design": "深紅の王の企図",
+  "Thousand Sons nearby deal more damage and take less damage.": "周囲のサウザンド・サンの与ダメージが増加し、被ダメージが減少する",
+  "Bolt of Change": "変化の矢",
+  "Launch warp lightning at target location, dealing area damage.": "指定位置に歪みの稲妻を放ち、範囲ダメージを与える",
+  "Bound Daemon": "縛られしディーモン",
+  "Praise the Changer": "変化の神を讃えよ",
+  "Increases damage dealt by the Commander.": "司令官の与ダメージが増加する",
+  "• <indent=3%>A pack of daemons takes the squad's place</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Swoop</b></indent>": "• <indent=3%>分隊がディーモンの群れに入れ替わる</indent>\n• <indent=3%>最大HPが増加する</indent>\n\nアビリティを付与：\n• <indent=3%><b>急襲飛行</b></indent>",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Plasma Cannon: Overcharge</b></indent>": "• <indent=3%>ヘヴィアーマーに有効</indent>\n• <indent=3%>ビークルに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>プラズマキャノン：オーバーチャージ</b></indent>",
+  "Swoop to target location, ignoring obstacles and dealing damage on arrival.": "障害物を無視して指定位置に飛来し、到着時にダメージを与える",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Screamers</indent>": "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>スクリーマーに交換可能</indent>",
+  "Flying Daemons": "空飛ぶディーモン",
+  "Daemon Cavalry": "ディーモン騎兵",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>機動力が非常に高い</indent>\n• <indent=3%>周囲のユニットを防護する</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>近接攻撃をきわめて得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>深手を負うと回復する</indent>",
+  "Anti-Infantry Daemon Engine": "対歩兵ディーモンエンジン",
+  "All-Purpose Daemon Engine": "万能ディーモンエンジン",
+  "Psyker Infantry": "サイカー歩兵",
+  "• <indent=3%>Mightiest of sorcerers</indent>\n• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>最強の妖術師</indent>\n• <indent=3%>すべての対象にきわめて有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>",
+  "• <indent=3%>High-mobility leader</indent>\n• <indent=3%>Powerful psyker</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>機動力に優れたリーダー</indent>\n• <indent=3%>強力な異能者</indent>\n• <indent=3%>味方ユニットを強化する</indent>",
+  "Frag Launcher": "フラグランチャー",
+  "Terminator Muster": "ターミネイター召集",
+  "Plasma Cannon: Overcharge": "プラズマキャノン：オーバーチャージ",
+  "Victory Foreseen": "予見されし勝利",
+  "Overcharged Shot": "オーバーチャージ・ショット",
+  "Seer's Warband": "予見者の戦闘団",
+  "Plasma Destroyer Overcharge": "プラズマデストロイヤー・オーバーチャージ",
+  "Havoc Launcher": "ハヴォックランチャー",
+  "Coven: Warp Wards": "術師団：歪みの護り",
+  "Warband: Shrouded": "戦闘団：帳の陰",
+  "Retinue: Hardened": "従者団：鍛え抜かれし者",
+  "Lord's Retinue": "ロードの従者団",
+  "Killing Shot": "必殺の一射",
+  "Burning Sigil": "燃え盛る印形",
+  "Reaper Autocannon": "リーパー・オートキャノン",
+  "Aspiring Sorcerer: Khopesh and Plasma Pistol": "ソーサラー：コペシュ/プラズマピストル",
+  "Herald: Warp Lance": "ヘラルド：歪みの槍",
+  "Cabal Leader: Witchfire": "結社のリーダー：妖火",
+  "Killing Shot: Honed": "必殺の一射：研ぎ澄まし",
+  "Warpfire Pistol: Overcharge": "歪炎ピストル：オーバーチャージ",
+  "Force Staff": "フォーススタッフ",
+  "Coven: Warp Fury": "術師団：歪みの怒り",
+  "Death Foreseen": "予見されし死",
+  "Aura of Dread": "戦慄のオーラ",
+  "Court of Change": "変化の宮廷",
+  "Marksman Bolters": "狙撃ボルター",
+  "Sorcerer's Bolt Pistol": "ソーサラーのボルトピストル",
+  "Sorcerer's Coven": "ソーサラーの術師団",
+  "Warp Withdrawal": "歪みへの撤退",
+  "Fleshchange": "肉体変異",
+  "Doombolt: Warp Lightning": "ドゥームボルト：歪みの稲妻",
+  "Staff of Change": "変化の杖",
+  "Warpfire Pistol": "歪炎ピストル",
+  "Warp-Forged Plate": "歪み鍛えの装甲",
+  "Inferno Bolt Pistol": "インフェルノ・ボルトピストル",
+  "Fate Denied": "拒まれし宿命",
+  "Whispered Secrets": "囁かれし秘密",
+  "Mark of Chaos": "渾沌の刻印",
+  "Call to Slaughter": "殺戮への誘い",
+  "Daemon Blade": "ディーモンブレイド",
+  "Warpflame": "歪みの炎",
+  "Crushing Doom": "押し潰す破滅",
+  "Aspiring Sorcerer: Khopesh and Hand Flamer": "ソーサラー：コペシュ/ハンドフレイマー",
+  "Herald: Witchfire": "ヘラルド：妖火",
+  "Rapid-Fire Bolters": "速射ボルター",
+  "Plasma Cannon": "プラズマキャノン",
+  "Twin Lascannon": "ツイン・ラスキャノン",
+  "Doombolt": "ドゥームボルト",
+  "Winged Onslaught": "翼ある猛攻",
+  "Daemon Maul": "ディーモンモール",
+  "Blade Mastery": "剣技の極致",
+  "Ensorcelled Plate": "魔術の装甲",
+  "Warp-Charged Blade": "歪みを帯びた剣",
+  "Warp-Fed Wards": "歪みが育む護り",
+  "Talons of Change": "変化の鉤爪",
+  "Aspiring Sorcerer: Khopesh and Bolt Pistol": "ソーサラー：コペシュ/ボルトピストル",
+  "Missile Launcher": "ミサイルランチャー",
+  "Warp-Hardened Armour": "歪み固めの装甲",
+  "Swoop": "急襲飛行",
+  "Flamers": "フレイマー",
+  "Plasma Destroyer": "プラズマデストロイヤー",
+  "Hellfire Flamers": "ヘルファイア・フレイマー",
+  "Thread Cut Short": "断ち切られし糸",
+  "Reinforced Turrets I": "タレット強化 I",
+  "Reinforced Turrets II": "タレット強化 II",
+  "Listening Post Plating I": "監視哨の装甲 I",
+  "Listening Post Plating II": "監視哨の装甲 II",
+  "Listening Post Plating III": "監視哨の装甲 III",
+  "Blooded Engines": "血塗られし機関",
+  "Chains of Torment": "責め苦の鎖",
+  "Cabal Sorcerers Reinforcements": "結社のソーサラー増援部隊",
+  "Scarabs from the Warp": "歪みより来たるスカラベ",
+  "Grenade Launchers": "グレネードランチャー",
+  "Call the Screamers": "スクリーマー召喚",
+  "Hexfire Guns": "呪炎銃",
+  "Fortify Listening Post": "監視哨の要塞化",
+  "Fortify Listening Post II": "監視哨の要塞化 II",
+  "Doombolt: Daze": "ドゥームボルト：朦朧",
+  "Hardened Structures": "建造物の硬化",
+  "Unholy Vigour I": "不浄なる活力 I",
+  "Unholy Vigour II": "不浄なる活力 II",
+  "Unholy Vigour III": "不浄なる活力 III",
+  "Bladed Discs": "刃のディスク",
+  "Curse of Chaos": "渾沌の呪い",
+  "Shroud of Shadow": "影の帳",
+  "Daemonforged Weapons I": "ディーモン鍛造の武器 I",
+  "Daemonforged Weapons II": "ディーモン鍛造の武器 II",
+  "Daemonforged Weapons III": "ディーモン鍛造の武器 III",
+  "Long War Veterans": "長き戦いの古参兵",
+  "Temple Muster": "神殿の召集",
+  "Scavenged Armour": "略奪した装甲",
+  "Threads of Fate": "運命の糸",
+  "Warp Storm": "歪みの嵐",
+  "Warp Rift": "歪みの裂け目",
+  "Dark Omen": "闇の予兆",
+  "Heralds of Tzeentch Reinforcements": "ティーンチのヘラルド増援部隊",
+  "Heavy Flamer": "ヘヴィフレイマー",
+  "Expand Chaos Temple": "渾沌の神殿の拡張",
+  "Expand Machine Pit": "機械の巣窟の拡張",
+  "Expand Daemon Pit": "ディーモンの巣窟の拡張",
+  "Warp Gate Capacity": "歪みの門の容量",
+  "Dreadclaw": "ドレッドクロウ",
+  "Heldrake Strike": "ヘルドレイク空爆",
+  "Warp Sight": "歪みの眼",
+  "Warp Lances": "歪みの槍",
+  "Chaos Vindicator": "ケイオス・ヴィンディケイター",
+  "Warp Shield": "歪みの盾",
+  "Twin Heavy Flamer": "ツイン・ヘヴィフレイマー",
+  "Dreadclaw Plating": "ドレッドクロウの装甲",
+  "Shrouding Rites": "隠蔽の儀式",
+  "Blooded Warband": "血塗られし戦闘団",
+  "Dreadnought Hide": "ドレッドノートの外皮",
+  "Chaos Predator": "ケイオス・プレデター",
+  "Warptime": "歪みの時",
+  "Demolisher Cannon": "デモリッシャーキャノン",
+  "Dreadclaw Weapons": "ドレッドクロウの武装",
+  "Tank Armour I": "戦車装甲 I",
+  "Tank Armour II": "戦車装甲 II",
+  "Dark Favour": "暗黒の寵愛",
+  "Autocannon Turret": "オートキャノン・タレット",
+  "Relentless Advance": "容赦なき前進",
+  "Daemonic Wards": "魔の護り",
+  "Dreadnought Frame I": "ドレッドノートの骨格 I",
+  "Dreadnought Frame II": "ドレッドノートの骨格 II",
+  "Warded Flesh": "護法の肉体",
+  "Sorcerous Dreadnought": "妖術ドレッドノート",
+  "Reserve Capacity": "予備戦力の容量",
+  "Khopesh Rubricae": "コペシュ・ルブリカエ",
+  "Screamers of Tzeentch": "ティーンチのスクリーマー",
+  "Sacrificial Circle": "生贄の円陣",
+  "Plasma Generator": "プラズマ発電機",
+  "Crimson King's Command": "深紅の王の号令",
+  "Dark Chirurgery": "闇の外科術",
+  "Swift Conquest I": "迅速なる征服 I",
+  "Swift Conquest II": "迅速なる征服 II",
+  "Plasma Siphon I": "プラズマ・サイフォン I",
+  "Plasma Siphon II": "プラズマ・サイフォン II",
+  "Plasma Siphon III": "プラズマ・サイフォン III",
+  "Swift Reserves": "迅速なる予備戦力",
+  "Chaos Land Raider": "ケイオス・ランドレイダー",
+  "Listening Post": "監視哨",
+  "Rubric Marines": "ルブリックマリーン",
+  "Warp Gate": "歪みの門",
+  "Possessed": "ポゼッスド",
+  "Cabal Sorcerers": "結社のソーサラー",
+  "Scarab Occult Terminators": "スカラベ・オカルト・ターミネイター",
+  "Chaos Temple": "渾沌の神殿",
+  "Machine Pit": "機械の巣窟",
+  "Daemon Pit": "ディーモンの巣窟",
+  "Heavy Bolter Turret": "ヘヴィボルター・タレット",
+  "Hellfire Tower": "業火の塔",
+  "Burning Ambition": "燃える野心",
+  "Cultists": "カルティスト",
+  "Pink Horrors": "ピンクホラー",
+  "Heralds of Tzeentch": "ティーンチのヘラルド",
+  "Deceiver": "ディシーヴァー",
+  "Power Node": "電力ノード",
+  "Aspiring Champions": "アスパイアリング・チャンピオン",
+  "Havocs": "ハヴォック",
+  "Desecrated Stronghold": "冒涜の砦",
+  "Alpha Legion": "アルファレギオン",
+  "Black Legion": "ブラックレギオン",
+  "Death Guard": "デスガード",
+  "Emperor's Children": "エンペラーズ・チルドレン",
+  "Iron Warriors": "アイアンウォリアー",
+  "Night Lords": "ナイトロード",
+  "Word Bearers": "ワードベアラー",
+  "World Eaters": "ワールドイーター",
+  "Belfry": "鐘楼",
+  "Cultist": "カルティスト",
+  "Rubric": "ルブリック",
+  "Rubric Blade": "ルブリック（ブレイド）",
+  "Terminator": "ターミネイター",
+  "Horror": "ホラー",
+  "Screamer": "スクリーマー",
+  "Cabalist": "結社員",
+  "Aspiring Sorcerer": "アスパイアリング・ソーサラー",
+  "Havoc": "ハヴォック",
+  "Disc Herald": "ヘラルド（ディスク騎乗）",
+  "Magnus": "マグヌス",
+  "Lord": "ロード",
+  "Sorcerer": "ソーサラー",
+  "Changer": "チェンジャー",
+  "Exalted": "エグザルテッド",
+  "Dreadnought": "ドレッドノート",
+  "Predator": "プレデター",
+  "Vindicator": "ヴィンディケイター",
+  "Rhino": "ライノ",
+  "Land Raider": "ランドレイダー",
+  "Headquarters": "本拠地",
+  "Temple": "神殿",
+  "Circle": "円陣",
+  "Warpgate": "歪みの門",
+  "Listening Post 2": "監視哨2",
+  "Listening Post 3": "監視哨3",
+  "Generator": "発電機",
+  "Turret": "タレット",
+  "Turret Missile": "タレット（ミサイル）",
+  "Tower": "塔",
+  "Terminator Autocannon": "ターミネイター（オートキャノン）",
+  "Terminator Flamer": "ターミネイター（フレイマー）",
+  "Dreadnought Plasma": "ドレッドノート（プラズマ）",
+  "Lord Maul": "ロード（モール）",
+  "Lord Autocannon": "ロード（オートキャノン）",
+  "Deceiver Autocannon": "ディシーヴァー（オートキャノン）",
+  "Aspiring Sorcerer Plasma": "アスパイアリング・ソーサラー（プラズマ）"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "5d7ea720",
+   "• <indent=3%>コンビボルター装備</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>耐久力が低い</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "edaedb61",
+   "ドレッドクロウ"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "bcd91635",
+   "冒涜の砦"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "監視哨 I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "66ac0613",
+   "• <indent=3%>物資を獲得できる</indent>\n• <indent=3%>敵に制圧されない</indent>\n• <indent=3%>ヘヴィボルター装備</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "監視哨 II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "cd20a7a0",
+   "• <indent=3%>物資を獲得できる</indent>\n• <indent=3%>敵に制圧されない</indent>\n• <indent=3%>リーパー・オートキャノン装備</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "監視哨 III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "c2a73766",
+   "渾沌の神殿"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "c2a73766",
+   "渾沌の神殿"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "a5d94bb8",
+   "機械の巣窟"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "a5d94bb8",
+   "機械の巣窟"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "46a22587",
+   "ディーモンの巣窟"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "46a22587",
+   "ディーモンの巣窟"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "3db7f269",
+   "歪みの門"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "4a801b45",
+   "生贄の円陣"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "8fb88875",
+   "業火の塔"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "8fb88875",
+   "業火の塔"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "71216204",
+   "ヘヴィボルター・タレット"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "71216204",
+   "ヘヴィボルター・タレット"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "6b121a8c",
+   "アップグレード済みの以下の建造物が必要：ディーモンの巣窟"
+  ],
+  "rec_spm_build_production1": [
+   "34eb9d87",
+   "渾沌の神殿を建設する"
+  ],
+  "rec_spm_build_production2": [
+   "4ebaaf44",
+   "機械の巣窟を建設する"
+  ],
+  "rec_spm_build_production3": [
+   "c3231a40",
+   "ディーモンの巣窟を建設する"
+  ],
+  "rec_spm_build_production3_plain": [
+   "181c500c",
+   "建設して戦闘団の精鋭を生産可能にする"
+  ],
+  "rec_spm_build_redeployment": [
+   "a54afed4",
+   "歪みの門を建設する"
+  ],
+  "rec_spm_build_researchcenter": [
+   "6f6ad358",
+   "生贄の円陣を建設する"
+  ],
+  "rec_spm_research_production1_s1": [
+   "70b5d118",
+   "研究が利用可能：渾沌の神殿"
+  ],
+  "rec_spm_research_production1_s2": [
+   "70b5d118",
+   "研究が利用可能：渾沌の神殿"
+  ],
+  "rec_spm_research_production2_s1": [
+   "f5b72bee",
+   "研究が利用可能：機械の巣窟"
+  ],
+  "rec_spm_research_production2_s2": [
+   "f5b72bee",
+   "研究が利用可能：機械の巣窟"
+  ],
+  "rec_spm_research_production3_s1": [
+   "9c013bfc",
+   "研究が利用可能：ディーモンの巣窟"
+  ],
+  "rec_spm_research_production3_s2": [
+   "9c013bfc",
+   "研究が利用可能：ディーモンの巣窟"
+  ],
+  "rec_spm_research_researchcenter": [
+   "df731498",
+   "研究が利用可能：生贄の円陣"
+  ],
+  "rec_spm_upgrade_production1": [
+   "d8b681c4",
+   "アップグレードが利用可能：渾沌の神殿"
+  ],
+  "rec_spm_upgrade_production2": [
+   "515e1932",
+   "アップグレードが利用可能：機械の巣窟"
+  ],
+  "rec_spm_upgrade_production3": [
+   "98ae25f9",
+   "アップグレードが利用可能：ディーモンの巣窟"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "c9962853",
+   "ディーモンの巣窟が生産したユニットの与ダメージが増加する"
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "d5bc8df7",
+   "ティーンチのヘラルドの近接攻撃の与ダメージが増加する"
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "94d932e0",
+   "スカラベ・オカルト・ターミネイターの生産時間と、予備戦力での生産時間が大幅に短縮される"
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "5d594d36",
+   "ディーモンの巣窟が生産したユニットの獲得経験値が増加する"
+  ],
+  "res_spm_production3_xp_buff_1_name": [
+   "2adf8e70",
+   "戦闘団の英雄たち"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "422e7687",
+   "渾沌の神殿が生産するユニットの生産時間が短縮される"
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "b41fc097",
+   "歪みの門の最大容量が増加する"
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "5dd5c0c7",
+   "予備戦力と歪みの門から出るユニットの配置時間が短縮される\n\n冒涜の砦の範囲外に建てる建造物の追加配置時間がなくなる"
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "ec9032c0",
+   "以下のユニットのアーマーが強化される\n• <indent=3%>カルティスト</indent>\n• <indent=3%>ルブリックマリーン</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "c28bb6c6",
+   "以下のユニットの無敵セーヴ率が上がる\n• <indent=3%>妖術ドレッドノート</indent>\n• <indent=3%>ケイオス・プレデターとケイオス・ヴィンディケイター</indent>\n• <indent=3%>ケイオス・ランドレイダー</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "e22b2a4b",
+   "以下のユニットの最大HPが強化される\n• <indent=3%>カルティスト</indent>\n• <indent=3%>結社のソーサラー</indent>\n• <indent=3%>ディシーヴァー</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "監視哨とビークルの最大HPが増加する"
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "2283e792",
+   "渾沌の神殿とディーモンの巣窟が生産する全ユニットが、ベテラン度1で登場する\n\n以下には適用されない\n• <indent=3%>妖術ドレッドノート</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "322f4a5c",
+   "機械の巣窟が生産する全ユニットが、ベテラン度1で登場する"
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "d706b734",
+   "以下のユニットの最大HPが強化される\n• <indent=3%>ディシーヴァー</indent>\n• <indent=3%>妖術ドレッドノート</indent>"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "733351fa",
+   "オーバーチャージ・ショット"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "733351fa",
+   "オーバーチャージ・ショット"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "473f2f46",
+   "ドゥームボルト"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "a8101391",
+   "フラグランチャー"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "125491cd",
+   "プラズマデストロイヤー・オーバーチャージ"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "d0fe4b41",
+   "結社の力の獲得量が増加する"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "b403cf9a",
+   "カルティスト通信装置"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "733351fa",
+   "オーバーチャージ・ショット"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "a8101391",
+   "フラグランチャー"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "f3bc9754",
+   "サウザンド・サンの全ユニットの与ダメージが増加し、被ダメージが減少する"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "0ca7ece3",
+   "結社の力の獲得量と、全ユニットのすべての与ダメージが増加する"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "c05d86a4",
+   "歪炎ピストル：オーバーチャージ"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "c05d86a4",
+   "歪炎ピストル：オーバーチャージ"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "cb6716d5",
+   "必殺の一射"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "a8101391",
+   "フラグランチャー"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "125491cd",
+   "プラズマデストロイヤー・オーバーチャージ"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "89d4189a",
+   "ヘルドレイクが指定位置を爆撃し、範囲内のすべてにダメージを与える"
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "b1ab8c19",
+   "指定位置にスカラベ・オカルト・ターミネイターを配置する"
+  ],
+  "tooltip_vet_spm_content": [
+   "c01e53b1",
+   "ユニットは戦闘で経験値を獲得する。経験値が一定の値に達するとベテラン度が上がる\n\nベテラン度が上がるごとに、ユニットの最大HPが増加する\n\nサウザンド・サンのユニットは、ベテラン度が上がるごとに与ダメージも増加する"
+  ],
+  "tooltip_vet_spm_title": [
+   "bad65cad",
+   "サウザンド・サンのベテラン度"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "bb0d2025",
+   "コペシュ・ルブリカエ"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "bb0d2025",
+   "コペシュ・ルブリカエ"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "4f142e2a",
+   "ポゼッスド"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "75a1a632",
+   "ロード・オヴ・チェンジ"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "a7aad77e",
+   "エグザルテッド・ソーサラー"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "b23d0274",
+   "妖術ドレッドノート"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "b23d0274",
+   "妖術ドレッドノート"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "5d7ea720",
+   "• <indent=3%>コンビボルター装備</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>耐久力が低い</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "edaedb61",
+   "ドレッドクロウ"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "c98e99f2",
+   "結社のソーサラー"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "c98e99f2",
+   "結社のソーサラー"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "632a0879",
+   "ハヴォック"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "819e1bad",
+   "ケイオス・プレデター"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "77eca417",
+   "ケイオス・ヴィンディケイター"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "49d7e7fc",
+   "カルティスト"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "d73a26bb",
+   "ルブリックマリーン"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "d73a26bb",
+   "ルブリックマリーン"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "158017a7",
+   "ディシーヴァー"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "158017a7",
+   "ディシーヴァー"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "f805c557",
+   "ティーンチのヘラルド"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "fa7280e5",
+   "ティーンチのソーサラー"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "3f5a8a84",
+   "ケイオス・ランドレイダー"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "3f5a8a84",
+   "ケイオス・ランドレイダー"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "c21e68ce",
+   "スカラベ・オカルト・ロード"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "c21e68ce",
+   "スカラベ・オカルト・ロード"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "c21e68ce",
+   "スカラベ・オカルト・ロード"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "48f18abc",
+   "スカラベ・オカルト・ターミネイター"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "17df02a8",
+   "• <indent=3%>メンバーのうち一体の武器が交換される</indent>\n• <indent=3%>ヘヴィアーマーに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>オーバーチャージ・ショット</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "17df02a8",
+   "• <indent=3%>メンバーのうち一体の武器が交換される</indent>\n• <indent=3%>ヘヴィアーマーに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>オーバーチャージ・ショット</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "473f2f46",
+   "ドゥームボルト"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "8acbf96d",
+   "アビリティ「<b>ドゥームボルト</b>」が「<b>ドゥームボルト：歪みの稲妻</b>」にアップグレードされる。効果範囲が拡大する"
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "フラグランチャー"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "82d95089",
+   "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>遮蔽物と駐屯地を無効化する</indent>\n\nアビリティを付与：\n• <indent=3%><b>フラグランチャー</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "78a0ea89",
+   "• <indent=3%>ヘヴィアーマーに有効</indent>\n• <indent=3%>ビークルに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>プラズマデストロイヤー・オーバーチャージ</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "d0fe4b41",
+   "結社の力の獲得量が増加する"
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "b403cf9a",
+   "カルティスト通信装置"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "17df02a8",
+   "• <indent=3%>メンバーのうち一体の武器が交換される</indent>\n• <indent=3%>ヘヴィアーマーに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>オーバーチャージ・ショット</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "フラグランチャー"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "監視哨 I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "監視哨 II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "監視哨 III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "0ca7ece3",
+   "結社の力の獲得量と、全ユニットのすべての与ダメージが増加する"
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "ae4620df",
+   "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>射程が長い</indent>\n\nアビリティを付与：\n• <indent=3%><b>必殺の一射</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "d941d583",
+   "• <indent=3%>ビークルに有効</indent>\n• <indent=3%>移動速度が上がる</indent>\n\nアビリティを付与：\n• <indent=3%><b>歪炎ピストル：オーバーチャージ</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "d3924d99",
+   "結社のソーサラー、ディシーヴァー、追加の研究が解除される"
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "f5b8f203",
+   "ケイオス・プレデター、ケイオス・ランドレイダー、追加の研究が解除される"
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "0f17f177",
+   "スカラベ・オカルト・ターミネイター、妖術ドレッドノート、追加の研究が解除される"
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "フラグランチャー"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "196c0adc",
+   "• <indent=3%>アーマーに有効</indent>\n• <indent=3%>範囲ダメージを与える</indent>\n\nアビリティを付与：\n• <indent=3%><b>プラズマデストロイヤー・オーバーチャージ</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "125491cd",
+   "プラズマデストロイヤー・オーバーチャージ"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "cd92bd63",
+   "コンビボルター/パワーソード"
+  ]
+ }
+}

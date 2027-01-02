@@ -1,0 +1,799 @@
+{
+ "_comment": "Translation into es-ES, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Thousand Sons": "Mil Hijos",
+  "Magnus the Red": "Magnus el Rojo",
+  "The Crimson King, Daemon Primarch of Tzeentch.": "El Rey Carmesí, Primarca Demonio de Tzeentch.",
+  "Scarab Occult Lord": "Señor del Escarabajo Oculto",
+  "Sorcerer in Terminator armour.": "Hechicero con armadura de Exterminador.",
+  "Exalted Sorcerer": "Hechicero Exaltado",
+  "Master of the cabal.": "Maestro de la cábala.",
+  "Lord of Change": "Señor de la Transformación",
+  "Greater daemon of Tzeentch.": "Gran Demonio de Tzeentch.",
+  "Tzeentch Sorcerer": "Hechicero de Tzeentch",
+  "Sees the thread before it is cut.": "Ve el hilo antes de que se corte.",
+  "Cabal Power": "Poder de la cábala",
+  "Gathered by study: it grows with time and with the places of research.": "Se reúne mediante el estudio: crece con el tiempo y con los lugares de investigación.",
+  "Chaos Rhino": "Rhino del Caos",
+  "Transport": "Transporte",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>Transporta dos escuadras</indent>\n• <indent=3%>Movilidad alta</indent>\n• <indent=3%>Armamento ligero</indent>",
+  "Combi-Bolter": "Combibólter",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Alta cadencia de disparo</indent>\n• <indent=3%>Ineficaz contra blindaje</indent>",
+  "Splitting Flesh": "Carne divisible",
+  "Lost members return one by one over time, at no cost.": "Los miembros perdidos regresan uno a uno de forma gradual y sin coste.",
+  "Brimstone Bomb": "Bomba de azufre",
+  "• <indent=3%>Throw a grenade at target enemy, dealing area damage</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>Lanza una granada al enemigo objetivo e inflige daño en área</indent>\n• <indent=3%>Anula cobertura</indent>",
+  "Daemon Infantry": "Infantería demoníaca",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Lost members return</indent>": "• <indent=3%>Eficaz a corta distancia</indent>\n• <indent=3%>Abrasa escuadras enteras</indent>\n• <indent=3%>Los miembros perdidos regresan</indent>",
+  "The Unblinking": "El Que No Parpadea",
+  "Avatar": "Avatar",
+  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>Golpea a grupos enteros</indent>\n• <indent=3%>Destroza edificios</indent>\n• <indent=3%>Lento, no puede retirarse</indent>",
+  "Ring of Obelisks": "Anillo de Obeliscos",
+  "Sacrifice": "Sacrificio",
+  "Right-click sends infantry in, for good. When full, The Unblinking comes after 30 s. If it falls before that, all is lost.": "El clic derecho envía infantería al interior para siempre. Una vez lleno, El Que No Parpadea llega a los 30 s. Si el anillo cae antes, todo se pierde.",
+  "Unblinking Gaze": "Mirada sin parpadeo",
+  "Enemies within 40 m are 30 % slower and deal 20 % less damage for 10 seconds.": "Los enemigos a menos de 40 m son un 30 % más lentos e infligen un 20 % menos de daño durante 10 segundos.",
+  "Warp Glare": "Fulgor de disformidad",
+  "Enemies close to him lose armour and take damage.": "Los enemigos cercanos a él pierden blindaje y reciben daño.",
+  "Frag Grenades": "Granadas de fragmentación",
+  "Mark for Death": "Marcado para morir",
+  "Redeployment Time": "Tiempo de redespliegue",
+  "Warpfire Bolts": "Proyectiles de fuego de disformidad",
+  "Deals more damage and pierces armour better for a duration.": "Inflige más daño y perfora mejor el blindaje durante un tiempo.",
+  "Hollow Armour": "Armadura vacía",
+  "Takes less damage for a duration.": "Recibe menos daño durante un tiempo.",
+  "Warp-Knit Flesh": "Carne tejida por la disformidad",
+  "Automatically restores HP for a duration when badly hurt.": "Restaura salud automáticamente durante un tiempo cuando está malherida.",
+  "Cabal Doombolt": "Rayo de la condena de la cábala",
+  "Launch a psychic attack at target enemy, dealing damage. Not possible while held in melee.": "Lanza un ataque psíquico al enemigo objetivo e inflige daño. No puede usarse en combate cuerpo a cuerpo.",
+  "Braced Fire": "Tiro afianzado",
+  "Fires faster and pierces armour better for a duration. Moves much slower meanwhile.": "Dispara más rápido y perfora mejor el blindaje durante un tiempo. Mientras tanto, se mueve mucho más despacio.",
+  "Warp Step": "Paso de disformidad",
+  "Vanish and appear at target location in range.": "Desaparece y reaparece en la ubicación objetivo dentro del alcance.",
+  "Veil of Fate": "Velo del destino",
+  "Thousand Sons nearby take less damage. Several of them count once.": "Los Mil Hijos cercanos reciben menos daño. Varios de ellos cuentan como uno.",
+  "Warp Discharge": "Descarga de disformidad",
+  "Release the power of the warp, dealing area damage around the walker and disabling enemy vehicles for a duration.": "Libera el poder de la disformidad, inflige daño en área alrededor del bípode e inutiliza los vehículos enemigos durante un tiempo.",
+  "False Visions": "Visiones falsas",
+  "Enemies in range move slower and deal less damage for a duration.": "Los enemigos dentro del alcance se mueven más despacio e infligen menos daño durante un tiempo.",
+  "Smoke Launchers": "Lanzahumos",
+  "Crimson Storm": "Tormenta carmesí",
+  "Call warp lightning down on target location, dealing heavy area damage.": "Invoca relámpagos de disformidad sobre la ubicación objetivo e inflige gran daño en área.",
+  "Crimson King's Design": "Designio del Rey Carmesí",
+  "Thousand Sons nearby deal more damage and take less damage.": "Los Mil Hijos cercanos infligen más daño y reciben menos.",
+  "Bolt of Change": "Rayo de transformación",
+  "Launch warp lightning at target location, dealing area damage.": "Lanza un relámpago de disformidad a la ubicación objetivo e inflige daño en área.",
+  "Bound Daemon": "Demonio vinculado",
+  "Praise the Changer": "Alabanza al Que Cambia las Cosas",
+  "Increases damage dealt by the Commander.": "Aumenta el daño que inflige el comandante.",
+  "• <indent=3%>A pack of daemons takes the squad's place</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Swoop</b></indent>": "• <indent=3%>Una manada de demonios ocupa el lugar de la escuadra</indent>\n• <indent=3%>Aumenta la salud máxima</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Vuelo rasante</b></indent>",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Plasma Cannon: Overcharge</b></indent>": "• <indent=3%>Competente contra blindaje pesado</indent>\n• <indent=3%>Competente contra vehículos</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Cañón de plasma: Sobrecarga</b></indent>",
+  "Swoop to target location, ignoring obstacles and dealing damage on arrival.": "Vuela en picado a la ubicación objetivo, ignora los obstáculos e inflige daño al llegar.",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Screamers</indent>": "• <indent=3%>Eficaz en combate cuerpo a cuerpo</indent>\n• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Puede cambiarse por Aulladores</indent>",
+  "Flying Daemons": "Demonios voladores",
+  "Daemon Cavalry": "Caballería demoníaca",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Movilidad muy alta</indent>\n• <indent=3%>Escuda a las unidades cercanas</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>Demoledor en cuerpo a cuerpo</indent>\n• <indent=3%>Competente contra cualquier objetivo</indent>\n• <indent=3%>Se cura al estar malherida</indent>",
+  "Anti-Infantry Daemon Engine": "Ingenio demoníaco antiinfantería",
+  "All-Purpose Daemon Engine": "Ingenio demoníaco polivalente",
+  "Psyker Infantry": "Infantería psíquica",
+  "• <indent=3%>Mightiest of sorcerers</indent>\n• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>El más poderoso de los hechiceros</indent>\n• <indent=3%>Demoledor contra cualquier objetivo</indent>\n• <indent=3%>Resistencia muy alta</indent>",
+  "• <indent=3%>High-mobility leader</indent>\n• <indent=3%>Powerful psyker</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>Líder de movilidad alta</indent>\n• <indent=3%>Psíquico poderoso</indent>\n• <indent=3%>Potencia unidades aliadas</indent>",
+  "Frag Launcher": "Lanzador de fragmentación",
+  "Terminator Muster": "Movilización de Exterminadores",
+  "Plasma Cannon: Overcharge": "Cañón de plasma: Sobrecarga",
+  "Victory Foreseen": "Victoria prevista",
+  "Overcharged Shot": "Disparo sobrecargado",
+  "Seer's Warband": "Partida de guerra del vidente",
+  "Plasma Destroyer Overcharge": "Sobrecarga del destructor de plasma",
+  "Havoc Launcher": "Lanzamisiles havoc",
+  "Coven: Warp Wards": "Aquelarre: Salvaguardas de disformidad",
+  "Warband: Shrouded": "Partida de guerra: Ocultación",
+  "Retinue: Hardened": "Séquito: Endurecimiento",
+  "Lord's Retinue": "Séquito del Señor",
+  "Killing Shot": "Disparo letal",
+  "Burning Sigil": "Sigilo ardiente",
+  "Reaper Autocannon": "Cañón automático segador",
+  "Aspiring Sorcerer: Khopesh and Plasma Pistol": "Aspirante a Hechicero: Khopesh y pistola de plasma",
+  "Herald: Warp Lance": "Heraldo: Lanza de disformidad",
+  "Cabal Leader: Witchfire": "Líder de la cábala: Fuego brujo",
+  "Killing Shot: Honed": "Disparo letal: Perfeccionado",
+  "Warpfire Pistol: Overcharge": "Pistola de fuego de disformidad: Sobrecarga",
+  "Force Staff": "Bastón de fuerza",
+  "Coven: Warp Fury": "Aquelarre: Furia de la disformidad",
+  "Death Foreseen": "Muerte prevista",
+  "Aura of Dread": "Aura de temor",
+  "Court of Change": "Corte de la transformación",
+  "Marksman Bolters": "Bólteres de tirador",
+  "Sorcerer's Bolt Pistol": "Pistola bólter del Hechicero",
+  "Sorcerer's Coven": "Aquelarre del Hechicero",
+  "Warp Withdrawal": "Retirada por la disformidad",
+  "Fleshchange": "Cambio de la carne",
+  "Doombolt: Warp Lightning": "Rayo de la condena: Relámpago de disformidad",
+  "Staff of Change": "Báculo de transformación",
+  "Warpfire Pistol": "Pistola de fuego de disformidad",
+  "Warp-Forged Plate": "Placas forjadas en la disformidad",
+  "Inferno Bolt Pistol": "Pistola bólter inferno",
+  "Fate Denied": "Destino negado",
+  "Whispered Secrets": "Secretos susurrados",
+  "Mark of Chaos": "Marca del Caos",
+  "Call to Slaughter": "Llamada a la matanza",
+  "Daemon Blade": "Hoja demoníaca",
+  "Warpflame": "Llama de disformidad",
+  "Crushing Doom": "Condena aplastante",
+  "Aspiring Sorcerer: Khopesh and Hand Flamer": "Aspirante a Hechicero: Khopesh y pistola lanzallamas",
+  "Herald: Witchfire": "Heraldo: Fuego brujo",
+  "Rapid-Fire Bolters": "Bólteres de fuego rápido",
+  "Plasma Cannon": "Cañón de plasma",
+  "Twin Lascannon": "Cañón láser doble",
+  "Doombolt": "Rayo de la condena",
+  "Winged Onslaught": "Asalto alado",
+  "Daemon Maul": "Maza demoníaca",
+  "Blade Mastery": "Maestría con la espada",
+  "Ensorcelled Plate": "Armadura hechizada",
+  "Warp-Charged Blade": "Hoja cargada de disformidad",
+  "Warp-Fed Wards": "Salvaguardas nutridas por la disformidad",
+  "Talons of Change": "Garras de transformación",
+  "Aspiring Sorcerer: Khopesh and Bolt Pistol": "Aspirante a Hechicero: Khopesh y pistola bólter",
+  "Missile Launcher": "Lanzamisiles",
+  "Warp-Hardened Armour": "Blindaje endurecido por la disformidad",
+  "Swoop": "Vuelo rasante",
+  "Flamers": "Lanzallamas",
+  "Plasma Destroyer": "Destructor de plasma",
+  "Hellfire Flamers": "Lanzallamas de fuego infernal",
+  "Thread Cut Short": "Hilo cortado",
+  "Reinforced Turrets I": "Torretas reforzadas I",
+  "Reinforced Turrets II": "Torretas reforzadas II",
+  "Listening Post Plating I": "Blindaje de puesto de escucha I",
+  "Listening Post Plating II": "Blindaje de puesto de escucha II",
+  "Listening Post Plating III": "Blindaje de puesto de escucha III",
+  "Blooded Engines": "Máquinas veteranas",
+  "Chains of Torment": "Cadenas de tormento",
+  "Cabal Sorcerers Reinforcements": "Refuerzos de Hechiceros de la Cábala",
+  "Scarabs from the Warp": "Escarabajos desde la disformidad",
+  "Grenade Launchers": "Lanzagranadas",
+  "Call the Screamers": "Llamar a los Aulladores",
+  "Hexfire Guns": "Armas de fuego maléfico",
+  "Fortify Listening Post": "Fortificar puesto de escucha",
+  "Fortify Listening Post II": "Fortificar puesto de escucha II",
+  "Doombolt: Daze": "Rayo de la condena: Conmoción",
+  "Hardened Structures": "Estructuras endurecidas",
+  "Unholy Vigour I": "Vigor impío I",
+  "Unholy Vigour II": "Vigor impío II",
+  "Unholy Vigour III": "Vigor impío III",
+  "Bladed Discs": "Discos con cuchillas",
+  "Curse of Chaos": "Maldición del Caos",
+  "Shroud of Shadow": "Mortaja de sombras",
+  "Daemonforged Weapons I": "Armas de forja demoníaca I",
+  "Daemonforged Weapons II": "Armas de forja demoníaca II",
+  "Daemonforged Weapons III": "Armas de forja demoníaca III",
+  "Long War Veterans": "Veteranos de la Larga Guerra",
+  "Temple Muster": "Movilización del Templo",
+  "Scavenged Armour": "Blindaje saqueado",
+  "Threads of Fate": "Hilos del destino",
+  "Warp Storm": "Tormenta de disformidad",
+  "Warp Rift": "Grieta de disformidad",
+  "Dark Omen": "Presagio oscuro",
+  "Heralds of Tzeentch Reinforcements": "Refuerzos de Heraldos de Tzeentch",
+  "Heavy Flamer": "Lanzallamas pesado",
+  "Expand Chaos Temple": "Ampliar Templo del Caos",
+  "Expand Machine Pit": "Ampliar Foso de Máquinas",
+  "Expand Daemon Pit": "Ampliar Foso de Demonios",
+  "Warp Gate Capacity": "Capacidad del Portal de Disformidad",
+  "Dreadclaw": "Dreadclaw",
+  "Heldrake Strike": "Ataque de Dragón Infernal",
+  "Warp Sight": "Visión de la disformidad",
+  "Warp Lances": "Lanzas de disformidad",
+  "Chaos Vindicator": "Vindicator del Caos",
+  "Warp Shield": "Escudo de disformidad",
+  "Twin Heavy Flamer": "Lanzallamas pesado doble",
+  "Dreadclaw Plating": "Blindaje de Dreadclaw",
+  "Shrouding Rites": "Ritos de ocultación",
+  "Blooded Warband": "Partida de guerra curtida",
+  "Dreadnought Hide": "Piel de Dreadnought",
+  "Chaos Predator": "Predator del Caos",
+  "Warptime": "Distorsión temporal",
+  "Demolisher Cannon": "Cañón demoledor",
+  "Dreadclaw Weapons": "Armas de Dreadclaw",
+  "Tank Armour I": "Blindaje de tanques I",
+  "Tank Armour II": "Blindaje de tanques II",
+  "Dark Favour": "Favor oscuro",
+  "Autocannon Turret": "Torreta de cañón automático",
+  "Relentless Advance": "Avance implacable",
+  "Daemonic Wards": "Salvaguardas demoníacas",
+  "Dreadnought Frame I": "Armazón de Dreadnought I",
+  "Dreadnought Frame II": "Armazón de Dreadnought II",
+  "Warded Flesh": "Carne protegida",
+  "Sorcerous Dreadnought": "Dreadnought Hechicero",
+  "Reserve Capacity": "Capacidad de reserva",
+  "Khopesh Rubricae": "Rubricae con khopesh",
+  "Screamers of Tzeentch": "Aulladores de Tzeentch",
+  "Sacrificial Circle": "Círculo de Sacrificios",
+  "Plasma Generator": "Generador de plasma",
+  "Crimson King's Command": "Orden del Rey Carmesí",
+  "Dark Chirurgery": "Cirugía oscura",
+  "Swift Conquest I": "Conquista veloz I",
+  "Swift Conquest II": "Conquista veloz II",
+  "Plasma Siphon I": "Sifón de plasma I",
+  "Plasma Siphon II": "Sifón de plasma II",
+  "Plasma Siphon III": "Sifón de plasma III",
+  "Swift Reserves": "Reservas veloces",
+  "Chaos Land Raider": "Land Raider del Caos",
+  "Listening Post": "Puesto de escucha",
+  "Rubric Marines": "Marines de Rúbrica",
+  "Warp Gate": "Portal de Disformidad",
+  "Possessed": "Poseído",
+  "Cabal Sorcerers": "Hechiceros de la Cábala",
+  "Scarab Occult Terminators": "Exterminadores del Escarabajo Oculto",
+  "Chaos Temple": "Templo del Caos",
+  "Machine Pit": "Foso de Máquinas",
+  "Daemon Pit": "Foso de Demonios",
+  "Heavy Bolter Turret": "Torreta de bólter pesado",
+  "Hellfire Tower": "Torre de fuego infernal",
+  "Burning Ambition": "Ambición ardiente",
+  "Cultists": "Cultistas",
+  "Pink Horrors": "Horrores Rosas",
+  "Heralds of Tzeentch": "Heraldos de Tzeentch",
+  "Deceiver": "Embaucador",
+  "Power Node": "Nodo de energía",
+  "Aspiring Champions": "Aspirantes a Campeón",
+  "Havocs": "Aniquiladores",
+  "Desecrated Stronghold": "Fortaleza Profanada",
+  "Alpha Legion": "Legión Alfa",
+  "Black Legion": "Legión Negra",
+  "Death Guard": "Guardia de la Muerte",
+  "Emperor's Children": "Hijos del Emperador",
+  "Iron Warriors": "Guerreros de Hierro",
+  "Night Lords": "Amos de la Noche",
+  "Word Bearers": "Portadores de la Palabra",
+  "World Eaters": "Devoradores de Mundos",
+  "Belfry": "Campanario",
+  "Cultist": "Cultista",
+  "Rubric": "Marine de Rúbrica",
+  "Rubric Blade": "Marine de Rúbrica con hoja",
+  "Terminator": "Exterminador",
+  "Horror": "Horror",
+  "Screamer": "Aullador",
+  "Cabalist": "Cabalista",
+  "Aspiring Sorcerer": "Aspirante a Hechicero",
+  "Havoc": "Aniquilador",
+  "Disc Herald": "Heraldo en Disco",
+  "Magnus": "Magnus",
+  "Lord": "Señor",
+  "Sorcerer": "Hechicero",
+  "Changer": "Transformador",
+  "Exalted": "Exaltado",
+  "Dreadnought": "Dreadnought",
+  "Predator": "Predator",
+  "Vindicator": "Vindicator",
+  "Rhino": "Rhino",
+  "Land Raider": "Land Raider",
+  "Headquarters": "Cuartel general",
+  "Temple": "Templo",
+  "Circle": "Círculo",
+  "Warpgate": "Portal de Disformidad",
+  "Listening Post 2": "Puesto de escucha 2",
+  "Listening Post 3": "Puesto de escucha 3",
+  "Generator": "Generador",
+  "Turret": "Torreta",
+  "Turret Missile": "Torreta de misiles",
+  "Tower": "Torre",
+  "Terminator Autocannon": "Exterminador con cañón automático",
+  "Terminator Flamer": "Exterminador con lanzallamas",
+  "Dreadnought Plasma": "Dreadnought con plasma",
+  "Lord Maul": "Señor con maza",
+  "Lord Autocannon": "Señor con cañón automático",
+  "Deceiver Autocannon": "Embaucador con cañón automático",
+  "Aspiring Sorcerer Plasma": "Aspirante a Hechicero con plasma"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "5d7ea720",
+   "• <indent=3%>Tiene montado un combibólter</indent>\n• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Resistencia baja</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "edaedb61",
+   "Dreadclaw"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "bcd91635",
+   "Fortaleza Profanada"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "Puesto de escucha I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "66ac0613",
+   "• <indent=3%>Proporciona requisa</indent>\n• <indent=3%>Evita la captura enemiga</indent>\n• <indent=3%>Tiene montado un bólter pesado</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "Puesto de escucha II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "cd20a7a0",
+   "• <indent=3%>Proporciona requisa</indent>\n• <indent=3%>Evita la captura enemiga</indent>\n• <indent=3%>Tiene montado un cañón automático segador</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "Puesto de escucha III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "Generador de plasma"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "c2a73766",
+   "Templo del Caos"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "c2a73766",
+   "Templo del Caos"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "a5d94bb8",
+   "Foso de Máquinas"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "a5d94bb8",
+   "Foso de Máquinas"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "46a22587",
+   "Foso de Demonios"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "46a22587",
+   "Foso de Demonios"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "3db7f269",
+   "Portal de Disformidad"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "4a801b45",
+   "Círculo de Sacrificios"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "8fb88875",
+   "Torre de fuego infernal"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "8fb88875",
+   "Torre de fuego infernal"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "71216204",
+   "Torreta de bólter pesado"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "71216204",
+   "Torreta de bólter pesado"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "6b121a8c",
+   "Se necesita mejora de estructura: Foso de Demonios"
+  ],
+  "rec_spm_build_production1": [
+   "34eb9d87",
+   "Construye un Templo del Caos"
+  ],
+  "rec_spm_build_production2": [
+   "4ebaaf44",
+   "Construye un Foso de Máquinas"
+  ],
+  "rec_spm_build_production3": [
+   "c3231a40",
+   "Construye un Foso de Demonios"
+  ],
+  "rec_spm_build_production3_plain": [
+   "181c500c",
+   "Constrúyelo para producir a la élite de la partida de guerra"
+  ],
+  "rec_spm_build_redeployment": [
+   "a54afed4",
+   "Construye un Portal de Disformidad"
+  ],
+  "rec_spm_build_researchcenter": [
+   "6f6ad358",
+   "Construye un Círculo de Sacrificios"
+  ],
+  "rec_spm_research_production1_s1": [
+   "70b5d118",
+   "Investigación disponible: Templo del Caos"
+  ],
+  "rec_spm_research_production1_s2": [
+   "70b5d118",
+   "Investigación disponible: Templo del Caos"
+  ],
+  "rec_spm_research_production2_s1": [
+   "f5b72bee",
+   "Investigación disponible: Foso de Máquinas"
+  ],
+  "rec_spm_research_production2_s2": [
+   "f5b72bee",
+   "Investigación disponible: Foso de Máquinas"
+  ],
+  "rec_spm_research_production3_s1": [
+   "9c013bfc",
+   "Investigación disponible: Foso de Demonios"
+  ],
+  "rec_spm_research_production3_s2": [
+   "9c013bfc",
+   "Investigación disponible: Foso de Demonios"
+  ],
+  "rec_spm_research_researchcenter": [
+   "df731498",
+   "Investigación disponible: Círculo de Sacrificios"
+  ],
+  "rec_spm_upgrade_production1": [
+   "d8b681c4",
+   "Mejora disponible: Templo del Caos"
+  ],
+  "rec_spm_upgrade_production2": [
+   "515e1932",
+   "Mejora disponible: Foso de Máquinas"
+  ],
+  "rec_spm_upgrade_production3": [
+   "98ae25f9",
+   "Mejora disponible: Foso de Demonios"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "c9962853",
+   "Aumenta el daño que infligen las unidades de los Fosos de Demonios."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "d5bc8df7",
+   "Aumenta el daño cuerpo a cuerpo que infligen los Heraldos de Tzeentch."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "94d932e0",
+   "Reduce considerablemente el tiempo de producción y el de producción en la reserva de los Exterminadores del Escarabajo Oculto."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "5d594d36",
+   "Aumenta la obtención de EXP de las unidades de los Fosos de Demonios."
+  ],
+  "res_spm_production3_xp_buff_1_name": [
+   "2adf8e70",
+   "Héroes de la partida de guerra"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "422e7687",
+   "Reduce el tiempo de producción de las unidades del Templo del Caos."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "b41fc097",
+   "Aumenta la capacidad máxima de los Portales de Disformidad."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "5dd5c0c7",
+   "Reduce el tiempo de despliegue de las unidades de la reserva y del Portal de Disformidad.\n\nElimina el tiempo de despliegue adicional de las estructuras fuera del alcance de una Fortaleza Profanada."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "ec9032c0",
+   "Aumenta el blindaje de estas unidades:\n• <indent=3%>Cultistas</indent>\n• <indent=3%>Marines de Rúbrica</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "c28bb6c6",
+   "Aumenta la salvación invulnerable de estas unidades:\n• <indent=3%>Dreadnought Hechicero</indent>\n• <indent=3%>Predator del Caos y Vindicator del Caos</indent>\n• <indent=3%>Land Raider del Caos</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "e22b2a4b",
+   "Aumenta la salud máxima de estas unidades:\n• <indent=3%>Cultistas</indent>\n• <indent=3%>Hechiceros de la Cábala</indent>\n• <indent=3%>Embaucador</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "Aumenta la salud máxima de los puestos de escucha y los vehículos."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "2283e792",
+   "Todas las unidades producidas en el Templo del Caos y los Fosos de Demonios empiezan con nivel de veteranía 1.\n\nNo se aplica a:\n• <indent=3%>Dreadnought Hechicero</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "322f4a5c",
+   "Todas las unidades producidas en los Fosos de Máquinas empiezan con nivel de veteranía 1."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "d706b734",
+   "Aumenta la salud máxima de estas unidades:\n• <indent=3%>Embaucador</indent>\n• <indent=3%>Dreadnought Hechicero</indent>"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "733351fa",
+   "Disparo sobrecargado"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "733351fa",
+   "Disparo sobrecargado"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "473f2f46",
+   "Rayo de la condena"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "a8101391",
+   "Lanzador de fragmentación"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "125491cd",
+   "Sobrecarga del destructor de plasma"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "d0fe4b41",
+   "Aumenta la obtención de poder de la cábala."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "b403cf9a",
+   "Comunicador de Cultistas"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "733351fa",
+   "Disparo sobrecargado"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "a8101391",
+   "Lanzador de fragmentación"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "f3bc9754",
+   "Aumenta el daño infligido y reduce el daño recibido de todas las unidades de los Mil Hijos."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "0ca7ece3",
+   "Aumenta la obtención de poder de la cábala y todo el daño que infligen todas las unidades."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "c05d86a4",
+   "Pistola de fuego de disformidad: Sobrecarga"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "c05d86a4",
+   "Pistola de fuego de disformidad: Sobrecarga"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "cb6716d5",
+   "Disparo letal"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "a8101391",
+   "Lanzador de fragmentación"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "125491cd",
+   "Sobrecarga del destructor de plasma"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "89d4189a",
+   "Un Dragón Infernal bombardea la ubicación objetivo e inflige daño a todo a su alcance."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "b1ab8c19",
+   "Despliega Exterminadores del Escarabajo Oculto en la ubicación objetivo."
+  ],
+  "tooltip_vet_spm_content": [
+   "c01e53b1",
+   "Las unidades obtienen EXP al combatir. La veteranía se consigue al alcanzar ciertos umbrales de EXP.\n\nCada nivel de veteranía aumenta la salud máxima de la unidad.\n\nLas unidades de los Mil Hijos también infligen más daño con cada nivel de veteranía."
+  ],
+  "tooltip_vet_spm_title": [
+   "bad65cad",
+   "Veteranía de los Mil Hijos"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "bb0d2025",
+   "Rubricae con khopesh"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "bb0d2025",
+   "Rubricae con khopesh"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "4f142e2a",
+   "Poseído"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "75a1a632",
+   "Señor de la Transformación"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "a7aad77e",
+   "Hechicero Exaltado"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "b23d0274",
+   "Dreadnought Hechicero"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "b23d0274",
+   "Dreadnought Hechicero"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "5d7ea720",
+   "• <indent=3%>Tiene montado un combibólter</indent>\n• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Resistencia baja</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "edaedb61",
+   "Dreadclaw"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "c98e99f2",
+   "Hechiceros de la Cábala"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "c98e99f2",
+   "Hechiceros de la Cábala"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "632a0879",
+   "Aniquiladores"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "819e1bad",
+   "Predator del Caos"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "77eca417",
+   "Vindicator del Caos"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "49d7e7fc",
+   "Cultistas"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "d73a26bb",
+   "Marines de Rúbrica"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "d73a26bb",
+   "Marines de Rúbrica"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "158017a7",
+   "Embaucador"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "158017a7",
+   "Embaucador"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "f805c557",
+   "Heraldos de Tzeentch"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "fa7280e5",
+   "Hechicero de Tzeentch"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "3f5a8a84",
+   "Land Raider del Caos"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "3f5a8a84",
+   "Land Raider del Caos"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "c21e68ce",
+   "Señor del Escarabajo Oculto"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "c21e68ce",
+   "Señor del Escarabajo Oculto"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "c21e68ce",
+   "Señor del Escarabajo Oculto"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "48f18abc",
+   "Exterminadores del Escarabajo Oculto"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "17df02a8",
+   "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Competente contra blindaje pesado</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Disparo sobrecargado</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "17df02a8",
+   "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Competente contra blindaje pesado</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Disparo sobrecargado</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "473f2f46",
+   "Rayo de la condena"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "8acbf96d",
+   "Mejora la habilidad <b>Rayo de la condena</b> a <b>Rayo de la condena: Relámpago de disformidad</b>. Aumenta el área de efecto."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "Lanzador de fragmentación"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "82d95089",
+   "• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Anula cobertura y guarniciones</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Lanzador de fragmentación</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "78a0ea89",
+   "• <indent=3%>Competente contra blindaje pesado</indent>\n• <indent=3%>Competente contra vehículos</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Sobrecarga del destructor de plasma</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "d0fe4b41",
+   "Aumenta la obtención de poder de la cábala."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "b403cf9a",
+   "Comunicador de Cultistas"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "17df02a8",
+   "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Competente contra blindaje pesado</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Disparo sobrecargado</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "Lanzador de fragmentación"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "Puesto de escucha I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "Puesto de escucha II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "Puesto de escucha III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "0ca7ece3",
+   "Aumenta la obtención de poder de la cábala y todo el daño que infligen todas las unidades."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "ae4620df",
+   "• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Largo alcance</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Disparo letal</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "d941d583",
+   "• <indent=3%>Competente contra vehículos</indent>\n• <indent=3%>Aumenta la velocidad de movimiento</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Pistola de fuego de disformidad: Sobrecarga</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "Generador de plasma"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "Generador de plasma"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "Generador de plasma"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "d3924d99",
+   "Desbloquea Hechiceros de la Cábala, Embaucadores e investigación adicional."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "f5b8f203",
+   "Desbloquea Predators del Caos, Land Raiders del Caos e investigación adicional."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "0f17f177",
+   "Desbloquea Exterminadores del Escarabajo Oculto, Dreadnoughts Hechiceros e investigación adicional."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "Lanzador de fragmentación"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "196c0adc",
+   "• <indent=3%>Competente contra blindaje</indent>\n• <indent=3%>Inflige daño en área</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Sobrecarga del destructor de plasma</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "125491cd",
+   "Sobrecarga del destructor de plasma"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "cd92bd63",
+   "Combibólter/Espada de energía"
+  ]
+ }
+}

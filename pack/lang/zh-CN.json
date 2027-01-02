@@ -1,0 +1,799 @@
+{
+ "_comment": "Translation into zh-CN, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Thousand Sons": "千子",
+  "Magnus the Red": "赤红者马格努斯",
+  "The Crimson King, Daemon Primarch of Tzeentch.": "猩红君王，奸奇的恶魔原体。",
+  "Scarab Occult Lord": "圣甲虫秘教领主",
+  "Sorcerer in Terminator armour.": "身披终结者护甲的术士。",
+  "Exalted Sorcerer": "尊崇术士",
+  "Master of the cabal.": "秘会之主。",
+  "Lord of Change": "万变魔君",
+  "Greater daemon of Tzeentch.": "奸奇的大魔。",
+  "Tzeentch Sorcerer": "奸奇术士",
+  "Sees the thread before it is cut.": "在命运之线剪断前便已洞悉。",
+  "Cabal Power": "秘会之力",
+  "Gathered by study: it grows with time and with the places of research.": "因钻研而汇聚：随时间流逝与研究场所增多而增长。",
+  "Chaos Rhino": "混沌犀牛运输车",
+  "Transport": "运输单位",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>可搭载两个小队</indent>\n• <indent=3%>机动性高</indent>\n• <indent=3%>武装较轻</indent>",
+  "Combi-Bolter": "双联爆矢枪",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>射速高</indent>\n• <indent=3%>对装甲单位效果不佳</indent>",
+  "Splitting Flesh": "分裂之躯",
+  "Lost members return one by one over time, at no cost.": "失去的成员会随时间逐一返回，无需费用。",
+  "Brimstone Bomb": "硫磺炸弹",
+  "• <indent=3%>Throw a grenade at target enemy, dealing area damage</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>朝目标敌人投掷手雷，造成范围伤害</indent>\n• <indent=3%>无视掩体</indent>",
+  "Daemon Infantry": "恶魔步兵",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Lost members return</indent>": "• <indent=3%>短射程效果佳</indent>\n• <indent=3%>可焚烧整支小队</indent>\n• <indent=3%>失去的成员会返回</indent>",
+  "The Unblinking": "不瞑者",
+  "Avatar": "化身",
+  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>可打击成群敌人</indent>\n• <indent=3%>可摧毁建筑</indent>\n• <indent=3%>速度慢，无法撤退</indent>",
+  "Ring of Obelisks": "方尖碑之环",
+  "Sacrifice": "献祭",
+  "Right-click sends infantry in, for good. When full, The Unblinking comes after 30 s. If it falls before that, all is lost.": "右键点击可派步兵进入，有去无回。填满后 30 秒，不瞑者便会降临。若方尖碑之环在此之前倒塌，一切尽失。",
+  "Unblinking Gaze": "不瞑凝视",
+  "Enemies within 40 m are 30 % slower and deal 20 % less damage for 10 seconds.": "40 米内的敌人速度降低 30%，造成的伤害降低 20%，持续 10 秒。",
+  "Warp Glare": "亚空间瞪视",
+  "Enemies close to him lose armour and take damage.": "靠近他的敌人会损失护甲并受到伤害。",
+  "Frag Grenades": "爆裂手雷",
+  "Mark for Death": "死亡标记",
+  "Redeployment Time": "重新部署时间",
+  "Warpfire Bolts": "亚空间火矢",
+  "Deals more damage and pierces armour better for a duration.": "一段时间内提升造成的伤害与穿甲。",
+  "Hollow Armour": "空洞护甲",
+  "Takes less damage for a duration.": "一段时间内降低受到的伤害。",
+  "Warp-Knit Flesh": "亚空间织肉",
+  "Automatically restores HP for a duration when badly hurt.": "重伤时自动持续恢复生命值。",
+  "Cabal Doombolt": "秘会末日箭",
+  "Launch a psychic attack at target enemy, dealing damage. Not possible while held in melee.": "对目标敌人发动灵能攻击，造成伤害。陷入近战时无法使用。",
+  "Braced Fire": "稳固射击",
+  "Fires faster and pierces armour better for a duration. Moves much slower meanwhile.": "一段时间内提升射速与穿甲，但移动速度大幅降低。",
+  "Warp Step": "亚空间步",
+  "Vanish and appear at target location in range.": "消失并出现在范围内的目标位置。",
+  "Veil of Fate": "命运帷幕",
+  "Thousand Sons nearby take less damage. Several of them count once.": "降低附近千子受到的伤害。多个同类单位时效果不叠加。",
+  "Warp Discharge": "亚空间释能",
+  "Release the power of the warp, dealing area damage around the walker and disabling enemy vehicles for a duration.": "释放亚空间之力，对行者周围造成范围伤害，并使敌方载具瘫痪一段时间。",
+  "False Visions": "虚妄幻象",
+  "Enemies in range move slower and deal less damage for a duration.": "一段时间内降低范围内敌人的移动速度与造成的伤害。",
+  "Smoke Launchers": "烟雾发射器",
+  "Crimson Storm": "猩红风暴",
+  "Call warp lightning down on target location, dealing heavy area damage.": "召唤亚空间闪电降临目标位置，造成大量范围伤害。",
+  "Crimson King's Design": "猩红君王的谋划",
+  "Thousand Sons nearby deal more damage and take less damage.": "附近的千子造成的伤害提升，受到的伤害降低。",
+  "Bolt of Change": "万变魔箭",
+  "Launch warp lightning at target location, dealing area damage.": "朝目标位置发射亚空间闪电，造成范围伤害。",
+  "Bound Daemon": "束缚恶魔",
+  "Praise the Changer": "赞美万变之主",
+  "Increases damage dealt by the Commander.": "提升指挥官造成的伤害。",
+  "• <indent=3%>A pack of daemons takes the squad's place</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Swoop</b></indent>": "• <indent=3%>一群恶魔取代该小队</indent>\n• <indent=3%>提升最大生命值</indent>\n\n获得能力：\n• <indent=3%><b>飞掠</b></indent>",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Plasma Cannon: Overcharge</b></indent>": "• <indent=3%>对重装甲单位效果佳</indent>\n• <indent=3%>对载具效果佳</indent>\n\n获得能力：\n• <indent=3%><b>等离子炮：过充</b></indent>",
+  "Swoop to target location, ignoring obstacles and dealing damage on arrival.": "飞掠至目标位置，无视障碍物，抵达时造成伤害。",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Screamers</indent>": "• <indent=3%>近战效果佳</indent>\n• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>可替换为尖啸者</indent>",
+  "Flying Daemons": "飞行恶魔",
+  "Daemon Cavalry": "恶魔骑兵",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>机动性极高</indent>\n• <indent=3%>可为附近的单位提供护盾</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>近战效果极佳</indent>\n• <indent=3%>对所有目标效果佳</indent>\n• <indent=3%>重伤时自我治疗</indent>",
+  "Anti-Infantry Daemon Engine": "对步兵恶魔引擎",
+  "All-Purpose Daemon Engine": "多功能恶魔引擎",
+  "Psyker Infantry": "灵能者步兵",
+  "• <indent=3%>Mightiest of sorcerers</indent>\n• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>最强大的术士</indent>\n• <indent=3%>对所有目标效果极佳</indent>\n• <indent=3%>耐力极高</indent>",
+  "• <indent=3%>High-mobility leader</indent>\n• <indent=3%>Powerful psyker</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>高机动性领袖</indent>\n• <indent=3%>强大灵能者</indent>\n• <indent=3%>增强友方单位</indent>",
+  "Frag Launcher": "爆裂榴弹发射器",
+  "Terminator Muster": "终结者集结",
+  "Plasma Cannon: Overcharge": "等离子炮：过充",
+  "Victory Foreseen": "预见胜利",
+  "Overcharged Shot": "过充射击",
+  "Seer's Warband": "灵视者战帮",
+  "Plasma Destroyer Overcharge": "等离子毁灭炮过充",
+  "Havoc Launcher": "浩劫发射器",
+  "Coven: Warp Wards": "巫会：亚空间结界",
+  "Warband: Shrouded": "战帮：遮蔽",
+  "Retinue: Hardened": "扈从：坚韧",
+  "Lord's Retinue": "领主扈从",
+  "Killing Shot": "致命射击",
+  "Burning Sigil": "燃烧印记",
+  "Reaper Autocannon": "收割者自动炮",
+  "Aspiring Sorcerer: Khopesh and Plasma Pistol": "进取术士：镰形剑与等离子手枪",
+  "Herald: Warp Lance": "先驱：亚空间长矛",
+  "Cabal Leader: Witchfire": "秘会领袖：巫火",
+  "Killing Shot: Honed": "致命射击：精研",
+  "Warpfire Pistol: Overcharge": "亚空间火焰手枪：过充",
+  "Force Staff": "力场杖",
+  "Coven: Warp Fury": "巫会：亚空间狂怒",
+  "Death Foreseen": "预见死亡",
+  "Aura of Dread": "恐怖气场",
+  "Court of Change": "万变宫廷",
+  "Marksman Bolters": "神射爆矢枪",
+  "Sorcerer's Bolt Pistol": "术士爆矢手枪",
+  "Sorcerer's Coven": "术士巫会",
+  "Warp Withdrawal": "亚空间撤离",
+  "Fleshchange": "血肉异变",
+  "Doombolt: Warp Lightning": "末日箭：亚空间闪电",
+  "Staff of Change": "万变之杖",
+  "Warpfire Pistol": "亚空间火焰手枪",
+  "Warp-Forged Plate": "亚空间锻甲",
+  "Inferno Bolt Pistol": "炼狱爆矢手枪",
+  "Fate Denied": "拒斥命运",
+  "Whispered Secrets": "低语秘闻",
+  "Mark of Chaos": "混沌印记",
+  "Call to Slaughter": "屠杀召唤",
+  "Daemon Blade": "恶魔剑",
+  "Warpflame": "亚空间烈焰",
+  "Crushing Doom": "粉碎末日",
+  "Aspiring Sorcerer: Khopesh and Hand Flamer": "进取术士：镰形剑与火焰手枪",
+  "Herald: Witchfire": "先驱：巫火",
+  "Rapid-Fire Bolters": "速射爆矢枪",
+  "Plasma Cannon": "等离子炮",
+  "Twin Lascannon": "双联激光炮",
+  "Doombolt": "末日箭",
+  "Winged Onslaught": "飞翼猛攻",
+  "Daemon Maul": "恶魔槌",
+  "Blade Mastery": "剑术精通",
+  "Ensorcelled Plate": "附魔战甲",
+  "Warp-Charged Blade": "亚空间充能之刃",
+  "Warp-Fed Wards": "亚空间滋养结界",
+  "Talons of Change": "万变之爪",
+  "Aspiring Sorcerer: Khopesh and Bolt Pistol": "进取术士：镰形剑与爆矢手枪",
+  "Missile Launcher": "导弹发射器",
+  "Warp-Hardened Armour": "亚空间硬化护甲",
+  "Swoop": "飞掠",
+  "Flamers": "火焰喷射器",
+  "Plasma Destroyer": "等离子毁灭炮",
+  "Hellfire Flamers": "地狱火喷射器",
+  "Thread Cut Short": "剪断命线",
+  "Reinforced Turrets I": "强化炮台 I",
+  "Reinforced Turrets II": "强化炮台 II",
+  "Listening Post Plating I": "监听哨装甲 I",
+  "Listening Post Plating II": "监听哨装甲 II",
+  "Listening Post Plating III": "监听哨装甲 III",
+  "Blooded Engines": "浴血引擎",
+  "Chains of Torment": "折磨锁链",
+  "Cabal Sorcerers Reinforcements": "秘会术士援军",
+  "Scarabs from the Warp": "亚空间圣甲虫",
+  "Grenade Launchers": "榴弹发射器",
+  "Call the Screamers": "召唤尖啸者",
+  "Hexfire Guns": "咒火枪",
+  "Fortify Listening Post": "加固监听哨",
+  "Fortify Listening Post II": "加固监听哨 II",
+  "Doombolt: Daze": "末日箭：眩晕",
+  "Hardened Structures": "加固建筑",
+  "Unholy Vigour I": "邪异活力 I",
+  "Unholy Vigour II": "邪异活力 II",
+  "Unholy Vigour III": "邪异活力 III",
+  "Bladed Discs": "刃缘飞盘",
+  "Curse of Chaos": "混沌诅咒",
+  "Shroud of Shadow": "暗影帷幕",
+  "Daemonforged Weapons I": "魔铸武器 I",
+  "Daemonforged Weapons II": "魔铸武器 II",
+  "Daemonforged Weapons III": "魔铸武器 III",
+  "Long War Veterans": "长战老兵",
+  "Temple Muster": "神殿集结",
+  "Scavenged Armour": "拾荒护甲",
+  "Threads of Fate": "命运之线",
+  "Warp Storm": "亚空间风暴",
+  "Warp Rift": "亚空间裂隙",
+  "Dark Omen": "黑暗预兆",
+  "Heralds of Tzeentch Reinforcements": "奸奇先驱援军",
+  "Heavy Flamer": "重型火焰喷射器",
+  "Expand Chaos Temple": "扩建混沌神殿",
+  "Expand Machine Pit": "扩建机械坑",
+  "Expand Daemon Pit": "扩建恶魔坑",
+  "Warp Gate Capacity": "亚空间门容量",
+  "Dreadclaw": "恐惧之爪空降舱",
+  "Heldrake Strike": "地狱飞龙空袭",
+  "Warp Sight": "亚空间视界",
+  "Warp Lances": "亚空间长矛",
+  "Chaos Vindicator": "混沌辩护者坦克",
+  "Warp Shield": "亚空间护盾",
+  "Twin Heavy Flamer": "双联重型火焰喷射器",
+  "Dreadclaw Plating": "恐惧之爪空降舱装甲",
+  "Shrouding Rites": "遮蔽仪式",
+  "Blooded Warband": "浴血战帮",
+  "Dreadnought Hide": "无畏机甲外皮",
+  "Chaos Predator": "混沌掠食者坦克",
+  "Warptime": "亚空间时流",
+  "Demolisher Cannon": "破坏者加农炮",
+  "Dreadclaw Weapons": "恐惧之爪空降舱武器",
+  "Tank Armour I": "坦克装甲 I",
+  "Tank Armour II": "坦克装甲 II",
+  "Dark Favour": "黑暗恩惠",
+  "Autocannon Turret": "自动炮炮台",
+  "Relentless Advance": "无情推进",
+  "Daemonic Wards": "恶魔结界",
+  "Dreadnought Frame I": "无畏机甲骨架 I",
+  "Dreadnought Frame II": "无畏机甲骨架 II",
+  "Warded Flesh": "符印血肉",
+  "Sorcerous Dreadnought": "巫术无畏机甲",
+  "Reserve Capacity": "预备军容量",
+  "Khopesh Rubricae": "镰形剑红字战士",
+  "Screamers of Tzeentch": "奸奇尖啸者",
+  "Sacrificial Circle": "献祭法阵",
+  "Plasma Generator": "等离子发电机",
+  "Crimson King's Command": "猩红君王号令",
+  "Dark Chirurgery": "黑暗外科术",
+  "Swift Conquest I": "迅捷征服 I",
+  "Swift Conquest II": "迅捷征服 II",
+  "Plasma Siphon I": "等离子虹吸 I",
+  "Plasma Siphon II": "等离子虹吸 II",
+  "Plasma Siphon III": "等离子虹吸 III",
+  "Swift Reserves": "迅捷预备军",
+  "Chaos Land Raider": "混沌兰德掠袭者",
+  "Listening Post": "监听哨",
+  "Rubric Marines": "红字战士",
+  "Warp Gate": "亚空间门",
+  "Possessed": "附魔战士",
+  "Cabal Sorcerers": "秘会术士",
+  "Scarab Occult Terminators": "圣甲虫秘教终结者",
+  "Chaos Temple": "混沌神殿",
+  "Machine Pit": "机械坑",
+  "Daemon Pit": "恶魔坑",
+  "Heavy Bolter Turret": "重型爆矢枪炮台",
+  "Hellfire Tower": "地狱火塔",
+  "Burning Ambition": "燃烧野心",
+  "Cultists": "邪教徒",
+  "Pink Horrors": "粉红惧妖",
+  "Heralds of Tzeentch": "奸奇先驱",
+  "Deceiver": "欺诈者",
+  "Power Node": "电力节点",
+  "Aspiring Champions": "进取冠军",
+  "Havocs": "浩劫战士",
+  "Desecrated Stronghold": "亵渎堡垒",
+  "Alpha Legion": "阿尔法军团",
+  "Black Legion": "黑色军团",
+  "Death Guard": "死亡守卫",
+  "Emperor's Children": "帝皇之子",
+  "Iron Warriors": "钢铁勇士",
+  "Night Lords": "午夜领主",
+  "Word Bearers": "怀言者",
+  "World Eaters": "吞世者",
+  "Belfry": "钟楼",
+  "Cultist": "邪教徒",
+  "Rubric": "红字战士",
+  "Rubric Blade": "红字战士(镰形剑)",
+  "Terminator": "终结者",
+  "Horror": "惧妖",
+  "Screamer": "尖啸者",
+  "Cabalist": "秘会术士",
+  "Aspiring Sorcerer": "进取术士",
+  "Havoc": "浩劫战士",
+  "Disc Herald": "飞盘先驱",
+  "Magnus": "马格努斯",
+  "Lord": "领主",
+  "Sorcerer": "术士",
+  "Changer": "万变魔君",
+  "Exalted": "尊崇术士",
+  "Dreadnought": "无畏机甲",
+  "Predator": "掠食者坦克",
+  "Vindicator": "辩护者坦克",
+  "Rhino": "犀牛运输车",
+  "Land Raider": "兰德掠袭者",
+  "Headquarters": "总部",
+  "Temple": "神殿",
+  "Circle": "法阵",
+  "Warpgate": "亚空间门",
+  "Listening Post 2": "监听哨 2",
+  "Listening Post 3": "监听哨 3",
+  "Generator": "发电机",
+  "Turret": "炮台",
+  "Turret Missile": "导弹炮台",
+  "Tower": "塔",
+  "Terminator Autocannon": "终结者(自动炮)",
+  "Terminator Flamer": "终结者(火焰喷射器)",
+  "Dreadnought Plasma": "无畏机甲(等离子)",
+  "Lord Maul": "领主(槌)",
+  "Lord Autocannon": "领主(自动炮)",
+  "Deceiver Autocannon": "欺诈者(自动炮)",
+  "Aspiring Sorcerer Plasma": "进取术士(等离子)"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "5d7ea720",
+   "• <indent=3%>装备双联爆矢枪</indent>\n• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>耐力低</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "edaedb61",
+   "恐惧之爪空降舱"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "bcd91635",
+   "亵渎堡垒"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "监听哨 I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "66ac0613",
+   "• <indent=3%>提供军备</indent>\n• <indent=3%>防止敌人占领</indent>\n• <indent=3%>装备重型爆矢枪</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "监听哨 II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "cd20a7a0",
+   "• <indent=3%>提供军备</indent>\n• <indent=3%>防止敌人占领</indent>\n• <indent=3%>装备收割者自动炮</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "监听哨 III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "c2a73766",
+   "混沌神殿"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "c2a73766",
+   "混沌神殿"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "a5d94bb8",
+   "机械坑"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "a5d94bb8",
+   "机械坑"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "46a22587",
+   "恶魔坑"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "46a22587",
+   "恶魔坑"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "3db7f269",
+   "亚空间门"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "4a801b45",
+   "献祭法阵"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "8fb88875",
+   "地狱火塔"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "8fb88875",
+   "地狱火塔"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "71216204",
+   "重型爆矢枪炮台"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "71216204",
+   "重型爆矢枪炮台"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "6b121a8c",
+   "需要已升级的建筑：恶魔坑"
+  ],
+  "rec_spm_build_production1": [
+   "34eb9d87",
+   "建造混沌神殿"
+  ],
+  "rec_spm_build_production2": [
+   "4ebaaf44",
+   "建造机械坑"
+  ],
+  "rec_spm_build_production3": [
+   "c3231a40",
+   "建造恶魔坑"
+  ],
+  "rec_spm_build_production3_plain": [
+   "181c500c",
+   "建造以生产战帮精英"
+  ],
+  "rec_spm_build_redeployment": [
+   "a54afed4",
+   "建造亚空间门"
+  ],
+  "rec_spm_build_researchcenter": [
+   "6f6ad358",
+   "建造献祭法阵"
+  ],
+  "rec_spm_research_production1_s1": [
+   "70b5d118",
+   "可进行研究：混沌神殿"
+  ],
+  "rec_spm_research_production1_s2": [
+   "70b5d118",
+   "可进行研究：混沌神殿"
+  ],
+  "rec_spm_research_production2_s1": [
+   "f5b72bee",
+   "可进行研究：机械坑"
+  ],
+  "rec_spm_research_production2_s2": [
+   "f5b72bee",
+   "可进行研究：机械坑"
+  ],
+  "rec_spm_research_production3_s1": [
+   "9c013bfc",
+   "可进行研究：恶魔坑"
+  ],
+  "rec_spm_research_production3_s2": [
+   "9c013bfc",
+   "可进行研究：恶魔坑"
+  ],
+  "rec_spm_research_researchcenter": [
+   "df731498",
+   "可进行研究：献祭法阵"
+  ],
+  "rec_spm_upgrade_production1": [
+   "d8b681c4",
+   "可升级：混沌神殿"
+  ],
+  "rec_spm_upgrade_production2": [
+   "515e1932",
+   "可升级：机械坑"
+  ],
+  "rec_spm_upgrade_production3": [
+   "98ae25f9",
+   "可升级：恶魔坑"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "c9962853",
+   "提升恶魔坑单位造成的伤害。"
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "d5bc8df7",
+   "提升奸奇先驱造成的近战伤害。"
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "94d932e0",
+   "大幅缩短圣甲虫秘教终结者的生产时间与预备军生产时间。"
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "5d594d36",
+   "提升恶魔坑单位的经验值获得量。"
+  ],
+  "res_spm_production3_xp_buff_1_name": [
+   "2adf8e70",
+   "战帮英雄"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "422e7687",
+   "缩短混沌神殿单位的生产时间。"
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "b41fc097",
+   "提升亚空间门的最大储备量。"
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "5dd5c0c7",
+   "缩短预备军与亚空间门单位的部署时间。\n\n移除亵渎堡垒范围外建筑的额外部署时间。"
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "ec9032c0",
+   "提升下列单位的护甲：\n• <indent=3%>邪教徒</indent>\n• <indent=3%>红字战士</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "c28bb6c6",
+   "提升下列单位的无敌豁免效果：\n• <indent=3%>巫术无畏机甲</indent>\n• <indent=3%>混沌掠食者坦克与混沌辩护者坦克</indent>\n• <indent=3%>混沌兰德掠袭者</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "e22b2a4b",
+   "提升下列单位的最大生命值：\n• <indent=3%>邪教徒</indent>\n• <indent=3%>秘会术士</indent>\n• <indent=3%>欺诈者</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "增加监听哨与载具的最大生命值。"
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "2283e792",
+   "混沌神殿与恶魔坑生产的所有单位初始老兵等级为 1。\n\n不适用于：\n• <indent=3%>巫术无畏机甲</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "322f4a5c",
+   "机械坑生产的所有单位初始老兵等级为 1。"
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "d706b734",
+   "提升下列单位的最大生命值：\n• <indent=3%>欺诈者</indent>\n• <indent=3%>巫术无畏机甲</indent>"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "733351fa",
+   "过充射击"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "733351fa",
+   "过充射击"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "473f2f46",
+   "末日箭"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "a8101391",
+   "爆裂榴弹发射器"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "125491cd",
+   "等离子毁灭炮过充"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "d0fe4b41",
+   "提升秘会之力获得量。"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "b403cf9a",
+   "邪教徒通讯网络"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "733351fa",
+   "过充射击"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "a8101391",
+   "爆裂榴弹发射器"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "f3bc9754",
+   "提升所有千子单位造成的伤害，并降低其受到的伤害。"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "0ca7ece3",
+   "提升秘会之力获得量和所有单位造成的所有伤害。"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "c05d86a4",
+   "亚空间火焰手枪：过充"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "c05d86a4",
+   "亚空间火焰手枪：过充"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "cb6716d5",
+   "致命射击"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "a8101391",
+   "爆裂榴弹发射器"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "125491cd",
+   "等离子毁灭炮过充"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "89d4189a",
+   "一架地狱飞龙轰炸目标位置，对范围内的一切事物造成伤害。"
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "b1ab8c19",
+   "将圣甲虫秘教终结者部署至目标位置。"
+  ],
+  "tooltip_vet_spm_content": [
+   "c01e53b1",
+   "单位可从战斗中获得经验值。达到特定经验值门槛即可提升老兵等级。\n\n每个老兵等级都会提升单位的最大生命值。\n\n每个老兵等级还会提升千子单位造成的伤害。"
+  ],
+  "tooltip_vet_spm_title": [
+   "bad65cad",
+   "千子老兵等级"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "bb0d2025",
+   "镰形剑红字战士"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "bb0d2025",
+   "镰形剑红字战士"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "4f142e2a",
+   "附魔战士"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "75a1a632",
+   "万变魔君"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "a7aad77e",
+   "尊崇术士"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "b23d0274",
+   "巫术无畏机甲"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "b23d0274",
+   "巫术无畏机甲"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "5d7ea720",
+   "• <indent=3%>装备双联爆矢枪</indent>\n• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>耐力低</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "edaedb61",
+   "恐惧之爪空降舱"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "c98e99f2",
+   "秘会术士"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "c98e99f2",
+   "秘会术士"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "632a0879",
+   "浩劫战士"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "819e1bad",
+   "混沌掠食者坦克"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "77eca417",
+   "混沌辩护者坦克"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "49d7e7fc",
+   "邪教徒"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "d73a26bb",
+   "红字战士"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "d73a26bb",
+   "红字战士"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "158017a7",
+   "欺诈者"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "158017a7",
+   "欺诈者"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "f805c557",
+   "奸奇先驱"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "fa7280e5",
+   "奸奇术士"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "3f5a8a84",
+   "混沌兰德掠袭者"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "3f5a8a84",
+   "混沌兰德掠袭者"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "c21e68ce",
+   "圣甲虫秘教领主"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "c21e68ce",
+   "圣甲虫秘教领主"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "c21e68ce",
+   "圣甲虫秘教领主"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "48f18abc",
+   "圣甲虫秘教终结者"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "17df02a8",
+   "• <indent=3%>替换一个成员的武器</indent>\n• <indent=3%>对重装甲单位效果佳</indent>\n\n获得能力：\n• <indent=3%><b>过充射击</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "17df02a8",
+   "• <indent=3%>替换一个成员的武器</indent>\n• <indent=3%>对重装甲单位效果佳</indent>\n\n获得能力：\n• <indent=3%><b>过充射击</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "473f2f46",
+   "末日箭"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "8acbf96d",
+   "将<b>末日箭</b>能力升级为<b>末日箭：亚空间闪电</b>。扩大效果范围。"
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "爆裂榴弹发射器"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "82d95089",
+   "• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>无视掩体和驻防地</indent>\n\n获得能力：\n• <indent=3%><b>爆裂榴弹发射器</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "78a0ea89",
+   "• <indent=3%>对重装甲单位效果佳</indent>\n• <indent=3%>对载具效果佳</indent>\n\n获得能力：\n• <indent=3%><b>等离子毁灭炮过充</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "d0fe4b41",
+   "提升秘会之力获得量。"
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "b403cf9a",
+   "邪教徒通讯网络"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "17df02a8",
+   "• <indent=3%>替换一个成员的武器</indent>\n• <indent=3%>对重装甲单位效果佳</indent>\n\n获得能力：\n• <indent=3%><b>过充射击</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "爆裂榴弹发射器"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "监听哨 I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "监听哨 II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "监听哨 III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "0ca7ece3",
+   "提升秘会之力获得量和所有单位造成的所有伤害。"
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "ae4620df",
+   "• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>射程长</indent>\n\n获得能力：\n• <indent=3%><b>致命射击</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "d941d583",
+   "• <indent=3%>对载具效果佳</indent>\n• <indent=3%>提升移动速度</indent>\n\n获得能力：\n• <indent=3%><b>亚空间火焰手枪：过充</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "d3924d99",
+   "解锁秘会术士、欺诈者和额外研究。"
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "f5b8f203",
+   "解锁混沌掠食者坦克、混沌兰德掠袭者和额外研究。"
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "0f17f177",
+   "解锁圣甲虫秘教终结者、巫术无畏机甲和额外研究。"
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "爆裂榴弹发射器"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "196c0adc",
+   "• <indent=3%>对装甲单位效果佳</indent>\n• <indent=3%>造成范围伤害</indent>\n\n获得能力：\n• <indent=3%><b>等离子毁灭炮过充</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "125491cd",
+   "等离子毁灭炮过充"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "cd92bd63",
+   "双联爆矢枪/能量剑"
+  ]
+ }
+}
