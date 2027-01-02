@@ -27,7 +27,7 @@
   "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Lost members return</indent>": "• <indent=3%>近距離を得意とする</indent>\n• <indent=3%>分隊をまとめて焼き払う</indent>\n• <indent=3%>失われたメンバーが復活する</indent>",
   "The Unblinking": "まばたかぬもの",
   "Avatar": "アヴァター",
-  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>敵集団をまとめて攻撃する</indent>\n• <indent=3%>建造物を打ち壊す</indent>\n• <indent=3%>動きが遅く、退却できない</indent>",
+  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>敵集団をまとめて攻撃</indent>\n• <indent=3%>建造物を打ち壊す</indent>\n• <indent=3%>動きが遅く退却不可</indent>",
   "Ring of Obelisks": "オベリスクの環",
   "Sacrifice": "生贄",
   "Right-click sends infantry in, for good. When full, The Unblinking comes after 30 s. If it falls before that, all is lost.": "右クリックで歩兵を送り込む。歩兵は二度と戻らない。満員になると30秒後にまばたかぬものが現れる。その前に破壊されると、すべてが失われる",
@@ -72,13 +72,13 @@
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Screamers</indent>": "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>スクリーマーに交換可能</indent>",
   "Flying Daemons": "空飛ぶディーモン",
   "Daemon Cavalry": "ディーモン騎兵",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>機動力が非常に高い</indent>\n• <indent=3%>周囲のユニットを防護する</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>近接攻撃をきわめて得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>深手を負うと回復する</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>機動力が非常に高い</indent>\n• <indent=3%>周囲の味方を防護</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>近接攻撃が大の得意</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>深手を負うと回復する</indent>",
   "Anti-Infantry Daemon Engine": "対歩兵ディーモンエンジン",
   "All-Purpose Daemon Engine": "万能ディーモンエンジン",
   "Psyker Infantry": "サイカー歩兵",
-  "• <indent=3%>Mightiest of sorcerers</indent>\n• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>最強の妖術師</indent>\n• <indent=3%>すべての対象にきわめて有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>",
-  "• <indent=3%>High-mobility leader</indent>\n• <indent=3%>Powerful psyker</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>機動力に優れたリーダー</indent>\n• <indent=3%>強力な異能者</indent>\n• <indent=3%>味方ユニットを強化する</indent>",
+  "• <indent=3%>Mightiest of sorcerers</indent>\n• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>最強の妖術師</indent>\n• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>",
+  "• <indent=3%>High-mobility leader</indent>\n• <indent=3%>Powerful psyker</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>機動力に優れたリーダー</indent>\n• <indent=3%>強力な異能者</indent>\n• <indent=3%>味方を強化する</indent>",
   "Frag Launcher": "フラグランチャー",
   "Terminator Muster": "ターミネイター召集",
   "Plasma Cannon: Overcharge": "プラズマキャノン：オーバーチャージ",
@@ -591,17 +591,33 @@
    "4f142e2a",
    "ポゼッスド"
   ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "近接歩兵"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "75a1a632",
    "ロード・オヴ・チェンジ"
+  ],
+  "unit_spm_chflibruniq_default_description": [
+   "5053206b",
+   "• <indent=3%>強力な異能者</indent>\n• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>味方を強化する</indent>"
   ],
   "unit_spm_chflibruniq_default_name": [
    "a7aad77e",
    "エグザルテッド・ソーサラー"
   ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_description": [
+   "6b22a0c2",
+   "• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>グレネードを投擲可能</indent>"
+  ],
   "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
    "b23d0274",
    "妖術ドレッドノート"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>ビークルに有効</indent>\n• <indent=3%>武器の過充填が可能</indent>"
   ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "b23d0274",
@@ -623,6 +639,10 @@
    "c98e99f2",
    "結社のソーサラー"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>重装甲にきわめて有効</indent>\n• <indent=3%>ビークルに有効</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "632a0879",
    "ハヴォック"
@@ -630,6 +650,10 @@
   "unit_spm_gladiator_reaper_default_name": [
    "819e1bad",
    "ケイオス・プレデター"
+  ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>車両にきわめて有効</indent>\n• <indent=3%>耐久力が高い</indent>"
   ],
   "unit_spm_gladiator_valiant_name": [
    "77eca417",
@@ -663,21 +687,41 @@
    "fa7280e5",
    "ティーンチのソーサラー"
   ],
+  "unit_spm_repulsorexec_lasdestroyer_description": [
+   "ceaf2784",
+   "• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>グレネードを投擲可能</indent>\n• <indent=3%>耐久力が非常に高い</indent>"
+  ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "3f5a8a84",
    "ケイオス・ランドレイダー"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_description": [
+   "ceaf2784",
+   "• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>グレネードを投擲可能</indent>\n• <indent=3%>耐久力が非常に高い</indent>"
   ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "3f5a8a84",
    "ケイオス・ランドレイダー"
   ],
+  "unit_spm_termcptuniq_assaultcannon_description": [
+   "d0fa7c6a",
+   "• <indent=3%>何でもこなす万能型</indent>\n• <indent=3%>耐久力が高い</indent>\n• <indent=3%>機動力が低い</indent>"
+  ],
   "unit_spm_termcptuniq_assaultcannon_name": [
    "c21e68ce",
    "スカラベ・オカルト・ロード"
   ],
+  "unit_spm_termcptuniq_default_description": [
+   "d0fa7c6a",
+   "• <indent=3%>何でもこなす万能型</indent>\n• <indent=3%>耐久力が高い</indent>\n• <indent=3%>機動力が低い</indent>"
+  ],
   "unit_spm_termcptuniq_default_name": [
    "c21e68ce",
    "スカラベ・オカルト・ロード"
+  ],
+  "unit_spm_termcptuniq_hammer_description": [
+   "d0fa7c6a",
+   "• <indent=3%>何でもこなす万能型</indent>\n• <indent=3%>耐久力が高い</indent>\n• <indent=3%>機動力が低い</indent>"
   ],
   "unit_spm_termcptuniq_hammer_name": [
    "c21e68ce",

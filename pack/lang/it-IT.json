@@ -18,16 +18,16 @@
   "Transport": "Trasporto",
   "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>Trasporta due squadre</indent>\n• <indent=3%>Mobilità elevata</indent>\n• <indent=3%>Armamento leggero</indent>",
   "Combi-Bolter": "Combirequiem",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Elevata cadenza di fuoco</indent>\n• <indent=3%>Inefficace contro le armature</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Elevata cadenza di fuoco</indent>\n• <indent=3%>Inefficace contro le armature</indent>",
   "Splitting Flesh": "Carne che si scinde",
   "Lost members return one by one over time, at no cost.": "I membri persi ritornano uno alla volta nel tempo, senza alcun costo.",
   "Brimstone Bomb": "Bomba sulfurea",
   "• <indent=3%>Throw a grenade at target enemy, dealing area damage</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>Lancia una granata contro il nemico bersaglio, infliggendo danni ad area</indent>\n• <indent=3%>Nega la copertura</indent>",
   "Daemon Infantry": "Fanteria demoniaca",
-  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Lost members return</indent>": "• <indent=3%>Efficace a distanza ridotta</indent>\n• <indent=3%>Brucia intere squadre</indent>\n• <indent=3%>I membri persi ritornano</indent>",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Lost members return</indent>": "• <indent=3%>Efficace da vicino</indent>\n• <indent=3%>Brucia intere squadre</indent>\n• <indent=3%>I membri persi ritornano</indent>",
   "The Unblinking": "L'Occhio Insonne",
   "Avatar": "Avatar",
-  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>Colpisce interi gruppi</indent>\n• <indent=3%>Abbatte le strutture</indent>\n• <indent=3%>Lento, non può ritirarsi</indent>",
+  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>Colpisce interi gruppi</indent>\n• <indent=3%>Abbatte le strutture</indent>\n• <indent=3%>Lento, non si ritira</indent>",
   "Ring of Obelisks": "Anello di obelischi",
   "Sacrifice": "Sacrificio",
   "Right-click sends infantry in, for good. When full, The Unblinking comes after 30 s. If it falls before that, all is lost.": "Fai clic destro per inviare fanteria, che non tornerà. Quando è pieno, L'Occhio Insonne arriva dopo 30 s. Se l'anello cade prima, tutto è perduto.",
@@ -67,18 +67,18 @@
   "Praise the Changer": "Lode al Mutatore",
   "Increases damage dealt by the Commander.": "Aumenta i danni inflitti dal Comandante.",
   "• <indent=3%>A pack of daemons takes the squad's place</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Swoop</b></indent>": "• <indent=3%>Un branco di demoni prende il posto della squadra</indent>\n• <indent=3%>Aumenta i PS massimi</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Picchiata</b></indent>",
-  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Plasma Cannon: Overcharge</b></indent>": "• <indent=3%>Efficace contro le armature pesanti</indent>\n• <indent=3%>Efficace contro i veicoli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Cannone plasma: Sovraccarico</b></indent>",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Plasma Cannon: Overcharge</b></indent>": "• <indent=3%>Buono contro corazze</indent>\n• <indent=3%>Buono contro veicoli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Cannone plasma: Sovraccarico</b></indent>",
   "Swoop to target location, ignoring obstacles and dealing damage on arrival.": "Scendi in picchiata sulla posizione bersaglio, ignorando gli ostacoli e infliggendo danni all'arrivo.",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Screamers</indent>": "• <indent=3%>Efficace in mischia</indent>\n• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Scambiabile con Strillatori</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Screamers</indent>": "• <indent=3%>Efficace in mischia</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Scambiabile con Strillatori</indent>",
   "Flying Daemons": "Demoni volanti",
   "Daemon Cavalry": "Cavalleria demoniaca",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Mobilità molto elevata</indent>\n• <indent=3%>Fa da scudo alle unità vicine</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>Eccellente in mischia</indent>\n• <indent=3%>Efficace contro tutti i bersagli</indent>\n• <indent=3%>Guarisce se gravemente ferita</indent>",
-  "Anti-Infantry Daemon Engine": "Macchina demoniaca anti-fanteria",
-  "All-Purpose Daemon Engine": "Macchina demoniaca multiuso",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Mobilità molto elevata</indent>\n• <indent=3%>Scherma gli alleati</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>Eccellente in mischia</indent>\n• <indent=3%>Efficace contro tutto</indent>\n• <indent=3%>Guarisce se ferita</indent>",
+  "Anti-Infantry Daemon Engine": "Macchina anti-fanteria",
+  "All-Purpose Daemon Engine": "Macchina multiuso",
   "Psyker Infantry": "Fanteria di psionici",
-  "• <indent=3%>Mightiest of sorcerers</indent>\n• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Il più potente degli stregoni</indent>\n• <indent=3%>Eccellente contro tutti i bersagli</indent>\n• <indent=3%>Durevolezza molto elevata</indent>",
-  "• <indent=3%>High-mobility leader</indent>\n• <indent=3%>Powerful psyker</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>Leader a elevata mobilità</indent>\n• <indent=3%>Potente psionico</indent>\n• <indent=3%>Potenzia le unità alleate</indent>",
+  "• <indent=3%>Mightiest of sorcerers</indent>\n• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Il sommo stregone</indent>\n• <indent=3%>Eccelle contro tutto</indent>\n• <indent=3%>Durevolezza massima</indent>",
+  "• <indent=3%>High-mobility leader</indent>\n• <indent=3%>Powerful psyker</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>Leader molto mobile</indent>\n• <indent=3%>Potente psionico</indent>\n• <indent=3%>Potenzia gli alleati</indent>",
   "Frag Launcher": "Lanciatore a frammentazione",
   "Terminator Muster": "Adunata dei Terminator",
   "Plasma Cannon: Overcharge": "Cannone plasma: Sovraccarico",
@@ -289,7 +289,7 @@
  "borrowed": {
   "bdg_spm_droppod_stormbolter_s1_description": [
    "5d7ea720",
-   "• <indent=3%>Possiede un combirequiem</indent>\n• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Durevolezza ridotta</indent>"
+   "• <indent=3%>Possiede un combirequiem</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Durevolezza ridotta</indent>"
   ],
   "bdg_spm_droppod_stormbolter_s1_name": [
    "edaedb61",
@@ -583,6 +583,10 @@
    "bb0d2025",
    "Rubricae con Khopesh"
   ],
+  "unit_spm_asintjumppack_jump_description": [
+   "497dbcdd",
+   "• <indent=3%>Efficace in mischia</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Scavalca gli ostacoli</indent>"
+  ],
   "unit_spm_asintjumppack_jump_name": [
    "bb0d2025",
    "Rubricae con Khopesh"
@@ -595,61 +599,125 @@
    "75a1a632",
    "Signore del Mutamento"
   ],
+  "unit_spm_chflibruniq_default_description": [
+   "5053206b",
+   "• <indent=3%>Potente psionico</indent>\n• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Potenzia gli alleati</indent>"
+  ],
   "unit_spm_chflibruniq_default_name": [
    "a7aad77e",
    "Stregone Eccelso"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_description": [
+   "6b22a0c2",
+   "• <indent=3%>Efficace ovunque</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Può lanciare granate</indent>"
   ],
   "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
    "b23d0274",
    "Dreadnought Stregonesco"
   ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_role": [
+   "838bc293",
+   "Camminatore"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>Efficace ovunque</indent>\n• <indent=3%>Buono contro veicoli</indent>\n• <indent=3%>Sovraccarica l'arma</indent>"
+  ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "b23d0274",
    "Dreadnought Stregonesco"
   ],
+  "unit_spm_dreadnoughtrdm_plasmainci_role": [
+   "838bc293",
+   "Camminatore"
+  ],
   "unit_spm_droppod_stormbolter_description": [
    "5d7ea720",
-   "• <indent=3%>Possiede un combirequiem</indent>\n• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Durevolezza ridotta</indent>"
+   "• <indent=3%>Possiede un combirequiem</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Durevolezza ridotta</indent>"
   ],
   "unit_spm_droppod_stormbolter_name": [
    "edaedb61",
    "Dreadclaw"
   ],
+  "unit_spm_eliminator_boltsniper_default_description": [
+   "8b1e5287",
+   "• <indent=3%>Efficace da lontano</indent>\n• <indent=3%>Invisibile a distanza</indent>\n• <indent=3%>Spara solo da fermo</indent>"
+  ],
   "unit_spm_eliminator_boltsniper_default_name": [
    "c98e99f2",
    "Stregoni della Cabala"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_description": [
+   "8b1e5287",
+   "• <indent=3%>Efficace da lontano</indent>\n• <indent=3%>Invisibile a distanza</indent>\n• <indent=3%>Spara solo da fermo</indent>"
   ],
   "unit_spm_eliminator_boltsniper_one_shot_name": [
    "c98e99f2",
    "Stregoni della Cabala"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Eccelle contro corazze</indent>\n• <indent=3%>Buono contro veicoli</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "632a0879",
    "Havoc"
+  ],
+  "unit_spm_eradic_meltarifle_default_role": [
+   "f7c288c1",
+   "Fanteria anticarro"
+  ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Eccelle: fanteria</indent>\n• <indent=3%>Durevolezza elevata</indent>"
   ],
   "unit_spm_gladiator_reaper_default_name": [
    "819e1bad",
    "Predator del Caos"
   ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Eccelle: veicoli</indent>\n• <indent=3%>Durevolezza elevata</indent>"
+  ],
   "unit_spm_gladiator_valiant_name": [
    "77eca417",
    "Vindicator del Caos"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_description": [
+   "4a1f450d",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Mobilità elevata</indent>\n• <indent=3%>Invisibile a distanza</indent>"
   ],
   "unit_spm_infiltrat_boltcarbine_default_name": [
    "49d7e7fc",
    "Cultisti"
   ],
+  "unit_spm_intercessor_auxgrenade_description": [
+   "a10b8689",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Può lanciare granate</indent>"
+  ],
   "unit_spm_intercessor_auxgrenade_name": [
    "d73a26bb",
    "Marines della Rubrica"
+  ],
+  "unit_spm_intercessor_boltrifle_default_description": [
+   "a10b8689",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Può lanciare granate</indent>"
   ],
   "unit_spm_intercessor_boltrifle_default_name": [
    "d73a26bb",
    "Marines della Rubrica"
   ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>Eccelle: fanteria</indent>\n• <indent=3%>Infligge danni ad area</indent>\n• <indent=3%>Mobilità elevata</indent>"
+  ],
   "unit_spm_invictor_incendium_default_name": [
    "158017a7",
    "Ingannatore"
+  ],
+  "unit_spm_invictor_twinautocannon_description": [
+   "f68976bf",
+   "• <indent=3%>Buono contro corazze</indent>\n• <indent=3%>Buono contro veicoli</indent>\n• <indent=3%>Mobilità elevata</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "158017a7",
@@ -659,13 +727,25 @@
    "f805c557",
    "Araldi di Tzeentch"
   ],
+  "unit_spm_phoboscptuniq_default_description": [
+   "222beb93",
+   "• <indent=3%>Cecchino letale</indent>\n• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Invisibile a distanza</indent>"
+  ],
   "unit_spm_phoboscptuniq_default_name": [
    "fa7280e5",
    "Stregone di Tzeentch"
   ],
+  "unit_spm_repulsorexec_lasdestroyer_description": [
+   "ceaf2784",
+   "• <indent=3%>Eccelle contro tutto</indent>\n• <indent=3%>Può lanciare granate</indent>\n• <indent=3%>Durevolezza massima</indent>"
+  ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "3f5a8a84",
    "Land Raider del Caos"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_description": [
+   "ceaf2784",
+   "• <indent=3%>Eccelle contro tutto</indent>\n• <indent=3%>Può lanciare granate</indent>\n• <indent=3%>Durevolezza massima</indent>"
   ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "3f5a8a84",
@@ -683,17 +763,21 @@
    "c21e68ce",
    "Signore dello Scarabeo Occulto"
   ],
+  "unit_spm_terminator_stormbolter_default_description": [
+   "8f5c7abb",
+   "• <indent=3%>Efficace contro tutto</indent>\n• <indent=3%>Durevolezza massima</indent>\n• <indent=3%>Mobilità ridotta</indent>"
+  ],
   "unit_spm_terminator_stormbolter_default_name": [
    "48f18abc",
    "Terminator dello Scarabeo Occulto"
   ],
   "upg_spm_asintercessorsgt_hmrplasma_description": [
    "17df02a8",
-   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Efficace contro le armature pesanti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo sovraccarico</b></indent>"
+   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Buono contro corazze</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo sovraccarico</b></indent>"
   ],
   "upg_spm_asintjumppacksgt_hmrplasma_description": [
    "17df02a8",
-   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Efficace contro le armature pesanti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo sovraccarico</b></indent>"
+   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Buono contro corazze</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo sovraccarico</b></indent>"
   ],
   "upg_spm_chflibruniq_smite_ability_name": [
    "473f2f46",
@@ -709,11 +793,11 @@
   ],
   "upg_spm_dreadnoughtrdm_onsgatling_description": [
    "82d95089",
-   "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Annulla copertura e guarnigioni</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Lanciatore a frammentazione</b></indent>"
+   "• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Annulla copertura e guarnigioni</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Lanciatore a frammentazione</b></indent>"
   ],
   "upg_spm_dreadnoughtrdm_plasmainci_description": [
    "78a0ea89",
-   "• <indent=3%>Efficace contro le armature pesanti</indent>\n• <indent=3%>Efficace contro i veicoli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Sovraccarico del distruttore plasma</b></indent>"
+   "• <indent=3%>Buono contro corazze</indent>\n• <indent=3%>Buono contro veicoli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Sovraccarico del distruttore plasma</b></indent>"
   ],
   "upg_spm_infiltrat_cp_description": [
    "d0fe4b41",
@@ -725,7 +809,7 @@
   ],
   "upg_spm_intercessorsgt_hmrplasma_description": [
    "17df02a8",
-   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Efficace contro le armature pesanti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo sovraccarico</b></indent>"
+   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Buono contro corazze</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo sovraccarico</b></indent>"
   ],
   "upg_spm_invictor_fragstormgrenadelauncher_name": [
    "a8101391",
@@ -749,11 +833,11 @@
   ],
   "upg_spm_phoboscptuniq_weapon_default_description": [
    "ae4620df",
-   "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Lunga gittata</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo letale</b></indent>"
+   "• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Lunga gittata</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo letale</b></indent>"
   ],
   "upg_spm_phoboscptuniq_weapon_plasma_description": [
    "d941d583",
-   "• <indent=3%>Efficace contro i veicoli</indent>\n• <indent=3%>Aumenta la velocità di movimento</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Pistola a fuoco del Warp: Sovraccarico</b></indent>"
+   "• <indent=3%>Buono contro veicoli</indent>\n• <indent=3%>Aumenta la velocità di movimento</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Pistola a fuoco del Warp: Sovraccarico</b></indent>"
   ],
   "upg_spm_powergenerator1_name": [
    "817f4f12",

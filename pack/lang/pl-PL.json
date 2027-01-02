@@ -18,16 +18,16 @@
   "Transport": "Transporter",
   "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>Przewozi dwa oddziały</indent>\n• <indent=3%>Wysoka mobilność</indent>\n• <indent=3%>Lekkie uzbrojenie</indent>",
   "Combi-Bolter": "Kombibolter",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Wysoka szybkostrzelność</indent>\n• <indent=3%>Nieskuteczność przeciwko opancerzonym celom</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Wysoka szybkostrzelność</indent>\n• <indent=3%>Nieskuteczność przeciwko opancerzonym celom</indent>",
   "Splitting Flesh": "Rozszczepiające się Ciało",
   "Lost members return one by one over time, at no cost.": "Utraceni członkowie powracają z czasem jeden po drugim, bez żadnych kosztów.",
   "Brimstone Bomb": "Siarkowa Bomba",
   "• <indent=3%>Throw a grenade at target enemy, dealing area damage</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>Rzuć granat we wrogi cel, zadając obrażenia obszarowe</indent>\n• <indent=3%>Ignoruje osłony</indent>",
   "Daemon Infantry": "Demoniczna Piechota",
-  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Lost members return</indent>": "• <indent=3%>Skuteczność na krótki dystans</indent>\n• <indent=3%>Pali całe oddziały</indent>\n• <indent=3%>Utraceni członkowie powracają</indent>",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Lost members return</indent>": "• <indent=3%>Dobre na krótki zasięg</indent>\n• <indent=3%>Pali całe oddziały</indent>\n• <indent=3%>Utraceni członkowie powracają</indent>",
   "The Unblinking": "Niemrugający",
   "Avatar": "Awatar",
-  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>Uderza w całe grupy</indent>\n• <indent=3%>Burzy budynki</indent>\n• <indent=3%>Niska prędkość, nie może się wycofać</indent>",
+  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>Uderza w całe grupy</indent>\n• <indent=3%>Burzy budynki</indent>\n• <indent=3%>Powolne, nie ucieka</indent>",
   "Ring of Obelisks": "Krąg Obelisków",
   "Sacrifice": "Ofiara",
   "Right-click sends infantry in, for good. When full, The Unblinking comes after 30 s. If it falls before that, all is lost.": "Kliknięcie prawym przyciskiem bezpowrotnie wysyła piechotę do środka. 30 s po zapełnieniu nadchodzi Niemrugający. Jeśli krąg wcześniej padnie, wszystko przepadnie.",
@@ -67,18 +67,18 @@
   "Praise the Changer": "Chwała Zmieniającemu Drogi",
   "Increases damage dealt by the Commander.": "Zwiększa obrażenia zadawane przez Dowódcę.",
   "• <indent=3%>A pack of daemons takes the squad's place</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Swoop</b></indent>": "• <indent=3%>Miejsce oddziału zajmuje stado demonów</indent>\n• <indent=3%>Zwiększa maksymalną liczbę PZ</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Pikowanie</b></indent>",
-  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Plasma Cannon: Overcharge</b></indent>": "• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n• <indent=3%>Dobra skuteczność przeciwko pojazdom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Działo Plazmowe: Przeciążenie</b></indent>",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Plasma Cannon: Overcharge</b></indent>": "• <indent=3%>Dobre na pancerz</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Działo Plazmowe: Przeciążenie</b></indent>",
   "Swoop to target location, ignoring obstacles and dealing damage on arrival.": "Zapikuj na wybraną lokalizację, ignorując przeszkody i zadając obrażenia po przybyciu.",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Screamers</indent>": "• <indent=3%>Skuteczność w walce wręcz</indent>\n• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Może zostać wymieniona na Krzykacze</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Screamers</indent>": "• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Wymienne na Krzykacze</indent>",
   "Flying Daemons": "Latające Demony",
   "Daemon Cavalry": "Demoniczna Kawaleria",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Bardzo wysoka mobilność</indent>\n• <indent=3%>Osłania pobliskie jednostki</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>Wyjątkowa skuteczność w walce wręcz</indent>\n• <indent=3%>Dobra skuteczność przeciwko wszystkim celom</indent>\n• <indent=3%>Leczy się przy ciężkich ranach</indent>",
-  "Anti-Infantry Daemon Engine": "Przeciwpiechotna Machina Demonów",
-  "All-Purpose Daemon Engine": "Uniwersalna Machina Demonów",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Ogromna mobilność</indent>\n• <indent=3%>Osłania sojuszników</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>Świetne w zwarciu</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Leczy ciężkie rany</indent>",
+  "Anti-Infantry Daemon Engine": "Machina na piechotę",
+  "All-Purpose Daemon Engine": "Machina Demonów",
   "Psyker Infantry": "Piechota Psioniczna",
-  "• <indent=3%>Mightiest of sorcerers</indent>\n• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Najpotężniejszy z czarnoksiężników</indent>\n• <indent=3%>Wyjątkowa skuteczność przeciwko wszystkim celom</indent>\n• <indent=3%>Bardzo duża wytrzymałość</indent>",
-  "• <indent=3%>High-mobility leader</indent>\n• <indent=3%>Powerful psyker</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>Dowódca o dużej mobilności</indent>\n• <indent=3%>Potężny psionik</indent>\n• <indent=3%>Wzmacnia sojusznicze jednostki</indent>",
+  "• <indent=3%>Mightiest of sorcerers</indent>\n• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Najsilniejszy czarownik</indent>\n• <indent=3%>Świetne na każdy cel</indent>\n• <indent=3%>Wielka wytrzymałość</indent>",
+  "• <indent=3%>High-mobility leader</indent>\n• <indent=3%>Powerful psyker</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>Zwinny dowódca</indent>\n• <indent=3%>Potężny psionik</indent>\n• <indent=3%>Wzmacnia swoich</indent>",
   "Frag Launcher": "Wyrzutnia Odłamkowa",
   "Terminator Muster": "Zaciąg Terminatorów",
   "Plasma Cannon: Overcharge": "Działo Plazmowe: Przeciążenie",
@@ -289,7 +289,7 @@
  "borrowed": {
   "bdg_spm_droppod_stormbolter_s1_description": [
    "5d7ea720",
-   "• <indent=3%>Ma Kombibolter</indent>\n• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Niska wytrzymałość</indent>"
+   "• <indent=3%>Ma Kombibolter</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Niska wytrzymałość</indent>"
   ],
   "bdg_spm_droppod_stormbolter_s1_name": [
    "edaedb61",
@@ -583,6 +583,14 @@
    "bb0d2025",
    "Marines Rubryki z Chepeszami"
   ],
+  "unit_spm_asintercessor_chainswd_default_role": [
+   "f7486c99",
+   "Piechota do zwarcia"
+  ],
+  "unit_spm_asintjumppack_jump_description": [
+   "497dbcdd",
+   "• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Pokonuje przeszkody</indent>"
+  ],
   "unit_spm_asintjumppack_jump_name": [
    "bb0d2025",
    "Marines Rubryki z Chepeszami"
@@ -591,65 +599,133 @@
    "4f142e2a",
    "Opętany"
   ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "Piechota do zwarcia"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "75a1a632",
    "Władca Przemian"
+  ],
+  "unit_spm_chflibruniq_default_description": [
+   "5053206b",
+   "• <indent=3%>Potężny psionik</indent>\n• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Wzmacnia swoich</indent>"
   ],
   "unit_spm_chflibruniq_default_name": [
    "a7aad77e",
    "Wywyższony Czarnoksiężnik"
   ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_description": [
+   "6b22a0c2",
+   "• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Wystrzeliwuje granaty</indent>"
+  ],
   "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
    "b23d0274",
    "Czarnoksięski Drednot"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_role": [
+   "838bc293",
+   "Maszyna Krocząca"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Może przeciążyć broń</indent>"
   ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "b23d0274",
    "Czarnoksięski Drednot"
   ],
+  "unit_spm_dreadnoughtrdm_plasmainci_role": [
+   "838bc293",
+   "Maszyna Krocząca"
+  ],
   "unit_spm_droppod_stormbolter_description": [
    "5d7ea720",
-   "• <indent=3%>Ma Kombibolter</indent>\n• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Niska wytrzymałość</indent>"
+   "• <indent=3%>Ma Kombibolter</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Niska wytrzymałość</indent>"
   ],
   "unit_spm_droppod_stormbolter_name": [
    "edaedb61",
    "Szpon Grozy"
   ],
+  "unit_spm_eliminator_boltsniper_default_description": [
+   "8b1e5287",
+   "• <indent=3%>Dobre na długi dystans</indent>\n• <indent=3%>Niewidoczne z daleka</indent>\n• <indent=3%>Strzela tylko z miejsca</indent>"
+  ],
   "unit_spm_eliminator_boltsniper_default_name": [
    "c98e99f2",
    "Czarnoksiężnicy Kabały"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_description": [
+   "8b1e5287",
+   "• <indent=3%>Dobre na długi dystans</indent>\n• <indent=3%>Niewidoczne z daleka</indent>\n• <indent=3%>Strzela tylko z miejsca</indent>"
   ],
   "unit_spm_eliminator_boltsniper_one_shot_name": [
    "c98e99f2",
    "Czarnoksiężnicy Kabały"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Świetne na pancerz</indent>\n• <indent=3%>Dobre na pojazdy</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "632a0879",
    "Spustoszyciele"
+  ],
+  "unit_spm_eradic_meltarifle_default_role": [
+   "f7c288c1",
+   "Piechota na pancerz"
+  ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Świetne na piechotę</indent>\n• <indent=3%>Duża wytrzymałość</indent>"
   ],
   "unit_spm_gladiator_reaper_default_name": [
    "819e1bad",
    "Predator Chaosu"
   ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Świetne na pojazdy</indent>\n• <indent=3%>Duża wytrzymałość</indent>"
+  ],
   "unit_spm_gladiator_valiant_name": [
    "77eca417",
    "Vindicator Chaosu"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_description": [
+   "4a1f450d",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Wysoka mobilność</indent>\n• <indent=3%>Niewidoczne z daleka</indent>"
   ],
   "unit_spm_infiltrat_boltcarbine_default_name": [
    "49d7e7fc",
    "Kultyści"
   ],
+  "unit_spm_intercessor_auxgrenade_description": [
+   "a10b8689",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Może rzucać granaty</indent>"
+  ],
   "unit_spm_intercessor_auxgrenade_name": [
    "d73a26bb",
    "Marines Rubryki"
+  ],
+  "unit_spm_intercessor_boltrifle_default_description": [
+   "a10b8689",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Może rzucać granaty</indent>"
   ],
   "unit_spm_intercessor_boltrifle_default_name": [
    "d73a26bb",
    "Marines Rubryki"
   ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>Świetne na piechotę</indent>\n• <indent=3%>Obrażenia obszarowe</indent>\n• <indent=3%>Wysoka mobilność</indent>"
+  ],
   "unit_spm_invictor_incendium_default_name": [
    "158017a7",
    "Zwodziciel"
+  ],
+  "unit_spm_invictor_twinautocannon_description": [
+   "f68976bf",
+   "• <indent=3%>Dobre na pancerz</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Wysoka mobilność</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "158017a7",
@@ -659,29 +735,57 @@
    "f805c557",
    "Heroldowie Tzeentcha"
   ],
+  "unit_spm_phoboscptuniq_default_description": [
+   "222beb93",
+   "• <indent=3%>Zabójczy strzelec</indent>\n• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Niewidoczne z daleka</indent>"
+  ],
   "unit_spm_phoboscptuniq_default_name": [
    "fa7280e5",
    "Czarnoksiężnik Tzeentcha"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_description": [
+   "ceaf2784",
+   "• <indent=3%>Świetne na każdy cel</indent>\n• <indent=3%>Wystrzeliwuje granaty</indent>\n• <indent=3%>Wielka wytrzymałość</indent>"
   ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "3f5a8a84",
    "Land Raider Chaosu"
   ],
+  "unit_spm_repulsorexec_plasmainci_default_description": [
+   "ceaf2784",
+   "• <indent=3%>Świetne na każdy cel</indent>\n• <indent=3%>Wystrzeliwuje granaty</indent>\n• <indent=3%>Wielka wytrzymałość</indent>"
+  ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "3f5a8a84",
    "Land Raider Chaosu"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Wszechstronne</indent>\n• <indent=3%>Duża wytrzymałość</indent>\n• <indent=3%>Niska mobilność</indent>"
   ],
   "unit_spm_termcptuniq_assaultcannon_name": [
    "c21e68ce",
    "Lord Tajemnego Skarabeusza"
   ],
+  "unit_spm_termcptuniq_default_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Wszechstronne</indent>\n• <indent=3%>Duża wytrzymałość</indent>\n• <indent=3%>Niska mobilność</indent>"
+  ],
   "unit_spm_termcptuniq_default_name": [
    "c21e68ce",
    "Lord Tajemnego Skarabeusza"
   ],
+  "unit_spm_termcptuniq_hammer_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Wszechstronne</indent>\n• <indent=3%>Duża wytrzymałość</indent>\n• <indent=3%>Niska mobilność</indent>"
+  ],
   "unit_spm_termcptuniq_hammer_name": [
    "c21e68ce",
    "Lord Tajemnego Skarabeusza"
+  ],
+  "unit_spm_terminator_stormbolter_default_description": [
+   "8f5c7abb",
+   "• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Wielka wytrzymałość</indent>\n• <indent=3%>Niska mobilność</indent>"
   ],
   "unit_spm_terminator_stormbolter_default_name": [
    "48f18abc",
@@ -689,11 +793,11 @@
   ],
   "upg_spm_asintercessorsgt_hmrplasma_description": [
    "17df02a8",
-   "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążony Strzał</b></indent>"
+   "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Dobre na pancerz</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążony Strzał</b></indent>"
   ],
   "upg_spm_asintjumppacksgt_hmrplasma_description": [
    "17df02a8",
-   "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążony Strzał</b></indent>"
+   "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Dobre na pancerz</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążony Strzał</b></indent>"
   ],
   "upg_spm_chflibruniq_smite_ability_name": [
    "473f2f46",
@@ -709,11 +813,11 @@
   ],
   "upg_spm_dreadnoughtrdm_onsgatling_description": [
    "82d95089",
-   "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Ignoruje osłony i garnizony</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Wyrzutnia Odłamkowa</b></indent>"
+   "• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Ignoruje osłony i garnizony</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Wyrzutnia Odłamkowa</b></indent>"
   ],
   "upg_spm_dreadnoughtrdm_plasmainci_description": [
    "78a0ea89",
-   "• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n• <indent=3%>Dobra skuteczność przeciwko pojazdom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążenie Niszczyciela Plazmowego</b></indent>"
+   "• <indent=3%>Dobre na pancerz</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążenie Niszczyciela Plazmowego</b></indent>"
   ],
   "upg_spm_infiltrat_cp_description": [
    "d0fe4b41",
@@ -725,7 +829,7 @@
   ],
   "upg_spm_intercessorsgt_hmrplasma_description": [
    "17df02a8",
-   "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążony Strzał</b></indent>"
+   "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Dobre na pancerz</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążony Strzał</b></indent>"
   ],
   "upg_spm_invictor_fragstormgrenadelauncher_name": [
    "a8101391",
@@ -749,11 +853,11 @@
   ],
   "upg_spm_phoboscptuniq_weapon_default_description": [
    "ae4620df",
-   "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Daleki zasięg</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Zabójczy Strzał</b></indent>"
+   "• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Daleki zasięg</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Zabójczy Strzał</b></indent>"
   ],
   "upg_spm_phoboscptuniq_weapon_plasma_description": [
    "d941d583",
-   "• <indent=3%>Dobra skuteczność przeciwko pojazdom</indent>\n• <indent=3%>Zwiększa prędkość ruchu</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Pistolet Ognia Osnowy: Przeciążenie</b></indent>"
+   "• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Zwiększa prędkość ruchu</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Pistolet Ognia Osnowy: Przeciążenie</b></indent>"
   ],
   "upg_spm_powergenerator1_name": [
    "817f4f12",
@@ -785,7 +889,7 @@
   ],
   "upg_spm_repulsorexec_plasmainci_description": [
    "196c0adc",
-   "• <indent=3%>Dobra skuteczność przeciwko opancerzonym celom</indent>\n• <indent=3%>Zadaje obrażenia obszarowe</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążenie Niszczyciela Plazmowego</b></indent>"
+   "• <indent=3%>Dobra skuteczność przeciwko opancerzonym celom</indent>\n• <indent=3%>Obrażenia obszarowe</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążenie Niszczyciela Plazmowego</b></indent>"
   ],
   "upg_spm_repulsorexec_plasmainci_overcharge_name": [
    "125491cd",
